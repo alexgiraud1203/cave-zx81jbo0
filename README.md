@@ -2,7 +2,11 @@
 
 Application de consultation de la cave, en HTML autonome, pensée pour le téléphone.
 
-**En ligne :** une fois publiée, l'adresse est `https://<ton-compte>.github.io/<nom-du-depot>/`
+**En ligne :** https://alexgiraud1203.github.io/cave-zx81jbo0/
+
+Dépôt : `alexgiraud1203/cave-zx81jbo0`. Il est public (Pages ne marche pas autrement sur un
+compte gratuit) mais `robots.txt` et une balise `noindex` tiennent la page hors des moteurs
+de recherche.
 
 ## Contenu
 
@@ -13,17 +17,11 @@ Application de consultation de la cave, en HTML autonome, pensée pour le télé
 | `etiquettes/` | Les photos d'étiquettes, à compléter au fil de l'eau. |
 | `outils/` | Les scripts qui regénèrent l'application depuis l'Excel. |
 
-## Publier sur GitHub Pages
+## Republier après une mise à jour
 
-1. Crée un dépôt **privé** sur GitHub (une cave et sa valorisation n'ont pas à être publiques).
-2. Dépose le contenu de ce dossier à la racine du dépôt.
-3. Dans le dépôt : `Settings` → `Pages` → `Source` = `Deploy from a branch`, branche `main`, dossier `/ (root)`.
-4. Au bout d'une minute, l'adresse s'affiche en haut de cette même page.
-
-Note : GitHub Pages sert les pages d'un dépôt privé **publiquement** sur les comptes
-gratuits. Si tu ne veux pas que l'adresse soit accessible à qui la connaît, il faut
-un compte GitHub Pro (Pages privées) ou un autre hébergeur avec mot de passe.
-Dis-le moi, je te propose une solution.
+Sur https://github.com/alexgiraud1203/cave-zx81jbo0 : `Add file` → `Upload files`,
+dépose `index.html` et `cave.json`, puis `Commit changes`. Le site se redéploie tout seul
+en une minute.
 
 ## Sur le téléphone
 
