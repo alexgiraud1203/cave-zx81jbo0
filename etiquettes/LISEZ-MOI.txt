@@ -1,0 +1,17 @@
+PHOTOS D'ETIQUETTES
+===================
+
+Depose ici une photo par vin, en .jpg, nommee exactement comme indique
+dans _noms-de-fichiers.csv (par exemple : petrus-2024.jpg).
+
+L'appli la prend automatiquement : pas de reglage, pas de liste a tenir.
+Tant qu'une photo manque, l'appli compose une etiquette typographique
+et affiche en bas a droite le nom de fichier qu'elle attend.
+
+Conseils de prise de vue :
+  - cadrer l'etiquette de face, qui remplit l'image
+  - lumiere diffuse, pas de flash direct sur le papier
+  - format carre ou portrait, 800 a 1200 px de large suffit
+
+Les photos restent les tiennes. L'appli ne va chercher aucune image
+sur un site tiers : les visuels d'iDealwine et de Vivino sont proteges.
