@@ -74,6 +74,29 @@ header{
 .pastille-nb{background:var(--or);color:var(--lie);border-radius:9px;padding:0 5px;
   font-size:11px;font-weight:700;min-width:16px;text-align:center}
 
+/* ---------- Sorties de cave ---------- */
+.sorties-bandeau{display:flex;align-items:center;justify-content:space-between;gap:10px;
+  padding:8px 16px;background:#2E1A16;border-top:1px solid #6B3A2E;
+  font-size:12.5px;color:#E8C9A0}
+.sorties-bandeau[hidden]{display:none}
+.sorties-bandeau button{font-size:12.5px;color:var(--or-clair);text-decoration:underline;
+  text-underline-offset:3px;white-space:nowrap}
+.boire{display:flex;gap:8px;padding:10px 20px 2px;align-items:center}
+.boire button{flex:1;border:1px solid var(--ligne);border-radius:var(--r1);
+  padding:10px;font-size:14px;color:var(--encre);background:var(--lie-3)}
+.boire button:active{background:var(--ligne)}
+.boire .annuler{flex:0 0 auto;padding:10px 12px;color:var(--estompe);background:none}
+.deja-bu{font-size:12.5px;color:#E8C9A0;padding:7px 20px 0}
+.vin-qte .sorti{color:#D4756B;font-size:11px;font-weight:500}
+.releve{padding:14px 16px 76px;display:none}
+.releve.ouvert{display:block}
+.releve h2{font-size:17px;font-weight:500;margin-bottom:5px}
+.releve .intro{font-size:13px;color:var(--estompe);margin-bottom:14px;line-height:1.5}
+.releve pre{background:var(--lie-2);border:1px solid var(--ligne);border-radius:var(--r1);
+  padding:12px;font-size:12.5px;line-height:1.6;white-space:pre-wrap;word-break:break-word;
+  font-family:ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--encre);margin-bottom:12px}
+.releve .lien-ext{margin-bottom:8px}
+
 /* ---------- Bandeau des filtres actifs ---------- */
 .etat{display:flex;align-items:center;justify-content:space-between;gap:10px;
   padding:7px 16px 8px;background:var(--lie-2);border-top:1px solid var(--ligne);
@@ -273,6 +296,11 @@ header{
     </button>
   </div>
 
+  <div class="sorties-bandeau" id="sorties-bandeau" hidden>
+    <span id="sorties-txt"></span>
+    <button id="sorties-voir">Reporter dans l'Excel</button>
+  </div>
+
   <div class="etat" id="etat" hidden>
     <span id="etat-txt"></span>
     <button class="raz" id="etat-raz">Tout effacer</button>
@@ -300,6 +328,7 @@ header{
 <main class="liste" id="liste"></main>
 
 <section class="bord" id="bord"></section>
+<section class="releve" id="releve"></section>
 
 <nav class="pied">
   <button id="onglet-cave" aria-pressed="true">Les bouteilles</button>
@@ -370,9 +399,9 @@ function dessineListe() {
   const vins = selection().sort(TRIS[etat.tri]);
   const liste = document.getElementById("liste");
 
-  const bt = vins.reduce((s,v) => s + v.qte, 0);
-  const cote = vins.reduce((s,v) => s + v.valoCote, 0);
-  const achat = vins.reduce((s,v) => s + (v.valoCote > 0 ? v.valoAchat : 0), 0);
+  const bt = vins.reduce((s,v) => s + reste(v), 0);
+  const cote = vins.reduce((s,v) => s + v.cote * reste(v), 0);
+  const achat = vins.reduce((s,v) => s + (v.cote > 0 ? v.prixAchat * reste(v) : 0), 0);
   document.getElementById("compteur").textContent =
     bt.toLocaleString("fr-FR") + (bt > 1 ? " bouteilles" : " bouteille");
   document.getElementById("kpi-bt").textContent = bt.toLocaleString("fr-FR");
@@ -434,13 +463,92 @@ function carte(v) {
       <span class="vin-meta">${etiqs.join("")}</span>
     </span>
     <span class="vin-droite">
-      <span class="vin-qte num">${v.qte}<span> bt</span></span>
+      <span class="vin-qte num">${reste(v)}<span> bt</span>${
+        sorti(v) ? `<br><span class="sorti">−${sorti(v)} sortie${sorti(v) > 1 ? "s" : ""}</span>` : ""
+      }</span>
       <span class="vin-cote num ${v.cote ? "" : "vide"}">${v.cote ? euros(v.cote) : "cote —"}</span>
     </span>
   </button>`;
 }
 
 const NOTICES = DONNEES.notices || {};
+
+/* ---------------- Sorties de cave ----------------
+   Notées dans ce navigateur. Une page servie depuis GitHub ne peut pas écrire
+   dans ton Excel : le bouton « Reporter » produit le texte à me donner. */
+const CLE_SORTIES = "cave-sorties-v1";
+let SORTIES = {};
+try { SORTIES = JSON.parse(localStorage.getItem(CLE_SORTIES) || "{}"); } catch (e) { SORTIES = {}; }
+
+function enregistreSorties() {
+  try { localStorage.setItem(CLE_SORTIES, JSON.stringify(SORTIES)); } catch (e) {}
+}
+const sorti = v => (SORTIES[v.id] || {}).qte || 0;
+const reste = v => Math.max(0, v.qte - sorti(v));
+
+function bois(id, n) {
+  const v = VINS.find(x => x.id === id);
+  if (!v) return;
+  const actuel = sorti(v);
+  const nouveau = Math.min(v.qte, Math.max(0, actuel + n));
+  if (nouveau === 0) delete SORTIES[id];
+  else SORTIES[id] = {qte: nouveau, nom: v.nom, millesime: v.millesime,
+                      format: v.format, cave: v.cave, le: new Date().toISOString().slice(0, 10)};
+  enregistreSorties();
+  ouvreFiche(id);
+  tout();
+}
+
+function listeSorties() {
+  return Object.entries(SORTIES)
+    .map(([id, s]) => ({id: +id, ...s}))
+    .sort((a, b) => (b.le || "").localeCompare(a.le || "") || a.nom.localeCompare(b.nom, "fr"));
+}
+
+function texteReleve() {
+  const l = listeSorties();
+  if (!l.length) return "";
+  const lignes = l.map(s => `- ${s.nom} ${s.millesime} (${s.format}, ${s.cave}) : ${s.qte} sortie${s.qte > 1 ? "s" : ""}, noté le ${s.le}`);
+  return "Bouteilles sorties de la cave, à retirer du stock :\n" + lignes.join("\n");
+}
+
+function dessineBandeauSorties() {
+  const l = listeSorties();
+  const total = l.reduce((s, x) => s + x.qte, 0);
+  const b = document.getElementById("sorties-bandeau");
+  b.hidden = total === 0;
+  if (total) document.getElementById("sorties-txt").textContent =
+    total + (total > 1 ? " bouteilles sorties" : " bouteille sortie") + ", pas encore reportées";
+}
+
+function dessineReleve() {
+  const l = listeSorties();
+  const txt = texteReleve();
+  document.getElementById("releve").innerHTML = !l.length
+    ? `<h2 class="serif">Rien à reporter</h2>
+       <p class="intro">Quand tu sors une bouteille, elle apparaît ici.</p>`
+    : `<h2 class="serif">À reporter dans l'Excel</h2>
+       <p class="intro">Ces sorties sont notées dans ce téléphone, pas dans ton Excel :
+       une page web ne peut pas y écrire. Copie ce texte et donne-le-moi, je mets la base
+       à jour et je republie l'appli. Les quantités affichées tiennent déjà compte des sorties.</p>
+       <pre id="releve-txt">${esc(txt)}</pre>
+       <button class="lien-ext" id="copier">Copier le texte</button>
+       <button class="lien-sec" id="vider-sorties">Effacer ces sorties</button>`;
+  if (!l.length) return;
+  document.getElementById("copier").addEventListener("click", async e => {
+    try { await navigator.clipboard.writeText(txt); e.target.textContent = "Copié"; }
+    catch (err) {
+      const r = document.createRange(); r.selectNode(document.getElementById("releve-txt"));
+      getSelection().removeAllRanges(); getSelection().addRange(r);
+      e.target.textContent = "Sélectionné — fais Copier";
+    }
+    setTimeout(() => { e.target.textContent = "Copier le texte"; }, 2500);
+  });
+  document.getElementById("vider-sorties").addEventListener("click", () => {
+    if (!confirm("Effacer les " + l.reduce((s,x)=>s+x.qte,0) + " sorties notées ? À ne faire qu'une fois reportées dans l'Excel.")) return;
+    SORTIES = {}; enregistreSorties(); vue("releve"); tout();
+  });
+}
 
 function notice(v) {
   return NOTICES[v.appellation + "|" + v.couleur] || NOTICES[v.appellation] || null;
@@ -595,11 +703,11 @@ function ouvreFiche(id) {
       <p class="fiche-app">${esc([v.appellation, v.region, v.couleur].filter(Boolean).join(" · "))}</p>
     </div>
     <dl class="fiche-chiffres">
-      <div><dt>En cave</dt><dd class="num">${v.qte} <span style="font-size:13px;color:var(--faible)">${v.format.toLowerCase()}${v.qte>1?"s":""}</span></dd></div>
+      <div><dt>En cave</dt><dd class="num">${reste(v)} <span style="font-size:13px;color:var(--faible)">${v.format.toLowerCase()}${reste(v)>1?"s":""}</span></dd></div>
       <div><dt>Cote unitaire</dt><dd class="num">${v.cote ? euros(v.cote) : "—"}${
         v.tendance != null ? `<span style="font-size:12px;font-weight:500;margin-left:5px;color:${v.tendance >= 0 ? "var(--vert)" : "#D4756B"}">${v.tendance >= 0 ? "+" : ""}${v.tendance} %</span>` : ""
       }</dd></div>
-      <div><dt>Valeur du lot</dt><dd class="num">${v.valoCote ? euros(v.valoCote) : "—"}</dd></div>
+      <div><dt>Valeur du lot</dt><dd class="num">${v.cote ? euros(v.cote * reste(v)) : "—"}</dd></div>
     </dl>
     <dl class="lignes">
       ${l("Cave", v.cave)}
@@ -613,6 +721,13 @@ function ouvreFiche(id) {
       ${v.aVendre ? `<div class="ligne"><dt>Intention</dt><dd style="color:var(--or-clair)">Marquée à vendre</dd></div>` : ""}
     </dl>
     ${blocNotice(v)}
+    <div class="boire">
+      <button id="bois" ${reste(v) === 0 ? "disabled style=\"opacity:.4\"" : ""}>
+        ${reste(v) === 0 ? "Plus rien en cave" : "J'en ai bu une"}
+      </button>
+      ${sorti(v) ? `<button class="annuler" id="annule-bois">Annuler</button>` : ""}
+    </div>
+    ${sorti(v) ? `<p class="deja-bu">${sorti(v)} bouteille${sorti(v) > 1 ? "s" : ""} not\u00e9e${sorti(v) > 1 ? "s" : ""} comme sortie${sorti(v) > 1 ? "s" : ""}, à reporter dans l'Excel.</p>` : ""}
     <div class="actions">
       <a class="lien-ext" href="${v.lienIdealwine}" target="_blank" rel="noopener">Voir la cote sur iDealwine</a>
       <a class="lien-sec" href="https://www.google.com/search?q=${encodeURIComponent(v.nom + " " + v.millesime + " " + v.appellation)}" target="_blank" rel="noopener">Chercher une fiche de dégustation</a>
@@ -620,6 +735,11 @@ function ouvreFiche(id) {
     <p class="avis">${v.tendance != null
       ? "Cote relevée sur iDealwine le 30 décembre 2026, avec sa tendance sur un an."
       : "La cote affichée est celle enregistrée dans ta base, pas un relevé en direct."} Le bouton ci-dessus ouvre la cote du jour chez iDealwine.</p>`;
+
+  const bBois = document.getElementById("bois");
+  if (bBois && reste(v) > 0) bBois.addEventListener("click", () => bois(v.id, 1));
+  const bAnn = document.getElementById("annule-bois");
+  if (bAnn) bAnn.addEventListener("click", () => bois(v.id, -1));
 
   document.getElementById("fiche").classList.add("ouvert");
   document.getElementById("voile").classList.add("ouvert");
@@ -685,22 +805,26 @@ function dessineBord() {
 function vue(nom) {
   const cave = nom === "cave";
   document.getElementById("liste").style.display = cave ? "" : "none";
-  document.getElementById("bord").classList.toggle("ouvert", !cave);
+  document.getElementById("bord").classList.toggle("ouvert", nom === "bord");
+  document.getElementById("releve").classList.toggle("ouvert", nom === "releve");
   document.querySelector(".barre-tri").style.display = cave ? "" : "none";
   document.getElementById("onglet-cave").setAttribute("aria-pressed", cave);
-  document.getElementById("onglet-bord").setAttribute("aria-pressed", !cave);
+  document.getElementById("onglet-bord").setAttribute("aria-pressed", nom === "bord");
+  if (nom === "releve") dessineReleve();
   if (!cave) {
     const panneau = document.getElementById("filtres");
     panneau.classList.remove("ouvert");
     document.getElementById("bouton-filtres").setAttribute("aria-expanded", "false");
-    dessineBord();
+    if (nom === "bord") dessineBord();
   }
   window.scrollTo(0, 0);
 }
 
 function tout() {
+  dessineBandeauSorties();
   dessineFrise(); dessineFiltres(); dessineListe();
   if (document.getElementById("bord").classList.contains("ouvert")) dessineBord();
+  if (document.getElementById("releve").classList.contains("ouvert")) dessineReleve();
 }
 
 document.getElementById("q").addEventListener("input", e => {
@@ -720,6 +844,7 @@ document.getElementById("bouton-filtres").addEventListener("click", e => {
 document.getElementById("tri").addEventListener("change", e => { etat.tri = e.target.value; dessineListe(); });
 document.getElementById("voile").addEventListener("click", fermeFiche);
 document.addEventListener("keydown", e => { if (e.key === "Escape") fermeFiche(); });
+document.getElementById("sorties-voir").addEventListener("click", () => { fermeFiche(); vue("releve"); });
 document.getElementById("etat-raz").addEventListener("click", toutEffacer);
 document.getElementById("accueil").addEventListener("click", () => {
   etat.tri = "millesime";
