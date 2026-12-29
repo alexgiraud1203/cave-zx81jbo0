@@ -1,0 +1,24 @@
+{
+  "_lisez_moi": "Cotes relevées à la main sur iDealwine, vin par vin, pour les lignes sans cote dans l'Excel. Appliquées par cave_build.py. La clé est le nom exact du vin dans l'Excel, puis le millésime.",
+  "_source": "idealwine.com, cote format 75 cl",
+  "_releve_le": "2026-12-30",
+  "cotes": {
+    "Roc de Cambes - Mitjavile|2011": {"cote": 77, "tendance": -15.12},
+    "Terte Roteboeuf - Mitjavile|2011": {"cote": 138, "tendance": -7.89},
+    "Paul Avril Clos des Papes|2009": {"cote": 113, "tendance": 0.48},
+    "Ogier Côte Rôtie|2009": {"cote": 83, "tendance": -16.76},
+    "Simone|2011": {"cote": 57, "tendance": null},
+    "La grange des pères|2011": {"cote": 213, "tendance": -5.56},
+    "Montus - Brumont|2009": {"cote": 29, "tendance": 4.28},
+    "Montus La Tyre - Brumont|2009": {"cote": 120, "tendance": 7.86}
+  },
+  "non_cotes": [
+    "Pascal Lambert (toutes cuvées) — domaine absent de la cote iDealwine",
+    "Olga Raffault Les Templiers — cuvée absente ; La Singulière existe mais pas en 2011",
+    "Domaine Demois Les Templiers — domaine absent",
+    "Domaine de Frégate — domaine absent",
+    "Borgogno Barolo et Barolo Riserva — millésime 2009 non coté",
+    "Clerico Ciabot Mentin Ginestra — millésime 2009 non coté",
+    "Aurage 2023 et 2024 — millésimes trop récents, la cote s'arrête à 2021"
+  ]
+}
