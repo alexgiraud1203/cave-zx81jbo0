@@ -258,6 +258,21 @@ header{
   display:flex;justify-content:space-between;align-items:baseline;gap:8px}
 .carte h2 em{font-style:normal;color:var(--estompe);font-weight:400;font-size:10.5px}
 
+/* interrupteur d'exclusion */
+.bascule{display:flex;align-items:center;justify-content:space-between;gap:10px;
+  background:var(--lie-2);border:1px solid var(--ligne);border-radius:6px;
+  padding:10px 12px;margin-bottom:12px;width:100%;text-align:left}
+.bascule.on{border-color:var(--or)}
+.bascule .txt{flex:1;min-width:0}
+.bascule .txt b{display:block;font-size:13.5px;font-weight:500;color:var(--encre)}
+.bascule .txt span{display:block;font-size:11.5px;color:var(--faible);margin-top:2px;line-height:1.4}
+.bascule .inter{flex:none;width:42px;height:24px;border-radius:12px;background:var(--lie-3);
+  border:1px solid var(--ligne);position:relative;transition:background .18s,border-color .18s}
+.bascule.on .inter{background:var(--or);border-color:var(--or)}
+.bascule .inter::after{content:"";position:absolute;top:2px;left:2px;width:18px;height:18px;
+  border-radius:50%;background:var(--estompe);transition:transform .18s,background .18s}
+.bascule.on .inter::after{transform:translateX(18px);background:var(--lie)}
+
 /* chiffres clés */
 .tuiles{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:12px}
 .tuile{background:var(--lie-2);border:1px solid var(--ligne);border-radius:6px;padding:11px 10px}
@@ -536,6 +551,11 @@ const NOTICES = DONNEES.notices || {};
 /* ---------------- Sorties de cave ----------------
    Notées dans ce navigateur. Une page servie depuis GitHub ne peut pas écrire
    dans ton Excel : le bouton « Reporter » produit le texte à me donner. */
+const CLE_HORS = "cave-hors-petrus-v1";
+let HORS_PETRUS = false;
+try { HORS_PETRUS = localStorage.getItem(CLE_HORS) === "1"; } catch (e) {}
+const EXCLU = v => /petrus/i.test(v.nom);
+
 const CLE_SORTIES = "cave-sorties-v1";
 let SORTIES = {};
 try { SORTIES = JSON.parse(localStorage.getItem(CLE_SORTIES) || "{}"); } catch (e) { SORTIES = {}; }
@@ -851,7 +871,21 @@ const MATURITES = [
 ];
 
 function dessineBord() {
-  const vins = selection();
+  const tous = selection();
+  const vins = HORS_PETRUS ? tous.filter(v => !EXCLU(v)) : tous;
+  const mis = tous.filter(EXCLU);
+  const misBt = mis.reduce((s, v) => s + reste(v), 0);
+  const misVal = mis.reduce((s, v) => s + v.cote * reste(v), 0);
+  const partVal = (() => {
+    const t = tous.reduce((s, v) => s + v.cote * reste(v), 0);
+    return t ? Math.round(misVal / t * 100) : 0;
+  })();
+  const bascule = !mis.length ? "" : `<button class="bascule ${HORS_PETRUS ? "on" : ""}" id="bascule-petrus"
+      aria-pressed="${HORS_PETRUS}">
+      <span class="txt"><b>${HORS_PETRUS ? "Pétrus mis de côté" : "Pétrus comptés"}</b>
+      <span>${misBt} bouteille${misBt > 1 ? "s" : ""} et ${compact(misVal)}, soit ${partVal} % de la valeur.
+      ${HORS_PETRUS ? "Le reste de la cave est lisible." : "Ils écrasent les autres chiffres."}</span></span>
+      <span class="inter"></span></button>`;
   const q = v => reste(v);
   const nb = n => n.toLocaleString("fr-FR");
   const totalBt = vins.reduce((s, v) => s + q(v), 0);
@@ -860,8 +894,9 @@ function dessineBord() {
   const sansCote = vins.filter(v => !v.cote).reduce((s, v) => s + q(v), 0);
 
   if (!totalBt) {
-    document.getElementById("bord").innerHTML =
+    document.getElementById("bord").innerHTML = bascule +
       `<p class="note-bas">Aucune bouteille dans cette sélection.</p>`;
+    brancheBascule();
     return;
   }
 
@@ -883,7 +918,7 @@ function dessineBord() {
     <div class="tuile"><dt>Plus-value</dt><dd class="num" style="color:${pv >= 0 ? "var(--vert)" : "#E0857A"}">${pv >= 0 ? "+" : ""}${compact(pv)}<small>${totalAchat ? Math.round(pv / totalAchat * 100) + " %" : ""}</small></dd></div>
     <div class="tuile accent"><dt>À ouvrir maintenant</dt><dd class="num">${nb(aBoire)}</dd></div>
     <div class="tuile ${enRetard ? "alerte" : ""}"><dt>À boire vite</dt><dd class="num">${nb(enRetard)}</dd></div>
-    <div class="tuile"><dt>Prix moyen</dt><dd class="num">${euros(totalCote / Math.max(1, totalBt - sansCote))}</dd></div>
+    <div class="tuile"><dt>Prix moyen</dt><dd class="num">${Math.round(totalCote / Math.max(1, totalBt - sansCote)).toLocaleString("fr-FR")} €</dd></div>
   </dl>`;
 
   /* --- 2. jauge de maturité --- */
@@ -973,15 +1008,28 @@ function dessineBord() {
   };
 
   document.getElementById("bord").innerHTML =
-    tuiles + jauge +
+    bascule + tuiles + jauge +
     `<div class="grille deux">${anneau}${mosaique}</div>` +
     colonnes +
     `<div class="grille deux">${top}${barres("Valeur par région", "", par("region", v => v.cote * q(v)), compact)}</div>` +
     `<div class="grille deux">${barres("Par propriétaire", "bouteilles", par("proprio", q), nb)}${barres("Appellations les mieux valorisées", "", par("appellation", v => v.cote * q(v)), compact)}</div>` +
     `<p class="note-bas">${nb(totalBt)} bouteilles dans la sélection, dont ${nb(sansCote)} sans cote
      enregistrée : leur valeur n'entre pas dans les totaux ni dans le prix moyen.<br>
-     La fenêtre de consommation vient des repères d'appellation, pas d'une dégustation de chaque bouteille.<br>
+     La fenêtre de consommation vient des repères d'appellation, pas d'une dégustation de chaque bouteille.${
+       HORS_PETRUS && mis.length ? `<br>Les ${misBt} Pétrus sont hors de ces chiffres. Ils restent dans la liste des bouteilles.` : ""}<br>
      Base : ${esc(DONNEES.source)}, données au 30/12/2026.</p>`;
+  brancheBascule();
+}
+
+function brancheBascule() {
+  const b = document.getElementById("bascule-petrus");
+  if (!b) return;
+  b.addEventListener("click", () => {
+    HORS_PETRUS = !HORS_PETRUS;
+    try { localStorage.setItem(CLE_HORS, HORS_PETRUS ? "1" : "0"); } catch (e) {}
+    dessineBord();
+    window.scrollTo(0, 0);
+  });
 }
 
 /* ---------------- Vues et évènements ---------------- */
