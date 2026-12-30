@@ -249,17 +249,75 @@ header{
 .pied button{flex:1;padding:11px 4px 12px;font-size:12.5px;color:var(--faible)}
 .pied button[aria-pressed="true"]{color:var(--or-clair);box-shadow:inset 0 2px 0 var(--or)}
 
-/* ---------- Tableau de bord ---------- */
+/* ---------- Cockpit ---------- */
 .bord{padding:14px 16px 76px;display:none}
 .bord.ouvert{display:block}
-.bloc{margin-bottom:22px}
-.bloc h2{font-size:13px;font-weight:600;color:var(--estompe);margin-bottom:9px}
-.rang{display:flex;align-items:center;gap:9px;padding:6px 0;font-size:13.5px}
-.rang .etq{width:124px;flex:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.grille{display:grid;grid-template-columns:1fr;gap:12px;margin-bottom:12px}
+.carte{background:var(--lie-2);border:1px solid var(--ligne);border-radius:6px;padding:13px 14px}
+.carte h2{font-size:11px;font-weight:600;color:var(--faible);margin-bottom:10px;
+  display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.carte h2 em{font-style:normal;color:var(--estompe);font-weight:400;font-size:10.5px}
+
+/* chiffres clés */
+.tuiles{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:12px}
+.tuile{background:var(--lie-2);border:1px solid var(--ligne);border-radius:6px;padding:11px 10px}
+.tuile dt{font-size:10px;color:var(--faible);line-height:1.3;margin-bottom:3px}
+.tuile dd{font-size:21px;font-weight:600;line-height:1.05}
+.tuile dd small{font-size:11px;font-weight:400;color:var(--estompe);display:block;margin-top:2px}
+.tuile.accent{border-color:#6B4A20}
+.tuile.accent dd{color:var(--or-clair)}
+.tuile.alerte{border-color:#7A3A32}
+.tuile.alerte dd{color:#E0857A}
+
+/* jauge segmentée */
+.jauge{display:flex;height:26px;border-radius:4px;overflow:hidden;margin-bottom:9px}
+.jauge span{display:block;min-width:2px;transition:width .3s}
+.jauge-leg{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:12px}
+.jauge-leg div{display:flex;align-items:center;gap:6px;color:var(--estompe)}
+.jauge-leg b{color:var(--encre);font-weight:500;font-variant-numeric:tabular-nums}
+.carre{width:9px;height:9px;border-radius:2px;flex:none}
+
+/* anneau */
+.anneau{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.anneau svg{flex:none}
+.anneau-centre{font-size:19px;font-weight:600;fill:var(--encre)}
+.anneau-sous{font-size:8.5px;fill:var(--faible)}
+.anneau-leg{flex:1;min-width:130px;display:flex;flex-direction:column;gap:5px;font-size:12.5px}
+.anneau-leg div{display:flex;align-items:center;gap:7px;color:var(--estompe)}
+.anneau-leg .n{margin-left:auto;color:var(--encre);font-variant-numeric:tabular-nums}
+
+/* blocs proportionnels */
+.mosaique{display:flex;flex-wrap:wrap;gap:6px}
+.pave{border-radius:4px;padding:9px 10px;min-width:74px;display:flex;flex-direction:column;
+  justify-content:flex-end;color:var(--lie);overflow:hidden}
+.pave b{font-size:16px;font-weight:700;line-height:1;font-variant-numeric:tabular-nums}
+.pave span{font-size:10.5px;opacity:.78;margin-top:3px;white-space:nowrap;
+  overflow:hidden;text-overflow:ellipsis}
+
+/* colonnes de millésimes */
+.colonnes{display:flex;align-items:flex-end;gap:3px;height:92px;overflow-x:auto;
+  padding-bottom:2px;-webkit-overflow-scrolling:touch}
+.colonne{flex:1;min-width:19px;display:flex;flex-direction:column;justify-content:flex-end;
+  align-items:center;height:100%}
+.colonne i{width:100%;background:linear-gradient(180deg,var(--or),#8A6428);border-radius:2px 2px 0 0;
+  min-height:2px;display:block}
+.colonne u{font-size:9px;color:var(--faible);margin-top:4px;text-decoration:none;
+  font-variant-numeric:tabular-nums}
+
+/* classement */
+.rang{display:flex;align-items:center;gap:9px;padding:6px 0;font-size:13.5px;
+  border-bottom:1px solid var(--lie-3)}
+.rang:last-child{border-bottom:none}
+.rang .pos{width:17px;flex:none;color:var(--faible);font-size:11px;font-variant-numeric:tabular-nums}
+.rang .etq{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rang .etq em{font-style:normal;color:var(--or);font-size:12px;margin-left:4px}
 .rang .piste{flex:1;height:7px;background:var(--lie-3);border-radius:4px;overflow:hidden;display:block}
 .rang .rempli{display:block;height:100%;border-radius:4px;min-width:3px}
-.rang .val{width:62px;text-align:right;flex:none;color:var(--estompe);font-size:12.5px}
-.note-bas{font-size:11.5px;color:var(--faible);line-height:1.55;padding:4px 0 0}
+.rang .val{width:66px;text-align:right;flex:none;color:var(--estompe);font-size:12.5px;
+  font-variant-numeric:tabular-nums}
+.rang .val b{color:var(--encre);font-weight:500}
+
+.note-bas{font-size:11.5px;color:var(--faible);line-height:1.55;padding:2px 2px 0}
 
 @media (min-width:720px){
   body{font-size:15.5px}
@@ -268,6 +326,8 @@ header{
     bottom:28px;max-height:84vh;border:1px solid var(--or)}
   .fiche.ouvert{transform:translate(-50%,0)}
   .pied{position:sticky;max-width:860px;margin:0 auto}
+  .grille.deux{grid-template-columns:1fr 1fr}
+  .tuiles{grid-template-columns:repeat(6,1fr)}
 }
 </style>
 </head>
@@ -770,34 +830,157 @@ function fermeFiche() {
 }
 
 /* ---------------- Tableau de bord ---------------- */
+/* Classe une bouteille par rapport à sa fenêtre de consommation. */
+function maturite(v) {
+  const n = notice(v);
+  const an = parseInt(v.millesime, 10);
+  if (!n || !n.garde || !an) return "nc";
+  if (n.garde[1] >= 100) return "garde";          // spiritueux et liqueurs
+  const cette = new Date().getFullYear();
+  if (cette < an + n.garde[0]) return "jeune";
+  if (cette > an + n.garde[1]) return "tard";
+  return "fenetre";
+}
+
+const MATURITES = [
+  {cle: "fenetre", nom: "Dans sa fenêtre", couleur: "#5F9E6E"},
+  {cle: "jeune",   nom: "Encore jeune",    couleur: "#4A6FA5"},
+  {cle: "tard",    nom: "À boire vite",    couleur: "#C2543F"},
+  {cle: "garde",   nom: "Se garde",        couleur: "#8A6A4A"},
+  {cle: "nc",      nom: "Non daté",        couleur: "#4A3A42"},
+];
+
 function dessineBord() {
   const vins = selection();
-  const bloc = (titre, champ, mesure, format, couleurParCle) => {
+  const q = v => reste(v);
+  const nb = n => n.toLocaleString("fr-FR");
+  const totalBt = vins.reduce((s, v) => s + q(v), 0);
+  const totalCote = vins.reduce((s, v) => s + v.cote * q(v), 0);
+  const totalAchat = vins.reduce((s, v) => s + (v.cote > 0 ? v.prixAchat * q(v) : 0), 0);
+  const sansCote = vins.filter(v => !v.cote).reduce((s, v) => s + q(v), 0);
+
+  if (!totalBt) {
+    document.getElementById("bord").innerHTML =
+      `<p class="note-bas">Aucune bouteille dans cette sélection.</p>`;
+    return;
+  }
+
+  /* --- agrégats --- */
+  const par = (champ, mesure) => {
     const t = {};
-    for (const v of vins) t[v[champ]] = (t[v[champ]] || 0) + mesure(v);
-    const cles = Object.keys(t).filter(k => t[k] > 0).sort((a,b) => t[b] - t[a]);
-    if (!cles.length) return "";
-    const max = t[cles[0]];
-    return `<section class="bloc"><h2>${titre}</h2>` + cles.map(k =>
-      `<div class="rang"><span class="etq">${esc(k)}</span>
-       <span class="piste"><span class="rempli" style="width:${(t[k]/max)*100}%;
-         background:${couleurParCle ? teinte(k) : "var(--or)"}"></span></span>
-       <span class="val num">${format(t[k])}</span></div>`).join("") + `</section>`;
+    for (const v of vins) { const k = v[champ]; t[k] = (t[k] || 0) + mesure(v); }
+    return Object.entries(t).filter(([, n]) => n > 0).sort((a, b) => b[1] - a[1]);
+  };
+  const mat = {};
+  for (const v of vins) { const m = maturite(v); mat[m] = (mat[m] || 0) + q(v); }
+  const aBoire = mat.fenetre || 0, enRetard = mat.tard || 0;
+
+  /* --- 1. chiffres clés --- */
+  const pv = totalCote - totalAchat;
+  const tuiles = `<dl class="tuiles">
+    <div class="tuile"><dt>Bouteilles</dt><dd class="num">${nb(totalBt)}</dd></div>
+    <div class="tuile"><dt>Valeur à la cote</dt><dd class="num">${compact(totalCote)}</dd></div>
+    <div class="tuile"><dt>Plus-value</dt><dd class="num" style="color:${pv >= 0 ? "var(--vert)" : "#E0857A"}">${pv >= 0 ? "+" : ""}${compact(pv)}<small>${totalAchat ? Math.round(pv / totalAchat * 100) + " %" : ""}</small></dd></div>
+    <div class="tuile accent"><dt>À ouvrir maintenant</dt><dd class="num">${nb(aBoire)}</dd></div>
+    <div class="tuile ${enRetard ? "alerte" : ""}"><dt>À boire vite</dt><dd class="num">${nb(enRetard)}</dd></div>
+    <div class="tuile"><dt>Prix moyen</dt><dd class="num">${euros(totalCote / Math.max(1, totalBt - sansCote))}</dd></div>
+  </dl>`;
+
+  /* --- 2. jauge de maturité --- */
+  const segs = MATURITES.filter(m => mat[m.cle]);
+  const jauge = `<div class="carte">
+    <h2>Où en est la cave <em>fenêtre de consommation</em></h2>
+    <div class="jauge">${segs.map(m =>
+      `<span style="width:${mat[m.cle] / totalBt * 100}%;background:${m.couleur}" title="${m.nom} : ${mat[m.cle]}"></span>`).join("")}</div>
+    <div class="jauge-leg">${segs.map(m =>
+      `<div><span class="carre" style="background:${m.couleur}"></span>${m.nom} <b>${nb(mat[m.cle])}</b></div>`).join("")}</div>
+  </div>`;
+
+  /* --- 3. anneau des couleurs --- */
+  const coul = par("couleur", q);
+  const R = 46, C = 2 * Math.PI * R;
+  let acc = 0;
+  const anneau = `<div class="carte">
+    <h2>Par couleur</h2>
+    <div class="anneau">
+      <svg width="116" height="116" viewBox="0 0 116 116" role="img" aria-label="Répartition par couleur">
+        <circle cx="58" cy="58" r="${R}" fill="none" stroke="var(--lie-3)" stroke-width="15"/>
+        ${coul.map(([k, n]) => {
+          const part = n / totalBt, dash = `${part * C} ${C}`;
+          const el = `<circle cx="58" cy="58" r="${R}" fill="none" stroke="${teinte(k)}"
+            stroke-width="15" stroke-dasharray="${dash}" stroke-dashoffset="${-acc * C}"
+            transform="rotate(-90 58 58)"><title>${esc(k)} : ${n}</title></circle>`;
+          acc += part; return el;
+        }).join("")}
+        <text x="58" y="56" text-anchor="middle" class="anneau-centre num">${nb(totalBt)}</text>
+        <text x="58" y="69" text-anchor="middle" class="anneau-sous">BOUTEILLES</text>
+      </svg>
+      <div class="anneau-leg">${coul.slice(0, 6).map(([k, n]) =>
+        `<div><span class="carre" style="background:${teinte(k)}"></span>${esc(k)}
+         <span class="n">${nb(n)}</span></div>`).join("")}</div>
+    </div>
+  </div>`;
+
+  /* --- 4. mosaïque des caves --- */
+  const caves = par("cave", q);
+  const maxCave = caves[0][1];
+  const valCave = Object.fromEntries(par("cave", v => v.cote * q(v)));
+  const mosaique = `<div class="carte">
+    <h2>Où dort la cave <em>surface = nombre de bouteilles</em></h2>
+    <div class="mosaique">${caves.map(([k, n], i) => {
+      const part = n / maxCave;
+      return `<div class="pave" style="flex:${Math.max(1, Math.round(part * 100))} 1 auto;
+        height:${Math.round(52 + part * 46)}px;
+        background:${["#C9A227", "#A8824B", "#7E6A70", "#5A4450", "#43343C"][i % 5]}">
+        <b>${nb(n)}</b><span>${esc(k)}${valCave[k] ? " · " + compact(valCave[k]) : ""}</span></div>`;
+    }).join("")}</div>
+  </div>`;
+
+  /* --- 5. valeur par millésime --- */
+  const mil = par("millesime", v => v.cote * q(v)).sort((a, b) => a[0].localeCompare(b[0]));
+  const maxMil = Math.max(...mil.map(m => m[1]));
+  const colonnes = mil.length < 2 ? "" : `<div class="carte">
+    <h2>Valeur par millésime <em>cote cumulée</em></h2>
+    <div class="colonnes">${mil.map(([a, v]) =>
+      `<div class="colonne" title="${a} : ${compact(v)}">
+        <i style="height:${Math.max(2, v / maxMil * 100)}%"></i>
+        <u>${a === "Divers" ? "n.c." : a.slice(2)}</u></div>`).join("")}</div>
+  </div>`;
+
+  /* --- 6. classement des lots --- */
+  const lots = vins.filter(v => v.cote > 0)
+    .map(v => ({nom: v.nom, mil: v.millesime, val: v.cote * q(v), n: q(v)}))
+    .sort((a, b) => b.val - a.val).slice(0, 8);
+  const maxLot = lots.length ? lots[0].val : 1;
+  const top = !lots.length ? "" : `<div class="carte">
+    <h2>Les lots qui pèsent le plus</h2>
+    ${lots.map((l, i) => `<div class="rang">
+      <span class="pos">${i + 1}</span>
+      <span class="etq">${esc(l.nom)}<em>${l.mil}</em></span>
+      <span class="val"><b>${compact(l.val)}</b></span></div>`).join("")}
+  </div>`;
+
+  /* --- 7. régions et propriétaires --- */
+  const barres = (titre, sous, lignes, format, couleur) => {
+    if (lignes.length < 2) return "";
+    const max = lignes[0][1];
+    return `<div class="carte"><h2>${titre}${sous ? ` <em>${sous}</em>` : ""}</h2>
+      ${lignes.slice(0, 7).map(([k, n]) => `<div class="rang">
+        <span class="etq">${esc(k)}</span>
+        <span class="piste"><span class="rempli" style="width:${n / max * 100}%;
+          background:${couleur ? teinte(k) : "var(--or)"}"></span></span>
+        <span class="val">${format(n)}</span></div>`).join("")}</div>`;
   };
 
-  const bt = v => v.qte, val = v => v.valoCote;
-  const nb = n => n.toLocaleString("fr-FR");
-  const sansCote = vins.filter(v => !v.cote).reduce((s,v) => s + v.qte, 0);
-  const totalBt = vins.reduce((s,v) => s + v.qte, 0);
-
   document.getElementById("bord").innerHTML =
-    bloc("Bouteilles par cave", "cave", bt, nb) +
-    bloc("Valeur par région", "region", val, compact) +
-    bloc("Bouteilles par couleur", "couleur", bt, nb, true) +
-    bloc("Bouteilles par propriétaire", "proprio", bt, nb) +
-    bloc("Valeur par appellation", "appellation", val, compact) +
+    tuiles + jauge +
+    `<div class="grille deux">${anneau}${mosaique}</div>` +
+    colonnes +
+    `<div class="grille deux">${top}${barres("Valeur par région", "", par("region", v => v.cote * q(v)), compact)}</div>` +
+    `<div class="grille deux">${barres("Par propriétaire", "bouteilles", par("proprio", q), nb)}${barres("Appellations les mieux valorisées", "", par("appellation", v => v.cote * q(v)), compact)}</div>` +
     `<p class="note-bas">${nb(totalBt)} bouteilles dans la sélection, dont ${nb(sansCote)} sans cote
-     enregistrée — leur valeur n'entre pas dans les totaux.<br>
+     enregistrée : leur valeur n'entre pas dans les totaux ni dans le prix moyen.<br>
+     La fenêtre de consommation vient des repères d'appellation, pas d'une dégustation de chaque bouteille.<br>
      Base : ${esc(DONNEES.source)}, données au 30/12/2026.</p>`;
 }
 
