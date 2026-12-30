@@ -1,0 +1,40 @@
+{
+  "_lisez_moi": "Notes de degustation relevees une par une sur les fiches de cote iDealwine, en consultant le compte d'Alexandre. Le graphique radar est dessine dans un canvas : les notes sont lues a l'ecran, pas extraites du code. Cle : nom du vin dans l'Excel + millesime. Chaque note est un couple [valeur, echelle].",
+  "_sources": {
+    "WA": {"nom": "Wine Advocate (Parker)", "court": "Parker"},
+    "JS": {"nom": "James Suckling", "court": "Suckling"},
+    "JR": {"nom": "Jancis Robinson", "court": "J. Robinson"},
+    "Vinous": {"nom": "Vinous (A. Galloni)", "court": "Vinous"},
+    "Decanter": {"nom": "Decanter", "court": "Decanter"},
+    "WS": {"nom": "Wine Spectator", "court": "W. Spectator"},
+    "RVF": {"nom": "La Revue du vin de France", "court": "RVF"},
+    "BD": {"nom": "Bettane + Desseauve", "court": "Bettane+D."},
+    "JMQ": {"nom": "Jean-Marc Quarin", "court": "J.-M. Quarin"},
+    "Burghound": {"nom": "Burghound", "court": "Burghound"},
+    "iDw": {"nom": "iDealwine", "court": "iDealwine"},
+    "Figaro": {"nom": "Le Figaro Vin", "court": "Le Figaro"},
+    "LePoint": {"nom": "Le Point", "court": "Le Point"},
+    "millesime": {"nom": "Qualité du millésime (iDealwine)", "court": "Millésime"}
+  },
+  "_releve": "2026-12-30",
+  "notes": {
+    "Petrus|2007": {"WA":[93,100],"WS":[92,100],"BD":[96,100],"Decanter":[92,100],"JR":[17,20],"JS":[94,100],"RVF":[18,20],"Vinous":[99,100],"JMQ":[91,100],"iDw":[91,100],"Burghound":[94,100],"millesime":[14,20]},
+    "Petrus|2008": {"WA":[97,100],"WS":[93,100],"Decanter":[96,100],"JR":[17,20],"JS":[94,100],"RVF":[19,20],"Vinous":[96,100],"JMQ":[93,100],"iDw":[96,100],"Burghound":[94,100],"Figaro":[95,100],"millesime":[15,20]},
+    "Petrus|2009": {"WA":[100,100],"WS":[99,100],"Decanter":[100,100],"JR":[19,20],"JS":[99,100],"RVF":[19,20],"Vinous":[99,100],"JMQ":[96,100],"iDw":[96,100],"Figaro":[100,100],"millesime":[18,20]},
+    "Petrus|2010": {"WA":[100,100],"WS":[97,100],"BD":[98,100],"Decanter":[98,100],"JR":[18,20],"JS":[100,100],"RVF":[20,20],"Vinous":[99,100],"JMQ":[96,100],"Burghound":[100,100],"Figaro":[98,100],"millesime":[19,20]},
+    "Petrus|2011": {"WA":[95,100],"WS":[91,100],"BD":[96,100],"Decanter":[91,100],"JR":[16,20],"JS":[95,100],"RVF":[18,20],"LePoint":[17,20],"Vinous":[99,100],"JMQ":[94,100],"Burghound":[95,100],"Figaro":[96,100],"millesime":[16,20]},
+    "Petrus|2012": {"WA":[96,100],"WS":[95,100],"Decanter":[95,100],"JR":[18,20],"JS":[96,100],"RVF":[96,100],"Vinous":[94,100],"JMQ":[95,100],"Figaro":[97,100],"millesime":[15,20]},
+    "Petrus|2013": {"WA":[91,100],"WS":[92,100],"BD":[96,100],"Decanter":[90,100],"JR":[17,20],"JS":[94,100],"RVF":[18,20],"Vinous":[90,100],"JMQ":[92,100],"Figaro":[96,100],"millesime":[14,20]},
+    "Petrus|2014": {"WA":[93,100],"WS":[95,100],"BD":[97,100],"Decanter":[95,100],"JR":[18,20],"JS":[98,100],"RVF":[96,100],"Vinous":[93,100],"JMQ":[95,100],"Figaro":[96,100],"millesime":[16,20]},
+    "Petrus|2015": {"WA":[100,100],"WS":[96,100],"Decanter":[100,100],"JR":[19,20],"JS":[100,100],"RVF":[99,100],"Vinous":[97,100],"JMQ":[98,100],"Figaro":[99,100],"millesime":[18,20]},
+    "Petrus|2016": {"WA":[100,100],"WS":[96,100],"Decanter":[99,100],"JR":[18,20],"JS":[100,100],"Vinous":[99,100],"JMQ":[98,100],"millesime":[18,20]},
+    "Petrus|2017": {"WA":[98,100],"WS":[98,100],"Decanter":[97,100],"JR":[17,20],"JS":[98,100],"Vinous":[95,100],"JMQ":[98,100],"Figaro":[98,100],"millesime":[16,20]},
+    "Petrus|2018": {"WA":[100,100],"WS":[96,100],"Decanter":[97,100],"JR":[19,20],"JS":[98,100],"RVF":[97,100],"Vinous":[100,100],"JMQ":[98,100],"millesime":[17,20]},
+    "Petrus|2019": {"WA":[96,100],"WS":[97,100],"Decanter":[98,100],"JR":[17,20],"Vinous":[98,100],"JMQ":[97,100],"Figaro":[99,100],"millesime":[17,20]},
+    "Petrus|2020": {"WA":[100,100],"WS":[96,100],"Decanter":[100,100],"JR":[18,20],"JS":[100,100],"Vinous":[99,100],"JMQ":[98,100],"Figaro":[99,100],"millesime":[17,20]},
+    "Petrus|2021": {"WA":[96,100],"Decanter":[91,100],"JR":[17,20],"JS":[97,100],"Vinous":[94,100],"JMQ":[96,100],"Figaro":[97,100],"millesime":[16,20]},
+    "Petrus|2022": {"WA":[99,100],"WS":[97,100],"JR":[19,20],"JS":[100,100],"RVF":[97,100],"Vinous":[95,100],"JMQ":[100,100],"iDw":[99,100],"Burghound":[100,100],"Figaro":[99,100],"millesime":[19,20]},
+    "Petrus|2023": {"WA":[98,100],"JS":[100,100],"JR":[18,20],"Vinous":[97,100],"Figaro":[98,100],"millesime":[16,20]}
+  },
+  "_non_cotes": ["Petrus 2024 : millesime pas encore cote par iDealwine (page inexistante au 30/12/2026)"]
+}
