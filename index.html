@@ -831,16 +831,23 @@ function ouvreFiche(id) {
 function chargePhoto(v) {
   const boite = document.getElementById("visuel");
   if (!boite || !v.slug) return;
-  const img = new Image();
-  img.onload = () => {
-    boite.innerHTML = `<img src="etiquettes/${v.slug}.jpg" alt="Étiquette ${esc(v.nom)} ${v.millesime}">
-      <span class="teinte"></span>`;
+  // d'abord la photo du millésime, sinon celle du vin tous millésimes confondus
+  const pistes = [v.slug, v.slug.replace(/-\d{4}$/, "")].filter((x, i, a) => x && a.indexOf(x) === i);
+  const essaie = i => {
+    if (i >= pistes.length) {
+      boite.insertAdjacentHTML("beforeend",
+        `<span class="ajout-photo">Pour la photo d'étiquette, déposer<br><b>etiquettes/${v.slug}.jpg</b></span>`);
+      return;
+    }
+    const img = new Image();
+    img.onload = () => {
+      boite.innerHTML = `<img src="etiquettes/${pistes[i]}.jpg" alt="Étiquette ${esc(v.nom)} ${v.millesime}">
+        <span class="teinte"></span>${i > 0 ? `<span class="ajout-photo">étiquette du domaine,<br>pas du millésime</span>` : ""}`;
+    };
+    img.onerror = () => essaie(i + 1);
+    img.src = `etiquettes/${pistes[i]}.jpg`;
   };
-  img.onerror = () => {
-    boite.insertAdjacentHTML("beforeend",
-      `<span class="ajout-photo">Pour la photo d'étiquette, déposer<br><b>etiquettes/${v.slug}.jpg</b></span>`);
-  };
-  img.src = `etiquettes/${v.slug}.jpg`;
+  essaie(0);
 }
 
 function fermeFiche() {
