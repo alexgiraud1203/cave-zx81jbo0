@@ -1,40 +1,9924 @@
 {
-  "_lisez_moi": "Notes de degustation relevees une par une sur les fiches de cote iDealwine, en consultant le compte d'Alexandre. Le graphique radar est dessine dans un canvas : les notes sont lues a l'ecran, pas extraites du code. Cle : nom du vin dans l'Excel + millesime. Chaque note est un couple [valeur, echelle].",
-  "_sources": {
-    "WA": {"nom": "Wine Advocate (Parker)", "court": "Parker"},
-    "JS": {"nom": "James Suckling", "court": "Suckling"},
-    "JR": {"nom": "Jancis Robinson", "court": "J. Robinson"},
-    "Vinous": {"nom": "Vinous (A. Galloni)", "court": "Vinous"},
-    "Decanter": {"nom": "Decanter", "court": "Decanter"},
-    "WS": {"nom": "Wine Spectator", "court": "W. Spectator"},
-    "RVF": {"nom": "La Revue du vin de France", "court": "RVF"},
-    "BD": {"nom": "Bettane + Desseauve", "court": "Bettane+D."},
-    "JMQ": {"nom": "Jean-Marc Quarin", "court": "J.-M. Quarin"},
-    "Burghound": {"nom": "Burghound", "court": "Burghound"},
-    "iDw": {"nom": "iDealwine", "court": "iDealwine"},
-    "Figaro": {"nom": "Le Figaro Vin", "court": "Le Figaro"},
-    "LePoint": {"nom": "Le Point", "court": "Le Point"},
-    "millesime": {"nom": "Qualité du millésime (iDealwine)", "court": "Millésime"}
+ "_lisez_moi": "Notes de dégustation de la cave. Deux origines : le fichier F_Notes_v3 de COWORK OS (relevé du 10/10/2026, 35 sources) et un relevé iDealwine fait le 30/12/2026 sur les Pétrus. Chaque note est un couple [valeur, échelle]. Les notes appartiennent à leurs auteurs.",
+ "_ordre": [
+  "Wine Advocate",
+  "James Suckling",
+  "Jancis Robinson",
+  "Vinous",
+  "Decanter",
+  "Wine Spectator",
+  "RVF",
+  "Bettane+Desseauve",
+  "Jean-Marc Quarin",
+  "Burghound",
+  "Le Figaro",
+  "Jeb Dunnuck",
+  "Jane Anson",
+  "Wine Independent",
+  "René Gabriel",
+  "Jeff Leve",
+  "Weinwisser",
+  "André Kunz",
+  "Wine Enthusiast",
+  "Yves Beck",
+  "Falstaff",
+  "Vinum",
+  "Le Point",
+  "iDealwine",
+  "Andreas Larsson",
+  "La Tulipe Rouge",
+  "Vertdevin",
+  "Terre de Vins",
+  "Guide Hachette",
+  "Neal Martin",
+  "Stephen Tanzer",
+  "Tim Atkin",
+  "John Gilman",
+  "CellarTracker",
+  "Chateauprimeur",
+  "Vivino"
+ ],
+ "_releve": "2026-12-30",
+ "notes": {
+  "Latour|1961": {
+   "James Suckling": [
+    100,
+    100
+   ],
+   "Jancis Robinson": [
+    20,
+    20
+   ],
+   "René Gabriel": [
+    20,
+    20
+   ],
+   "Vinous": [
+    100,
+    100
+   ],
+   "Wine Advocate": [
+    100,
+    100
+   ],
+   "Wine Spectator": [
+    100,
+    100
+   ]
   },
-  "_releve": "2026-12-30",
-  "notes": {
-    "Petrus|2007": {"WA":[93,100],"WS":[92,100],"BD":[96,100],"Decanter":[92,100],"JR":[17,20],"JS":[94,100],"RVF":[18,20],"Vinous":[99,100],"JMQ":[91,100],"iDw":[91,100],"Burghound":[94,100],"millesime":[14,20]},
-    "Petrus|2008": {"WA":[97,100],"WS":[93,100],"Decanter":[96,100],"JR":[17,20],"JS":[94,100],"RVF":[19,20],"Vinous":[96,100],"JMQ":[93,100],"iDw":[96,100],"Burghound":[94,100],"Figaro":[95,100],"millesime":[15,20]},
-    "Petrus|2009": {"WA":[100,100],"WS":[99,100],"Decanter":[100,100],"JR":[19,20],"JS":[99,100],"RVF":[19,20],"Vinous":[99,100],"JMQ":[96,100],"iDw":[96,100],"Figaro":[100,100],"millesime":[18,20]},
-    "Petrus|2010": {"WA":[100,100],"WS":[97,100],"BD":[98,100],"Decanter":[98,100],"JR":[18,20],"JS":[100,100],"RVF":[20,20],"Vinous":[99,100],"JMQ":[96,100],"Burghound":[100,100],"Figaro":[98,100],"millesime":[19,20]},
-    "Petrus|2011": {"WA":[95,100],"WS":[91,100],"BD":[96,100],"Decanter":[91,100],"JR":[16,20],"JS":[95,100],"RVF":[18,20],"LePoint":[17,20],"Vinous":[99,100],"JMQ":[94,100],"Burghound":[95,100],"Figaro":[96,100],"millesime":[16,20]},
-    "Petrus|2012": {"WA":[96,100],"WS":[95,100],"Decanter":[95,100],"JR":[18,20],"JS":[96,100],"RVF":[96,100],"Vinous":[94,100],"JMQ":[95,100],"Figaro":[97,100],"millesime":[15,20]},
-    "Petrus|2013": {"WA":[91,100],"WS":[92,100],"BD":[96,100],"Decanter":[90,100],"JR":[17,20],"JS":[94,100],"RVF":[18,20],"Vinous":[90,100],"JMQ":[92,100],"Figaro":[96,100],"millesime":[14,20]},
-    "Petrus|2014": {"WA":[93,100],"WS":[95,100],"BD":[97,100],"Decanter":[95,100],"JR":[18,20],"JS":[98,100],"RVF":[96,100],"Vinous":[93,100],"JMQ":[95,100],"Figaro":[96,100],"millesime":[16,20]},
-    "Petrus|2015": {"WA":[100,100],"WS":[96,100],"Decanter":[100,100],"JR":[19,20],"JS":[100,100],"RVF":[99,100],"Vinous":[97,100],"JMQ":[98,100],"Figaro":[99,100],"millesime":[18,20]},
-    "Petrus|2016": {"WA":[100,100],"WS":[96,100],"Decanter":[99,100],"JR":[18,20],"JS":[100,100],"Vinous":[99,100],"JMQ":[98,100],"millesime":[18,20]},
-    "Petrus|2017": {"WA":[98,100],"WS":[98,100],"Decanter":[97,100],"JR":[17,20],"JS":[98,100],"Vinous":[95,100],"JMQ":[98,100],"Figaro":[98,100],"millesime":[16,20]},
-    "Petrus|2018": {"WA":[100,100],"WS":[96,100],"Decanter":[97,100],"JR":[19,20],"JS":[98,100],"RVF":[97,100],"Vinous":[100,100],"JMQ":[98,100],"millesime":[17,20]},
-    "Petrus|2019": {"WA":[96,100],"WS":[97,100],"Decanter":[98,100],"JR":[17,20],"Vinous":[98,100],"JMQ":[97,100],"Figaro":[99,100],"millesime":[17,20]},
-    "Petrus|2020": {"WA":[100,100],"WS":[96,100],"Decanter":[100,100],"JR":[18,20],"JS":[100,100],"Vinous":[99,100],"JMQ":[98,100],"Figaro":[99,100],"millesime":[17,20]},
-    "Petrus|2021": {"WA":[96,100],"Decanter":[91,100],"JR":[17,20],"JS":[97,100],"Vinous":[94,100],"JMQ":[96,100],"Figaro":[97,100],"millesime":[16,20]},
-    "Petrus|2022": {"WA":[99,100],"WS":[97,100],"JR":[19,20],"JS":[100,100],"RVF":[97,100],"Vinous":[95,100],"JMQ":[100,100],"iDw":[99,100],"Burghound":[100,100],"Figaro":[99,100],"millesime":[19,20]},
-    "Petrus|2023": {"WA":[98,100],"JS":[100,100],"JR":[18,20],"Vinous":[97,100],"Figaro":[98,100],"millesime":[16,20]}
+  "Latour|1966": {
+   "John Gilman": [
+    96,
+    100
+   ],
+   "Vinous": [
+    95,
+    100
+   ],
+   "Wine Advocate": [
+    96,
+    100
+   ]
   },
-  "_non_cotes": ["Petrus 2024 : millesime pas encore cote par iDealwine (page inexistante au 30/12/2026)"]
+  "Margaux|1971": {
+   "Vivino": [
+    4.4,
+    100
+   ]
+  },
+  "Cantenac Brown|1990": {
+   "Wine Spectator": [
+    93,
+    100
+   ]
+  },
+  "Guiraud|1990": {
+   "René Gabriel": [
+    18,
+    20
+   ],
+   "Wine Advocate": [
+    89,
+    100
+   ],
+   "Wine Spectator": [
+    91,
+    100
+   ]
+  },
+  "La Lagune|1993": {
+   "René Gabriel": [
+    15,
+    20
+   ],
+   "Wine Advocate": [
+    86.5,
+    100
+   ]
+  },
+  "Yquem|1994": {
+   "René Gabriel": [
+    14,
+    20
+   ],
+   "Wine Advocate": [
+    90,
+    100
+   ],
+   "Wine Spectator": [
+    87,
+    100
+   ]
+  },
+  "Cantenac Brown|1995": {
+   "Jancis Robinson": [
+    16.5,
+    20
+   ],
+   "René Gabriel": [
+    16,
+    20
+   ],
+   "Wine Spectator": [
+    88,
+    100
+   ]
+  },
+  "Clos de l'Oratoire|1995": {
+   "Jancis Robinson": [
+    16,
+    20
+   ],
+   "René Gabriel": [
+    16,
+    20
+   ],
+   "Wine Advocate": [
+    89,
+    100
+   ],
+   "Wine Spectator": [
+    92,
+    100
+   ]
+  },
+  "Yquem|1996": {
+   "Jancis Robinson": [
+    18.5,
+    20
+   ],
+   "Jean-Marc Quarin": [
+    88,
+    100
+   ],
+   "Jeff Leve": [
+    95,
+    100
+   ],
+   "René Gabriel": [
+    16,
+    20
+   ],
+   "Wine Advocate": [
+    95,
+    100
+   ],
+   "Wine Independent": [
+    97,
+    100
+   ],
+   "Vinous": [
+    93,
+    100
+   ],
+   "Weinwisser": [
+    16,
+    20
+   ],
+   "Wine Spectator": [
+    96,
+    100
+   ]
+  },
+  "Smith Ht Lafitte|1997": {
+   "Jancis Robinson": [
+    16.5,
+    20
+   ]
+  },
+  "Beauregard|1998": {
+   "Wine Spectator": [
+    92,
+    100
+   ]
+  },
+  "Beychevelle|1998": {
+   "André Kunz": [
+    16,
+    20
+   ],
+   "Jean-Marc Quarin": [
+    87,
+    100
+   ],
+   "Jeff Leve": [
+    89,
+    100
+   ],
+   "Le Figaro": [
+    93,
+    100
+   ],
+   "René Gabriel": [
+    17,
+    20
+   ],
+   "Wine Independent": [
+    89,
+    100
+   ],
+   "Weinwisser": [
+    17,
+    20
+   ],
+   "Wine Advocate": [
+    87,
+    100
+   ],
+   "Wine Spectator": [
+    84,
+    100
+   ]
+  },
+  "Cantemerle|1998": {
+   "André Kunz": [
+    15,
+    20
+   ],
+   "Jean-Marc Quarin": [
+    87,
+    100
+   ],
+   "René Gabriel": [
+    17,
+    20
+   ],
+   "Weinwisser": [
+    17,
+    20
+   ],
+   "Wine Advocate": [
+    84,
+    100
+   ],
+   "Wine Spectator": [
+    79,
+    100
+   ]
+  },
+  "Carbonnieux|1998": {
+   "André Kunz": [
+    17,
+    20
+   ],
+   "Jean-Marc Quarin": [
+    88,
+    100
+   ],
+   "René Gabriel": [
+    16,
+    20
+   ],
+   "Weinwisser": [
+    16,
+    20
+   ],
+   "Wine Advocate": [
+    87,
+    100
+   ],
+   "Wine Spectator": [
+    86,
+    100
+   ]
+  },
+  "Chasse Spleen|1998": {
+   "René Gabriel": [
+    17,
+    20
+   ],
+   "Wine Spectator": [
+    87,
+    100
+   ]
+  },
+  "Connetable de Talbot|1998": {
+   "Vivino": [
+    3.9,
+    100
+   ]
+  },
+  "De Sales|1998": {
+   "Jancis Robinson": [
+    14,
+    20
+   ],
+   "René Gabriel": [
+    16,
+    20
+   ],
+   "Wine Advocate": [
+    88,
+    100
+   ]
+  },
+  "Ducru Baucaillou|1998": {
+   "René Gabriel": [
+    19,
+    20
+   ],
+   "Wine Advocate": [
+    91,
+    100
+   ],
+   "Wine Spectator": [
+    88,
+    100
+   ]
+  },
+  "Gazin|1998": {
+   "CellarTracker": [
+    90,
+    100
+   ],
+   "Wine Advocate": [
+    90,
+    100
+   ],
+   "Wine Spectator": [
+    90,
+    100
+   ]
+  },
+  "Grand Puy Ducasse|1998": {
+   "René Gabriel": [
+    16,
+    20
+   ],
+   "Wine Advocate": [
+    87,
+    100
+   ],
+   "Wine Spectator": [
+    81,
+    100
+   ]
+  },
+  "Gruaud Larose|1998": {
+   "James Suckling": [
+    92,
+    100
+   ],
+   "René Gabriel": [
+    18,
+    20
+   ],
+   "Wine Advocate": [
+    88,
+    100
+   ],
+   "Wine Spectator": [
+    86,
+    100
+   ]
+  },
+  "L'arrosée|1998": {
+   "Wine Advocate": [
+    86,
+    100
+   ],
+   "Wine Spectator": [
+    88,
+    100
+   ]
+  },
+  "La Croix du Casse|1998": {
+   "Guide Hachette": [
+    1,
+    100
+   ]
+  },
+  "Lacoste Borie|1998": {
+   "Vivino": [
+    4.1,
+    100
+   ]
+  },
+  "Pavillon rouge|1998": {
+   "René Gabriel": [
+    17,
+    20
+   ],
+   "Wine Advocate": [
+    87.8,
+    100
+   ],
+   "Wine Spectator": [
+    86,
+    100
+   ]
+  },
+  "Petrus|1998": {
+   "Wine Advocate": [
+    98,
+    100
+   ]
+  },
+  "Talbot|1998": {
+   "René Gabriel": [
+    17,
+    20
+   ],
+   "Wine Advocate": [
+    88,
+    100
+   ],
+   "Wine Spectator": [
+    88,
+    100
+   ]
+  },
+  "Vieux Ch St André|1998": {
+   "Guide Hachette": [
+    2,
+    100
+   ]
+  },
+  "Lafleur Pétrus|1999": {
+   "Jancis Robinson": [
+    16.5,
+    20
+   ],
+   "Vinous": [
+    88,
+    100
+   ],
+   "Wine Advocate": [
+    89,
+    100
+   ],
+   "Wine Spectator": [
+    88,
+    100
+   ]
+  },
+  "Carbonnieux|2000": {
+   "Jancis Robinson": [
+    15.5,
+    20
+   ],
+   "René Gabriel": [
+    16,
+    20
+   ],
+   "Wine Advocate": [
+    89,
+    100
+   ],
+   "Wine Spectator": [
+    85,
+    100
+   ]
+  },
+  "Chauvin|2000": {
+   "Wine Advocate": [
+    92,
+    100
+   ]
+  },
+  "Château Marquis de Terme|2000": {
+   "Jancis Robinson": [
+    17,
+    20
+   ],
+   "René Gabriel": [
+    16,
+    20
+   ],
+   "Wine Advocate": [
+    87,
+    100
+   ],
+   "Wine Spectator": [
+    92,
+    100
+   ]
+  },
+  "Connetable de Talbot|2000": {
+   "Wine Spectator": [
+    88,
+    100
+   ]
+  },
+  "De Sales|2000": {
+   "Jancis Robinson": [
+    16,
+    20
+   ],
+   "René Gabriel": [
+    11,
+    20
+   ],
+   "Wine Advocate": [
+    89,
+    100
+   ],
+   "Wine Spectator": [
+    88,
+    100
+   ]
+  },
+  "Giscours|2000": {
+   "Jancis Robinson": [
+    17.5,
+    20
+   ],
+   "René Gabriel": [
+    19,
+    20
+   ],
+   "Wine Advocate": [
+    92,
+    100
+   ],
+   "Wine Spectator": [
+    93,
+    100
+   ]
+  },
+  "Gruaud Larose|2000": {
+   "André Kunz": [
+    19,
+    20
+   ],
+   "Jancis Robinson": [
+    15.5,
+    20
+   ],
+   "Jane Anson": [
+    95,
+    100
+   ],
+   "Jean-Marc Quarin": [
+    92,
+    100
+   ],
+   "Jeb Dunnuck": [
+    92,
+    100
+   ],
+   "Jeff Leve": [
+    93,
+    100
+   ],
+   "RVF": [
+    96,
+    100
+   ],
+   "René Gabriel": [
+    19,
+    20
+   ],
+   "Wine Advocate": [
+    94,
+    100
+   ],
+   "Wine Independent": [
+    94,
+    100
+   ],
+   "Vinous": [
+    93,
+    100
+   ],
+   "Wine Enthusiast": [
+    88,
+    100
+   ],
+   "Wine Spectator": [
+    93,
+    100
+   ]
+  },
+  "Hosanna|2000": {
+   "James Suckling": [
+    95,
+    100
+   ],
+   "Jancis Robinson": [
+    17.5,
+    20
+   ],
+   "Neal Martin": [
+    94,
+    100
+   ],
+   "Vinous": [
+    92.5,
+    100
+   ],
+   "Wine Advocate": [
+    96,
+    100
+   ],
+   "Wine Spectator": [
+    95,
+    100
+   ]
+  },
+  "La Croix du Casse|2000": {
+   "Wine Spectator": [
+    92,
+    100
+   ]
+  },
+  "Lafleur Pétrus|2000": {
+   "Wine Advocate": [
+    93,
+    100
+   ],
+   "Wine Spectator": [
+    93,
+    100
+   ]
+  },
+  "Lalande Borie|2000": {
+   "Vivino": [
+    4.3,
+    100
+   ]
+  },
+  "Maucaillou|2000": {
+   "Bettane+Desseauve": [
+    90,
+    100
+   ],
+   "Vinous": [
+    91,
+    100
+   ]
+  },
+  "Mouton Rothschild|2000": {
+   "André Kunz": [
+    20,
+    20
+   ],
+   "Bettane+Desseauve": [
+    19,
+    20
+   ],
+   "Decanter": [
+    96,
+    100
+   ],
+   "James Suckling": [
+    93,
+    100
+   ],
+   "Jancis Robinson": [
+    17.5,
+    20
+   ],
+   "Jean-Marc Quarin": [
+    98,
+    100
+   ],
+   "Jeb Dunnuck": [
+    98,
+    100
+   ],
+   "Jeff Leve": [
+    95,
+    100
+   ],
+   "RVF": [
+    97,
+    100
+   ],
+   "René Gabriel": [
+    19,
+    20
+   ],
+   "Vinous": [
+    91,
+    100
+   ],
+   "Weinwisser": [
+    19,
+    20
+   ],
+   "Wine Advocate": [
+    97,
+    100
+   ],
+   "Wine Enthusiast": [
+    97,
+    100
+   ],
+   "Wine Spectator": [
+    93,
+    100
+   ]
+  },
+  "Pavillon rouge|2000": {
+   "Jancis Robinson": [
+    17,
+    20
+   ],
+   "Jeff Leve": [
+    88,
+    100
+   ],
+   "René Gabriel": [
+    17,
+    20
+   ],
+   "Wine Advocate": [
+    89,
+    100
+   ],
+   "Wine Spectator": [
+    94,
+    100
+   ]
+  },
+  "Petrus|2000": {
+   "André Kunz": [
+    20,
+    20
+   ],
+   "Bettane+Desseauve": [
+    19,
+    20
+   ],
+   "Decanter": [
+    98,
+    100
+   ],
+   "Falstaff": [
+    98,
+    100
+   ],
+   "Jancis Robinson": [
+    19,
+    20
+   ],
+   "Jane Anson": [
+    98,
+    100
+   ],
+   "Jean-Marc Quarin": [
+    100,
+    100
+   ],
+   "Jeff Leve": [
+    100,
+    100
+   ],
+   "RVF": [
+    100,
+    100
+   ],
+   "René Gabriel": [
+    20,
+    20
+   ],
+   "Vinous": [
+    96,
+    100
+   ],
+   "Weinwisser": [
+    20,
+    20
+   ],
+   "Wine Advocate": [
+    100,
+    100
+   ],
+   "Wine Enthusiast": [
+    98,
+    100
+   ],
+   "Wine Spectator": [
+    98,
+    100
+   ]
+  },
+  "Smith Ht Lafitte|2000": {
+   "Jancis Robinson": [
+    17,
+    20
+   ],
+   "René Gabriel": [
+    18,
+    20
+   ],
+   "Wine Advocate": [
+    95,
+    100
+   ],
+   "Wine Spectator": [
+    90,
+    100
+   ]
+  },
+  "Talbot|2000": {
+   "Jancis Robinson": [
+    17.5,
+    20
+   ],
+   "René Gabriel": [
+    18,
+    20
+   ],
+   "Wine Advocate": [
+    93,
+    100
+   ],
+   "Wine Spectator": [
+    93,
+    100
+   ]
+  },
+  "Tourelles de Longueville|2000": {
+   "René Gabriel": [
+    15,
+    20
+   ],
+   "Wine Spectator": [
+    88,
+    100
+   ]
+  },
+  "Vieux Ch St André|2000": {
+   "Vivino": [
+    4.2,
+    100
+   ]
+  },
+  "Vieux Ch des Templiers|2000": {
+   "Vivino": [
+    3.8,
+    100
+   ]
+  },
+  "Branaire Ducru|2001": {
+   "Jancis Robinson": [
+    15.5,
+    20
+   ],
+   "René Gabriel": [
+    16,
+    20
+   ],
+   "Wine Advocate": [
+    91,
+    100
+   ],
+   "Wine Spectator": [
+    90,
+    100
+   ]
+  },
+  "Cantenac Brown|2001": {
+   "Jancis Robinson": [
+    15,
+    20
+   ],
+   "René Gabriel": [
+    17,
+    20
+   ],
+   "Wine Advocate": [
+    88,
+    100
+   ],
+   "Wine Spectator": [
+    90,
+    100
+   ]
+  },
+  "Clos du Marquis|2001": {
+   "Jancis Robinson": [
+    16.5,
+    20
+   ],
+   "RVF": [
+    93,
+    100
+   ],
+   "René Gabriel": [
+    16,
+    20
+   ],
+   "Vinous": [
+    89,
+    100
+   ],
+   "Wine Advocate": [
+    89,
+    100
+   ],
+   "Wine Spectator": [
+    92,
+    100
+   ]
+  },
+  "Guiraud|2001": {
+   "Decanter": [
+    93,
+    100
+   ],
+   "James Suckling": [
+    95,
+    100
+   ],
+   "Jancis Robinson": [
+    17,
+    20
+   ],
+   "René Gabriel": [
+    18,
+    20
+   ],
+   "Wine Advocate": [
+    92,
+    100
+   ],
+   "Wine Spectator": [
+    96,
+    100
+   ]
+  },
+  "Issan|2001": {
+   "Bettane+Desseauve": [
+    15,
+    20
+   ],
+   "Decanter": [
+    95,
+    100
+   ],
+   "James Suckling": [
+    93,
+    100
+   ],
+   "Jancis Robinson": [
+    15.5,
+    20
+   ],
+   "Jean-Marc Quarin": [
+    90,
+    100
+   ],
+   "Jeff Leve": [
+    89,
+    100
+   ],
+   "RVF": [
+    90,
+    100
+   ],
+   "René Gabriel": [
+    16,
+    20
+   ],
+   "Weinwisser": [
+    16,
+    20
+   ],
+   "Wine Advocate": [
+    89,
+    100
+   ],
+   "Wine Enthusiast": [
+    91,
+    100
+   ],
+   "Wine Spectator": [
+    90,
+    100
+   ]
+  },
+  "La Tour Blanche|2001": {
+   "Wine Advocate": [
+    97,
+    100
+   ]
+  },
+  "Liot|2001": {
+   "Jean-Marc Quarin": [
+    81,
+    100
+   ],
+   "Wine Advocate": [
+    89,
+    100
+   ],
+   "Vinous": [
+    85,
+    100
+   ],
+   "Wine Spectator": [
+    91,
+    100
+   ]
+  },
+  "Mouton Rothschild|2001": {
+   "André Kunz": [
+    18,
+    20
+   ],
+   "Bettane+Desseauve": [
+    18,
+    20
+   ],
+   "James Suckling": [
+    94,
+    100
+   ],
+   "Jancis Robinson": [
+    17.5,
+    20
+   ],
+   "Jane Anson": [
+    95,
+    100
+   ],
+   "Jean-Marc Quarin": [
+    94,
+    100
+   ],
+   "Jeb Dunnuck": [
+    94,
+    100
+   ],
+   "Jeff Leve": [
+    92,
+    100
+   ],
+   "Le Figaro": [
+    95,
+    100
+   ],
+   "RVF": [
+    94,
+    100
+   ],
+   "René Gabriel": [
+    19,
+    20
+   ],
+   "Wine Independent": [
+    91,
+    100
+   ],
+   "Weinwisser": [
+    17,
+    20
+   ],
+   "Wine Advocate": [
+    89,
+    100
+   ],
+   "Wine Spectator": [
+    94,
+    100
+   ]
+  },
+  "Petrus|2001": {
+   "Jancis Robinson": [
+    19,
+    20
+   ],
+   "René Gabriel": [
+    19,
+    20
+   ],
+   "Wine Advocate": [
+    95,
+    100
+   ],
+   "Wine Spectator": [
+    95,
+    100
+   ]
+  },
+  "Rieussec|2001": {
+   "James Suckling": [
+    100,
+    100
+   ],
+   "Jancis Robinson": [
+    19,
+    20
+   ],
+   "René Gabriel": [
+    19,
+    20
+   ],
+   "Wine Advocate": [
+    93,
+    100
+   ],
+   "Wine Spectator": [
+    100,
+    100
+   ]
+  },
+  "Suduiraut|2001": {
+   "James Suckling": [
+    93,
+    100
+   ],
+   "Jancis Robinson": [
+    18,
+    20
+   ],
+   "René Gabriel": [
+    19,
+    20
+   ],
+   "Vinous": [
+    94,
+    100
+   ],
+   "Wine Advocate": [
+    94,
+    100
+   ],
+   "Wine Spectator": [
+    98,
+    100
+   ]
+  },
+  "Branaire Ducru|2002": {
+   "Jancis Robinson": [
+    16.5,
+    20
+   ],
+   "René Gabriel": [
+    16,
+    20
+   ],
+   "Vinous": [
+    87,
+    100
+   ],
+   "Wine Advocate": [
+    90,
+    100
+   ],
+   "Wine Spectator": [
+    88,
+    100
+   ]
+  },
+  "Carruades de Lafite|2002": {
+   "Jancis Robinson": [
+    16,
+    20
+   ],
+   "René Gabriel": [
+    17,
+    20
+   ],
+   "Wine Advocate": [
+    87,
+    100
+   ],
+   "Wine Spectator": [
+    87,
+    100
+   ]
+  },
+  "Cos d'Estournel|2002": {
+   "Bettane+Desseauve": [
+    16,
+    20
+   ],
+   "Decanter": [
+    92,
+    100
+   ],
+   "James Suckling": [
+    94,
+    100
+   ],
+   "Jancis Robinson": [
+    17,
+    20
+   ],
+   "Jean-Marc Quarin": [
+    88,
+    100
+   ],
+   "Jeff Leve": [
+    94,
+    100
+   ],
+   "René Gabriel": [
+    18,
+    20
+   ],
+   "Wine Advocate": [
+    94,
+    100
+   ],
+   "Vinous": [
+    93,
+    100
+   ],
+   "Weinwisser": [
+    19,
+    20
+   ],
+   "Wine Spectator": [
+    93,
+    100
+   ]
+  },
+  "Haut Brion|2002": {
+   "Jancis Robinson": [
+    17.5,
+    20
+   ],
+   "René Gabriel": [
+    18,
+    20
+   ],
+   "Wine Advocate": [
+    93,
+    100
+   ],
+   "Wine Spectator": [
+    93,
+    100
+   ]
+  },
+  "Lafite Rothschild|2002": {
+   "André Kunz": [
+    18,
+    20
+   ],
+   "Bettane+Desseauve": [
+    18,
+    20
+   ],
+   "Decanter": [
+    93,
+    100
+   ],
+   "Jancis Robinson": [
+    17,
+    20
+   ],
+   "Jean-Marc Quarin": [
+    88,
+    100
+   ],
+   "Jeff Leve": [
+    94,
+    100
+   ],
+   "René Gabriel": [
+    19,
+    20
+   ],
+   "Weinwisser": [
+    18,
+    20
+   ],
+   "Wine Advocate": [
+    94,
+    100
+   ],
+   "Wine Spectator": [
+    95,
+    100
+   ]
+  },
+  "Latour|2002": {
+   "Jancis Robinson": [
+    18,
+    20
+   ],
+   "René Gabriel": [
+    19,
+    20
+   ],
+   "Vinous": [
+    94,
+    100
+   ],
+   "Wine Advocate": [
+    94,
+    100
+   ],
+   "Wine Spectator": [
+    96,
+    100
+   ]
+  },
+  "Lynch Bages|2002": {
+   "Jancis Robinson": [
+    17.5,
+    20
+   ],
+   "René Gabriel": [
+    17,
+    20
+   ],
+   "Vinous": [
+    88,
+    100
+   ],
+   "Wine Advocate": [
+    87,
+    100
+   ],
+   "Wine Spectator": [
+    91,
+    100
+   ]
+  },
+  "Margaux|2002": {
+   "André Kunz": [
+    17,
+    20
+   ],
+   "Bettane+Desseauve": [
+    17.5,
+    20
+   ],
+   "Decanter": [
+    94,
+    100
+   ],
+   "Jancis Robinson": [
+    17,
+    20
+   ],
+   "Jean-Marc Quarin": [
+    89,
+    100
+   ],
+   "Jeff Leve": [
+    93,
+    100
+   ],
+   "René Gabriel": [
+    18,
+    20
+   ],
+   "Wine Advocate": [
+    93,
+    100
+   ],
+   "Weinwisser": [
+    18,
+    20
+   ],
+   "Wine Spectator": [
+    92,
+    100
+   ]
+  },
+  "Mouton Rothschild|2002": {
+   "Bettane+Desseauve": [
+    17.5,
+    20
+   ],
+   "James Suckling": [
+    93,
+    100
+   ],
+   "Jancis Robinson": [
+    16.5,
+    20
+   ],
+   "René Gabriel": [
+    20,
+    20
+   ],
+   "Wine Advocate": [
+    91,
+    100
+   ],
+   "Wine Spectator": [
+    91,
+    100
+   ]
+  },
+  "Petrus|2002": {
+   "Jancis Robinson": [
+    18,
+    20
+   ],
+   "René Gabriel": [
+    18,
+    20
+   ],
+   "Wine Advocate": [
+    90,
+    100
+   ],
+   "Wine Spectator": [
+    93,
+    100
+   ]
+  },
+  "Branaire Ducru|2003": {
+   "James Suckling": [
+    94,
+    100
+   ],
+   "Jancis Robinson": [
+    15.5,
+    20
+   ],
+   "René Gabriel": [
+    18,
+    20
+   ],
+   "Vinous": [
+    92,
+    100
+   ],
+   "Wine Advocate": [
+    94,
+    100
+   ],
+   "Wine Spectator": [
+    93,
+    100
+   ]
+  },
+  "Cos d'Estournel|2003": {
+   "André Kunz": [
+    19,
+    20
+   ],
+   "Bettane+Desseauve": [
+    17,
+    20
+   ],
+   "Decanter": [
+    92,
+    100
+   ],
+   "James Suckling": [
+    98,
+    100
+   ],
+   "Jancis Robinson": [
+    17.5,
+    20
+   ],
+   "Jean-Marc Quarin": [
+    94,
+    100
+   ],
+   "Jeff Leve": [
+    97,
+    100
+   ],
+   "René Gabriel": [
+    20,
+    20
+   ],
+   "Wine Advocate": [
+    97,
+    100
+   ],
+   "Vinous": [
+    96,
+    100
+   ],
+   "Weinwisser": [
+    19,
+    20
+   ],
+   "Wine Enthusiast": [
+    95,
+    100
+   ],
+   "Wine Spectator": [
+    93,
+    100
+   ]
+  },
+  "Giscours|2003": {
+   "James Suckling": [
+    93,
+    100
+   ],
+   "Jancis Robinson": [
+    15.5,
+    20
+   ],
+   "René Gabriel": [
+    19,
+    20
+   ],
+   "Wine Advocate": [
+    88,
+    100
+   ],
+   "Wine Spectator": [
+    91,
+    100
+   ]
+  },
+  "Gruaud Larose|2003": {
+   "James Suckling": [
+    91,
+    100
+   ],
+   "Jancis Robinson": [
+    16.5,
+    20
+   ],
+   "René Gabriel": [
+    19,
+    20
+   ],
+   "Vinous": [
+    89,
+    100
+   ],
+   "Wine Advocate": [
+    88,
+    100
+   ],
+   "Wine Spectator": [
+    92,
+    100
+   ]
+  },
+  "Lafon Rochet|2003": {
+   "James Suckling": [
+    93,
+    100
+   ],
+   "Jancis Robinson": [
+    15,
+    20
+   ],
+   "René Gabriel": [
+    18,
+    20
+   ],
+   "Wine Advocate": [
+    89,
+    100
+   ],
+   "Wine Spectator": [
+    90,
+    100
+   ]
+  },
+  "Latour Martillac|2003": {
+   "Jancis Robinson": [
+    16.5,
+    20
+   ],
+   "René Gabriel": [
+    18,
+    20
+   ],
+   "Wine Advocate": [
+    89,
+    100
+   ],
+   "Wine Spectator": [
+    87,
+    100
+   ]
+  },
+  "Margaux|2003": {
+   "André Kunz": [
+    19,
+    20
+   ],
+   "Bettane+Desseauve": [
+    19,
+    20
+   ],
+   "Decanter": [
+    97,
+    100
+   ],
+   "James Suckling": [
+    97,
+    100
+   ],
+   "Jancis Robinson": [
+    17,
+    20
+   ],
+   "Jane Anson": [
+    95,
+    100
+   ],
+   "Jean-Marc Quarin": [
+    95,
+    100
+   ],
+   "Jeff Leve": [
+    99,
+    100
+   ],
+   "René Gabriel": [
+    19,
+    20
+   ],
+   "Wine Advocate": [
+    98,
+    100
+   ],
+   "Wine Independent": [
+    97,
+    100
+   ],
+   "Vinous": [
+    96,
+    100
+   ],
+   "Vinum": [
+    20,
+    20
+   ],
+   "Weinwisser": [
+    19,
+    20
+   ],
+   "Wine Enthusiast": [
+    96,
+    100
+   ],
+   "Wine Spectator": [
+    95,
+    100
+   ]
+  },
+  "Mouton Rothschild|2003": {
+   "Bettane+Desseauve": [
+    18,
+    20
+   ],
+   "James Suckling": [
+    96,
+    100
+   ],
+   "Jancis Robinson": [
+    16.5,
+    20
+   ],
+   "Jean-Marc Quarin": [
+    94,
+    100
+   ],
+   "Jeff Leve": [
+    96,
+    100
+   ],
+   "René Gabriel": [
+    19,
+    20
+   ],
+   "Wine Advocate": [
+    91,
+    100
+   ],
+   "Vinous": [
+    95,
+    100
+   ],
+   "Wine Enthusiast": [
+    94,
+    100
+   ],
+   "Wine Spectator": [
+    94,
+    100
+   ]
+  },
+  "Petrus|2003": {
+   "Wine Spectator": [
+    98,
+    100
+   ]
+  },
+  "Phélan Ségur|2003": {
+   "James Suckling": [
+    90,
+    100
+   ],
+   "Jancis Robinson": [
+    14,
+    20
+   ],
+   "René Gabriel": [
+    18,
+    20
+   ],
+   "Wine Advocate": [
+    89,
+    100
+   ],
+   "Wine Spectator": [
+    91,
+    100
+   ]
+  },
+  "Rieussec|2003": {
+   "Bettane+Desseauve": [
+    18,
+    20
+   ],
+   "James Suckling": [
+    97,
+    100
+   ],
+   "Jancis Robinson": [
+    17,
+    20
+   ],
+   "Jean-Marc Quarin": [
+    93,
+    100
+   ],
+   "Jeff Leve": [
+    94,
+    100
+   ],
+   "René Gabriel": [
+    18,
+    20
+   ],
+   "Wine Advocate": [
+    96,
+    100
+   ],
+   "Weinwisser": [
+    18,
+    20
+   ],
+   "Wine Spectator": [
+    97,
+    100
+   ]
+  },
+  "Sociando Mallet|2003": {
+   "Jancis Robinson": [
+    14.5,
+    20
+   ],
+   "René Gabriel": [
+    18,
+    20
+   ],
+   "Vinous": [
+    93,
+    100
+   ],
+   "Wine Advocate": [
+    90,
+    100
+   ],
+   "Wine Spectator": [
+    92,
+    100
+   ]
+  },
+  "Yquem|2003": {
+   "André Kunz": [
+    19,
+    20
+   ],
+   "Bettane+Desseauve": [
+    19,
+    20
+   ],
+   "James Suckling": [
+    98,
+    100
+   ],
+   "Jancis Robinson": [
+    20,
+    20
+   ],
+   "Jean-Marc Quarin": [
+    94,
+    100
+   ],
+   "Jeff Leve": [
+    97,
+    100
+   ],
+   "René Gabriel": [
+    19,
+    20
+   ],
+   "Wine Advocate": [
+    96,
+    100
+   ],
+   "Wine Independent": [
+    96,
+    100
+   ],
+   "Vinous": [
+    93,
+    100
+   ],
+   "Wine Spectator": [
+    97,
+    100
+   ],
+   "Yves Beck": [
+    95,
+    100
+   ]
+  },
+  "De Sales|2004": {
+   "Vivino": [
+    3.8,
+    100
+   ]
+  },
+  "Mouton Rothschild|2004": {
+   "André Kunz": [
+    19,
+    20
+   ],
+   "Bettane+Desseauve": [
+    18,
+    20
+   ],
+   "Decanter": [
+    95,
+    100
+   ],
+   "Falstaff": [
+    92,
+    100
+   ],
+   "James Suckling": [
+    94,
+    100
+   ],
+   "Jancis Robinson": [
+    18,
+    20
+   ],
+   "Jean-Marc Quarin": [
+    95,
+    100
+   ],
+   "Jeff Leve": [
+    93,
+    100
+   ],
+   "René Gabriel": [
+    19,
+    20
+   ],
+   "Wine Advocate": [
+    92,
+    100
+   ],
+   "Vinous": [
+    93,
+    100
+   ],
+   "Weinwisser": [
+    18,
+    20
+   ],
+   "Wine Enthusiast": [
+    93,
+    100
+   ],
+   "Wine Spectator": [
+    95,
+    100
+   ]
+  },
+  "Petrus|2004": {
+   "André Kunz": [
+    19,
+    20
+   ],
+   "Bettane+Desseauve": [
+    17.5,
+    20
+   ],
+   "Jancis Robinson": [
+    18,
+    20
+   ],
+   "Jean-Marc Quarin": [
+    96,
+    100
+   ],
+   "René Gabriel": [
+    18,
+    20
+   ],
+   "Wine Advocate": [
+    93,
+    100
+   ],
+   "Weinwisser": [
+    18,
+    20
+   ],
+   "Wine Enthusiast": [
+    97,
+    100
+   ],
+   "Wine Spectator": [
+    93,
+    100
+   ]
+  },
+  "Clos Fourtet|2006": {
+   "Jancis Robinson": [
+    16.5,
+    20
+   ],
+   "René Gabriel": [
+    17,
+    20
+   ],
+   "Wine Advocate": [
+    93,
+    100
+   ],
+   "Wine Spectator": [
+    90,
+    100
+   ]
+  },
+  "Mouton Rothschild|2006": {
+   "André Kunz": [
+    19,
+    20
+   ],
+   "Bettane+Desseauve": [
+    19,
+    20
+   ],
+   "Decanter": [
+    95,
+    100
+   ],
+   "James Suckling": [
+    95,
+    100
+   ],
+   "Jancis Robinson": [
+    16.5,
+    20
+   ],
+   "Jean-Marc Quarin": [
+    93,
+    100
+   ],
+   "Jeb Dunnuck": [
+    96,
+    100
+   ],
+   "Jeff Leve": [
+    95,
+    100
+   ],
+   "René Gabriel": [
+    19,
+    20
+   ],
+   "Vinous": [
+    93,
+    100
+   ],
+   "Weinwisser": [
+    19,
+    20
+   ],
+   "Wine Advocate": [
+    96,
+    100
+   ],
+   "Wine Enthusiast": [
+    97,
+    100
+   ],
+   "Wine Spectator": [
+    95,
+    100
+   ]
+  },
+  "Petrus|2006": {
+   "Jancis Robinson": [
+    16,
+    20
+   ],
+   "René Gabriel": [
+    19,
+    20
+   ],
+   "Wine Advocate": [
+    96,
+    100
+   ],
+   "Wine Spectator": [
+    94,
+    100
+   ]
+  },
+  "Providence|2006": {
+   "Vinous": [
+    90.5,
+    100
+   ]
+  },
+  "Brown|2007": {
+   "Vivino": [
+    4.3,
+    100
+   ]
+  },
+  "Carbonnieux|2007": {
+   "Jancis Robinson": [
+    16.5,
+    20
+   ],
+   "René Gabriel": [
+    17,
+    20
+   ],
+   "Wine Advocate": [
+    89,
+    100
+   ],
+   "Wine Spectator": [
+    88,
+    100
+   ]
+  },
+  "Giscours|2007": {
+   "James Suckling": [
+    91,
+    100
+   ],
+   "Jancis Robinson": [
+    15,
+    20
+   ],
+   "René Gabriel": [
+    18,
+    20
+   ],
+   "Wine Advocate": [
+    88,
+    100
+   ],
+   "Wine Spectator": [
+    89,
+    100
+   ]
+  },
+  "Guiraud|2007": {
+   "Jancis Robinson": [
+    17.5,
+    20
+   ],
+   "René Gabriel": [
+    19,
+    20
+   ],
+   "Wine Advocate": [
+    94,
+    100
+   ],
+   "Wine Spectator": [
+    91,
+    100
+   ]
+  },
+  "Latour Martillac|2007": {
+   "James Suckling": [
+    91,
+    100
+   ],
+   "Jancis Robinson": [
+    15,
+    20
+   ],
+   "René Gabriel": [
+    17,
+    20
+   ],
+   "Wine Advocate": [
+    87,
+    100
+   ],
+   "Wine Spectator": [
+    86.5,
+    100
+   ]
+  },
+  "Les plantiers du Haut Brion|2007": {
+   "Wine Advocate": [
+    90,
+    100
+   ],
+   "Wine Spectator": [
+    90,
+    100
+   ]
+  },
+  "Mouton Rothschild|2007": {
+   "André Kunz": [
+    18,
+    20
+   ],
+   "Bettane+Desseauve": [
+    18.5,
+    20
+   ],
+   "Decanter": [
+    94,
+    100
+   ],
+   "James Suckling": [
+    94,
+    100
+   ],
+   "Jancis Robinson": [
+    18,
+    20
+   ],
+   "Jean-Marc Quarin": [
+    94,
+    100
+   ],
+   "Jeb Dunnuck": [
+    90,
+    100
+   ],
+   "Jeff Leve": [
+    93,
+    100
+   ],
+   "René Gabriel": [
+    19,
+    20
+   ],
+   "Vinous": [
+    94,
+    100
+   ],
+   "Weinwisser": [
+    19,
+    20
+   ],
+   "Wine Advocate": [
+    92,
+    100
+   ],
+   "Wine Enthusiast": [
+    95,
+    100
+   ],
+   "Wine Spectator": [
+    93,
+    100
+   ]
+  },
+  "Petrus|2007": {
+   "James Suckling": [
+    94,
+    100
+   ],
+   "Jancis Robinson": [
+    17.5,
+    20
+   ],
+   "René Gabriel": [
+    18,
+    20
+   ],
+   "Wine Advocate": [
+    93,
+    100
+   ],
+   "Wine Spectator": [
+    92,
+    100
+   ],
+   "Bettane+Desseauve": [
+    96,
+    100
+   ],
+   "Decanter": [
+    92,
+    100
+   ],
+   "RVF": [
+    18,
+    20
+   ],
+   "Vinous": [
+    99,
+    100
+   ],
+   "Jean-Marc Quarin": [
+    91,
+    100
+   ],
+   "iDealwine": [
+    91,
+    100
+   ],
+   "Burghound": [
+    94,
+    100
+   ]
+  },
+  "Yquem|2007": {
+   "André Kunz": [
+    19,
+    20
+   ],
+   "Bettane+Desseauve": [
+    19,
+    20
+   ],
+   "Decanter": [
+    98,
+    100
+   ],
+   "Falstaff": [
+    98,
+    100
+   ],
+   "Jancis Robinson": [
+    17.5,
+    20
+   ],
+   "Jane Anson": [
+    96,
+    100
+   ],
+   "Jean-Marc Quarin": [
+    94,
+    100
+   ],
+   "Jeff Leve": [
+    97,
+    100
+   ],
+   "RVF": [
+    100,
+    100
+   ],
+   "René Gabriel": [
+    20,
+    20
+   ],
+   "Wine Independent": [
+    98,
+    100
+   ],
+   "Vinous": [
+    95,
+    100
+   ],
+   "Vinum": [
+    20,
+    20
+   ],
+   "Weinwisser": [
+    19,
+    20
+   ],
+   "Wine Advocate": [
+    98,
+    100
+   ],
+   "Wine Spectator": [
+    96,
+    100
+   ]
+  },
+  "Calon Ségur|2008": {
+   "James Suckling": [
+    93,
+    100
+   ],
+   "Jancis Robinson": [
+    16.5,
+    20
+   ],
+   "René Gabriel": [
+    17,
+    20
+   ],
+   "Wine Advocate": [
+    93,
+    100
+   ],
+   "Wine Spectator": [
+    89.5,
+    100
+   ]
+  },
+  "Chapelle de la mission Haut Brion|2008": {
+   "James Suckling": [
+    89.5,
+    100
+   ],
+   "Jancis Robinson": [
+    16,
+    20
+   ],
+   "Wine Advocate": [
+    91,
+    100
+   ],
+   "Vinous": [
+    90,
+    100
+   ]
+  },
+  "De Sales|2008": {
+   "René Gabriel": [
+    15,
+    20
+   ],
+   "Wine Spectator": [
+    87,
+    100
+   ]
+  },
+  "Figeac|2008": {
+   "James Suckling": [
+    92,
+    100
+   ],
+   "Jancis Robinson": [
+    17,
+    20
+   ],
+   "René Gabriel": [
+    19,
+    20
+   ],
+   "Vinous": [
+    90,
+    100
+   ],
+   "Wine Advocate": [
+    90,
+    100
+   ],
+   "Wine Spectator": [
+    89,
+    100
+   ]
+  },
+  "Lynch Bages|2008": {
+   "André Kunz": [
+    17,
+    20
+   ],
+   "Bettane+Desseauve": [
+    17,
+    20
+   ],
+   "Decanter": [
+    93,
+    100
+   ],
+   "James Suckling": [
+    93,
+    100
+   ],
+   "Jancis Robinson": [
+    17.5,
+    20
+   ],
+   "Jane Anson": [
+    93,
+    100
+   ],
+   "Jean-Marc Quarin": [
+    90,
+    100
+   ],
+   "Jeb Dunnuck": [
+    94,
+    100
+   ],
+   "Jeff Leve": [
+    93,
+    100
+   ],
+   "Le Figaro": [
+    91,
+    100
+   ],
+   "RVF": [
+    96,
+    100
+   ],
+   "René Gabriel": [
+    18,
+    20
+   ],
+   "Vinous": [
+    92,
+    100
+   ],
+   "Weinwisser": [
+    18,
+    20
+   ],
+   "Wine Advocate": [
+    93,
+    100
+   ],
+   "Wine Enthusiast": [
+    94,
+    100
+   ],
+   "Wine Spectator": [
+    91,
+    100
+   ]
+  },
+  "Léoville Barton|2008": {
+   "James Suckling": [
+    94,
+    100
+   ],
+   "Jancis Robinson": [
+    16.5,
+    20
+   ],
+   "René Gabriel": [
+    19,
+    20
+   ],
+   "Vinous": [
+    93,
+    100
+   ],
+   "Wine Advocate": [
+    92,
+    100
+   ],
+   "Wine Spectator": [
+    91,
+    100
+   ]
+  },
+  "Montrose|2008": {
+   "James Suckling": [
+    95,
+    100
+   ],
+   "Jancis Robinson": [
+    17,
+    20
+   ],
+   "René Gabriel": [
+    18,
+    20
+   ],
+   "Vinous": [
+    94,
+    100
+   ],
+   "Wine Advocate": [
+    94,
+    100
+   ],
+   "Wine Spectator": [
+    91,
+    100
+   ]
+  },
+  "Mouton Rothschild|2008": {
+   "Bettane+Desseauve": [
+    18.5,
+    20
+   ],
+   "Decanter": [
+    96,
+    100
+   ],
+   "Falstaff": [
+    98,
+    100
+   ],
+   "James Suckling": [
+    94,
+    100
+   ],
+   "Jancis Robinson": [
+    17.5,
+    20
+   ],
+   "Jean-Marc Quarin": [
+    93,
+    100
+   ],
+   "Jeb Dunnuck": [
+    96,
+    100
+   ],
+   "Jeff Leve": [
+    96,
+    100
+   ],
+   "Le Figaro": [
+    96,
+    100
+   ],
+   "RVF": [
+    98,
+    100
+   ],
+   "René Gabriel": [
+    18,
+    20
+   ],
+   "Wine Advocate": [
+    95,
+    100
+   ],
+   "Vinous": [
+    94,
+    100
+   ],
+   "Weinwisser": [
+    18,
+    20
+   ],
+   "Wine Enthusiast": [
+    96,
+    100
+   ],
+   "Wine Spectator": [
+    92,
+    100
+   ],
+   "Yves Beck": [
+    96,
+    100
+   ]
+  },
+  "Petrus|2008": {
+   "Bettane+Desseauve": [
+    19,
+    20
+   ],
+   "Decanter": [
+    96,
+    100
+   ],
+   "James Suckling": [
+    94,
+    100
+   ],
+   "Jancis Robinson": [
+    17.5,
+    20
+   ],
+   "Jean-Marc Quarin": [
+    91,
+    100
+   ],
+   "Jeff Leve": [
+    97,
+    100
+   ],
+   "Le Figaro": [
+    95,
+    100
+   ],
+   "René Gabriel": [
+    18,
+    20
+   ],
+   "Vinous": [
+    96,
+    100
+   ],
+   "Vinum": [
+    18,
+    20
+   ],
+   "Weinwisser": [
+    18,
+    20
+   ],
+   "Wine Advocate": [
+    97,
+    100
+   ],
+   "Wine Enthusiast": [
+    97,
+    100
+   ],
+   "Wine Spectator": [
+    93,
+    100
+   ],
+   "RVF": [
+    19,
+    20
+   ],
+   "iDealwine": [
+    96,
+    100
+   ],
+   "Burghound": [
+    94,
+    100
+   ]
+  },
+  "Pichon Baron|2008": {
+   "Decanter": [
+    95,
+    100
+   ],
+   "James Suckling": [
+    94,
+    100
+   ],
+   "Jancis Robinson": [
+    16.5,
+    20
+   ],
+   "René Gabriel": [
+    18,
+    20
+   ],
+   "Vinous": [
+    96,
+    100
+   ],
+   "Wine Advocate": [
+    95,
+    100
+   ],
+   "Wine Spectator": [
+    91,
+    100
+   ]
+  },
+  "Pichon Comptesse|2008": {
+   "Decanter": [
+    94,
+    100
+   ],
+   "James Suckling": [
+    93,
+    100
+   ],
+   "Jancis Robinson": [
+    17,
+    20
+   ],
+   "René Gabriel": [
+    18,
+    20
+   ],
+   "Vinous": [
+    92,
+    100
+   ],
+   "Wine Advocate": [
+    92,
+    100
+   ],
+   "Wine Spectator": [
+    91,
+    100
+   ]
+  },
+  "Sarget de Gruaud Larose|2008": {
+   "Jancis Robinson": [
+    16,
+    20
+   ],
+   "Wine Spectator": [
+    89,
+    100
+   ]
+  },
+  "Attribut des Tourtes|2009": {
+   "Vivino": [
+    3.9,
+    100
+   ]
+  },
+  "Calon Ségur|2009": {
+   "André Kunz": [
+    19,
+    20
+   ],
+   "Bettane+Desseauve": [
+    19,
+    20
+   ],
+   "Decanter": [
+    96,
+    100
+   ],
+   "Falstaff": [
+    96,
+    100
+   ],
+   "James Suckling": [
+    95,
+    100
+   ],
+   "Jancis Robinson": [
+    18,
+    20
+   ],
+   "Jane Anson": [
+    98,
+    100
+   ],
+   "Jean-Marc Quarin": [
+    90,
+    100
+   ],
+   "Jeb Dunnuck": [
+    95,
+    100
+   ],
+   "Jeff Leve": [
+    92,
+    100
+   ],
+   "Le Figaro": [
+    98,
+    100
+   ],
+   "RVF": [
+    96,
+    100
+   ],
+   "René Gabriel": [
+    19,
+    20
+   ],
+   "Vinous": [
+    92,
+    100
+   ],
+   "Weinwisser": [
+    19,
+    20
+   ],
+   "Wine Advocate": [
+    96,
+    100
+   ],
+   "Wine Spectator": [
+    94.5,
+    100
+   ],
+   "Yves Beck": [
+    95,
+    100
+   ]
+  },
+  "Cantemerle|2009": {
+   "Decanter": [
+    17,
+    20
+   ],
+   "James Suckling": [
+    95,
+    100
+   ],
+   "Jancis Robinson": [
+    16,
+    20
+   ],
+   "René Gabriel": [
+    17,
+    20
+   ],
+   "Vinous": [
+    93,
+    100
+   ],
+   "Wine Advocate": [
+    91,
+    100
+   ],
+   "Wine Spectator": [
+    91,
+    100
+   ]
+  },
+  "Charmail|2009": {
+   "Decanter": [
+    16,
+    20
+   ],
+   "James Suckling": [
+    92.5,
+    100
+   ],
+   "Jancis Robinson": [
+    16.5,
+    20
+   ],
+   "Wine Advocate": [
+    90,
+    100
+   ],
+   "Stephen Tanzer": [
+    90,
+    100
+   ]
+  },
+  "Chasse Spleen|2009": {
+   "André Kunz": [
+    16,
+    20
+   ],
+   "James Suckling": [
+    92,
+    100
+   ],
+   "Jancis Robinson": [
+    17,
+    20
+   ],
+   "Jean-Marc Quarin": [
+    86,
+    100
+   ],
+   "Jeff Leve": [
+    88,
+    100
+   ],
+   "Le Figaro": [
+    93,
+    100
+   ],
+   "RVF": [
+    93,
+    100
+   ],
+   "René Gabriel": [
+    17,
+    20
+   ],
+   "Vinous": [
+    91,
+    100
+   ],
+   "Weinwisser": [
+    17,
+    20
+   ],
+   "Wine Advocate": [
+    90,
+    100
+   ],
+   "Wine Enthusiast": [
+    91,
+    100
+   ],
+   "Wine Spectator": [
+    90,
+    100
+   ]
+  },
+  "Ferrande|2009": {
+   "Jancis Robinson": [
+    16.5,
+    20
+   ]
+  },
+  "Fonbadet|2009": {
+   "Vivino": [
+    3.8,
+    100
+   ]
+  },
+  "Fourcas Hosten|2009": {
+   "Jancis Robinson": [
+    17,
+    20
+   ],
+   "Neal Martin": [
+    90,
+    100
+   ],
+   "Wine Advocate": [
+    87,
+    100
+   ]
+  },
+  "Guiraud|2009": {
+   "James Suckling": [
+    96,
+    100
+   ],
+   "Jancis Robinson": [
+    18,
+    20
+   ],
+   "René Gabriel": [
+    20,
+    20
+   ],
+   "Vinous": [
+    97,
+    100
+   ],
+   "Wine Advocate": [
+    94,
+    100
+   ],
+   "Wine Spectator": [
+    96,
+    100
+   ]
+  },
+  "Haut Bages Libéral|2009": {
+   "James Suckling": [
+    94,
+    100
+   ],
+   "Jancis Robinson": [
+    16,
+    20
+   ],
+   "René Gabriel": [
+    19,
+    20
+   ],
+   "Vinous": [
+    88,
+    100
+   ],
+   "Wine Advocate": [
+    92,
+    100
+   ],
+   "Wine Spectator": [
+    91,
+    100
+   ]
+  },
+  "Haut Batailley|2009": {
+   "James Suckling": [
+    93,
+    100
+   ],
+   "Jancis Robinson": [
+    16.5,
+    20
+   ],
+   "René Gabriel": [
+    19,
+    20
+   ],
+   "Vinous": [
+    94,
+    100
+   ],
+   "Wine Advocate": [
+    92,
+    100
+   ],
+   "Wine Spectator": [
+    90,
+    100
+   ]
+  },
+  "L'Aurage|2009": {
+   "Vivino": [
+    4.3,
+    100
+   ]
+  },
+  "Labégorce|2009": {
+   "James Suckling": [
+    91,
+    100
+   ],
+   "Jancis Robinson": [
+    16.5,
+    20
+   ],
+   "René Gabriel": [
+    17,
+    20
+   ],
+   "Wine Advocate": [
+    90,
+    100
+   ],
+   "Wine Spectator": [
+    90,
+    100
+   ]
+  },
+  "Lafaurie Peyragey|2009": {
+   "James Suckling": [
+    94,
+    100
+   ],
+   "Jancis Robinson": [
+    17.5,
+    20
+   ],
+   "René Gabriel": [
+    19,
+    20
+   ],
+   "Vinous": [
+    93,
+    100
+   ],
+   "Wine Advocate": [
+    94,
+    100
+   ],
+   "Wine Spectator": [
+    93,
+    100
+   ]
+  },
+  "Lalande Borie|2009": {
+   "James Suckling": [
+    91,
+    100
+   ],
+   "Jancis Robinson": [
+    17,
+    20
+   ],
+   "Wine Advocate": [
+    87,
+    100
+   ],
+   "Wine Spectator": [
+    90,
+    100
+   ]
+  },
+  "Latour Martillac|2009": {
+   "James Suckling": [
+    94,
+    100
+   ],
+   "Jancis Robinson": [
+    16,
+    20
+   ],
+   "René Gabriel": [
+    17,
+    20
+   ],
+   "Wine Advocate": [
+    93,
+    100
+   ],
+   "Wine Spectator": [
+    92,
+    100
+   ]
+  },
+  "Paloumey|2009": {
+   "Jancis Robinson": [
+    16.5,
+    20
+   ],
+   "René Gabriel": [
+    17,
+    20
+   ],
+   "Wine Spectator": [
+    88,
+    100
+   ]
+  },
+  "Petrus|2009": {
+   "André Kunz": [
+    20,
+    20
+   ],
+   "Bettane+Desseauve": [
+    20,
+    20
+   ],
+   "Decanter": [
+    100,
+    100
+   ],
+   "James Suckling": [
+    99,
+    100
+   ],
+   "Jancis Robinson": [
+    19,
+    20
+   ],
+   "Jean-Marc Quarin": [
+    94,
+    100
+   ],
+   "Jeff Leve": [
+    100,
+    100
+   ],
+   "Le Figaro": [
+    100,
+    100
+   ],
+   "RVF": [
+    99,
+    100
+   ],
+   "René Gabriel": [
+    20,
+    20
+   ],
+   "Vinous": [
+    98,
+    100
+   ],
+   "Vinum": [
+    20,
+    20
+   ],
+   "Weinwisser": [
+    20,
+    20
+   ],
+   "Wine Advocate": [
+    100,
+    100
+   ],
+   "Wine Enthusiast": [
+    98,
+    100
+   ],
+   "Wine Spectator": [
+    99,
+    100
+   ],
+   "iDealwine": [
+    96,
+    100
+   ]
+  },
+  "Phélan Ségur|2009": {
+   "James Suckling": [
+    93,
+    100
+   ],
+   "Jancis Robinson": [
+    16.5,
+    20
+   ],
+   "René Gabriel": [
+    19,
+    20
+   ],
+   "Vinous": [
+    95,
+    100
+   ],
+   "Wine Advocate": [
+    93,
+    100
+   ],
+   "Wine Spectator": [
+    92,
+    100
+   ]
+  },
+  "Poujeau|2009": {
+   "James Suckling": [
+    95,
+    100
+   ],
+   "Jancis Robinson": [
+    16.5,
+    20
+   ],
+   "René Gabriel": [
+    19,
+    20
+   ],
+   "Vinous": [
+    91,
+    100
+   ],
+   "Wine Advocate": [
+    90,
+    100
+   ],
+   "Wine Spectator": [
+    88,
+    100
+   ]
+  },
+  "Rabaud Promis|2009": {
+   "Jancis Robinson": [
+    17,
+    20
+   ],
+   "René Gabriel": [
+    18,
+    20
+   ],
+   "Vinous": [
+    94,
+    100
+   ],
+   "Wine Advocate": [
+    93,
+    100
+   ],
+   "Wine Spectator": [
+    91.5,
+    100
+   ]
+  },
+  "Rayne Vigneau|2009": {
+   "Andreas Larsson": [
+    93,
+    100
+   ],
+   "André Kunz": [
+    18,
+    20
+   ],
+   "Bettane+Desseauve": [
+    18,
+    20
+   ],
+   "Decanter": [
+    95,
+    100
+   ],
+   "Falstaff": [
+    92,
+    100
+   ],
+   "James Suckling": [
+    91,
+    100
+   ],
+   "Jancis Robinson": [
+    17,
+    20
+   ],
+   "Jean-Marc Quarin": [
+    90,
+    100
+   ],
+   "Jeff Leve": [
+    92,
+    100
+   ],
+   "Le Figaro": [
+    95,
+    100
+   ],
+   "RVF": [
+    92,
+    100
+   ],
+   "René Gabriel": [
+    19,
+    20
+   ],
+   "Vinous": [
+    95,
+    100
+   ],
+   "Weinwisser": [
+    19,
+    20
+   ],
+   "Wine Advocate": [
+    91,
+    100
+   ],
+   "Wine Spectator": [
+    93,
+    100
+   ],
+   "Yves Beck": [
+    95,
+    100
+   ]
+  },
+  "Roc de Cambes   Mitjavile|2009": {
+   "Jancis Robinson": [
+    17,
+    20
+   ],
+   "Vinous": [
+    93,
+    100
+   ]
+  },
+  "Sigalas Rabaud|2009": {
+   "Wine Advocate": [
+    95,
+    100
+   ]
+  },
+  "Siran|2009": {
+   "James Suckling": [
+    88,
+    100
+   ],
+   "Jancis Robinson": [
+    17,
+    20
+   ],
+   "René Gabriel": [
+    17,
+    20
+   ],
+   "Wine Advocate": [
+    91,
+    100
+   ],
+   "Wine Spectator": [
+    90,
+    100
+   ]
+  },
+  "Sociando Mallet|2009": {
+   "James Suckling": [
+    92,
+    100
+   ],
+   "Jancis Robinson": [
+    17,
+    20
+   ],
+   "René Gabriel": [
+    17,
+    20
+   ],
+   "Vinous": [
+    89,
+    100
+   ],
+   "Wine Advocate": [
+    90,
+    100
+   ],
+   "Wine Spectator": [
+    88,
+    100
+   ]
+  },
+  "Sénéjac|2009": {
+   "Decanter": [
+    16,
+    20
+   ],
+   "James Suckling": [
+    84,
+    100
+   ],
+   "Jancis Robinson": [
+    16,
+    20
+   ],
+   "René Gabriel": [
+    17,
+    20
+   ],
+   "Wine Advocate": [
+    93,
+    100
+   ],
+   "Wine Spectator": [
+    88.5,
+    100
+   ]
+  },
+  "Talbot|2009": {
+   "Andreas Larsson": [
+    97,
+    100
+   ],
+   "André Kunz": [
+    18,
+    20
+   ],
+   "Bettane+Desseauve": [
+    15,
+    20
+   ],
+   "Decanter": [
+    93,
+    100
+   ],
+   "Falstaff": [
+    93,
+    100
+   ],
+   "James Suckling": [
+    94,
+    100
+   ],
+   "Jancis Robinson": [
+    16,
+    20
+   ],
+   "Jane Anson": [
+    95,
+    100
+   ],
+   "Jean-Marc Quarin": [
+    92,
+    100
+   ],
+   "Jeff Leve": [
+    90,
+    100
+   ],
+   "Le Figaro": [
+    95,
+    100
+   ],
+   "RVF": [
+    94,
+    100
+   ],
+   "René Gabriel": [
+    17,
+    20
+   ],
+   "Vertdevin": [
+    95,
+    100
+   ],
+   "Vinous": [
+    90,
+    100
+   ],
+   "Vinum": [
+    17,
+    20
+   ],
+   "Weinwisser": [
+    17,
+    20
+   ],
+   "Wine Advocate": [
+    91,
+    100
+   ],
+   "Wine Enthusiast": [
+    93,
+    100
+   ],
+   "Wine Spectator": [
+    91,
+    100
+   ],
+   "Yves Beck": [
+    91,
+    100
+   ]
+  },
+  "Tronquoy Lalande|2009": {
+   "James Suckling": [
+    92,
+    100
+   ],
+   "Jancis Robinson": [
+    16,
+    20
+   ],
+   "René Gabriel": [
+    18,
+    20
+   ],
+   "Wine Advocate": [
+    91,
+    100
+   ],
+   "Wine Spectator": [
+    89,
+    100
+   ]
+  },
+  "Villars|2009": {
+   "Wine Advocate": [
+    91,
+    100
+   ]
+  },
+  "de Malle|2009": {
+   "Bettane+Desseauve": [
+    15,
+    20
+   ],
+   "James Suckling": [
+    90.5,
+    100
+   ],
+   "Jancis Robinson": [
+    17.5,
+    20
+   ],
+   "Wine Advocate": [
+    90,
+    100
+   ]
+  },
+  "du Terte|2009": {
+   "James Suckling": [
+    92,
+    100
+   ],
+   "Jancis Robinson": [
+    17,
+    20
+   ],
+   "René Gabriel": [
+    18,
+    20
+   ],
+   "Vinous": [
+    92,
+    100
+   ],
+   "Wine Advocate": [
+    92,
+    100
+   ],
+   "Wine Spectator": [
+    91,
+    100
+   ]
+  },
+  "Carbonnieux|2010": {
+   "James Suckling": [
+    93.5,
+    100
+   ],
+   "Jancis Robinson": [
+    15.5,
+    20
+   ],
+   "René Gabriel": [
+    16,
+    20
+   ],
+   "Wine Spectator": [
+    89,
+    100
+   ]
+  },
+  "L'Aurage|2010": {
+   "Vivino": [
+    4.3,
+    100
+   ]
+  },
+  "Lacroix du Casse|2010": {
+   "James Suckling": [
+    92,
+    100
+   ],
+   "René Gabriel": [
+    17,
+    20
+   ],
+   "Wine Spectator": [
+    91,
+    100
+   ]
+  },
+  "Lanessan|2010": {
+   "James Suckling": [
+    92,
+    100
+   ],
+   "Jancis Robinson": [
+    16,
+    20
+   ],
+   "Le Figaro": [
+    91,
+    100
+   ],
+   "Vinous": [
+    92,
+    100
+   ]
+  },
+  "Petrus|2010": {
+   "André Kunz": [
+    19,
+    20
+   ],
+   "Bettane+Desseauve": [
+    19,
+    20
+   ],
+   "Decanter": [
+    98,
+    100
+   ],
+   "Falstaff": [
+    100,
+    100
+   ],
+   "James Suckling": [
+    100,
+    100
+   ],
+   "Jancis Robinson": [
+    18.5,
+    20
+   ],
+   "Jean-Marc Quarin": [
+    96,
+    100
+   ],
+   "Jeff Leve": [
+    100,
+    100
+   ],
+   "Le Figaro": [
+    98,
+    100
+   ],
+   "René Gabriel": [
+    19,
+    20
+   ],
+   "Vinous": [
+    96,
+    100
+   ],
+   "Vinum": [
+    19,
+    20
+   ],
+   "Weinwisser": [
+    19,
+    20
+   ],
+   "Wine Advocate": [
+    100,
+    100
+   ],
+   "Wine Enthusiast": [
+    97,
+    100
+   ],
+   "Wine Spectator": [
+    97,
+    100
+   ],
+   "RVF": [
+    20,
+    20
+   ],
+   "Burghound": [
+    100,
+    100
+   ]
+  },
+  "Barolo Ciabot Mentin|2011": {
+   "Wine Advocate": [
+    95,
+    100
+   ]
+  },
+  "Barolo DOCG Liste|2011": {
+   "Vivino": [
+    4.1,
+    100
+   ]
+  },
+  "Bastor Lamontagne|2011": {
+   "André Kunz": [
+    16,
+    20
+   ],
+   "Bettane+Desseauve": [
+    15,
+    20
+   ],
+   "James Suckling": [
+    90,
+    100
+   ],
+   "Jancis Robinson": [
+    16.5,
+    20
+   ],
+   "Jean-Marc Quarin": [
+    86,
+    100
+   ],
+   "Le Figaro": [
+    90,
+    100
+   ],
+   "Vinous": [
+    87,
+    100
+   ],
+   "Wine Advocate": [
+    87,
+    100
+   ],
+   "Wine Enthusiast": [
+    92,
+    100
+   ],
+   "Wine Spectator": [
+    90,
+    100
+   ]
+  },
+  "Belle Vue|2011": {
+   "James Suckling": [
+    90,
+    100
+   ],
+   "Jancis Robinson": [
+    16.5,
+    20
+   ],
+   "René Gabriel": [
+    17,
+    20
+   ],
+   "Wine Advocate": [
+    87,
+    100
+   ],
+   "Wine Spectator": [
+    88,
+    100
+   ]
+  },
+  "Branaire Ducru|2011": {
+   "Bettane+Desseauve": [
+    16,
+    20
+   ],
+   "James Suckling": [
+    92,
+    100
+   ],
+   "Jancis Robinson": [
+    16,
+    20
+   ],
+   "René Gabriel": [
+    17,
+    20
+   ],
+   "Wine Advocate": [
+    89,
+    100
+   ],
+   "Wine Spectator": [
+    92,
+    100
+   ]
+  },
+  "Caillou Blanc Talbot|2011": {
+   "Jancis Robinson": [
+    15,
+    20
+   ],
+   "René Gabriel": [
+    17,
+    20
+   ]
+  },
+  "Calon Ségur|2011": {
+   "James Suckling": [
+    92,
+    100
+   ],
+   "Jancis Robinson": [
+    16,
+    20
+   ],
+   "René Gabriel": [
+    18,
+    20
+   ],
+   "Wine Advocate": [
+    90,
+    100
+   ],
+   "Wine Spectator": [
+    91,
+    100
+   ]
+  },
+  "Carbonnieux|2011": {
+   "Jancis Robinson": [
+    14,
+    20
+   ],
+   "René Gabriel": [
+    17,
+    20
+   ],
+   "Wine Advocate": [
+    86.5,
+    100
+   ],
+   "Wine Spectator": [
+    91,
+    100
+   ]
+  },
+  "Charmail|2011": {
+   "Bettane+Desseauve": [
+    14,
+    20
+   ],
+   "James Suckling": [
+    87,
+    100
+   ],
+   "Jancis Robinson": [
+    15.5,
+    20
+   ],
+   "René Gabriel": [
+    17,
+    20
+   ],
+   "Wine Advocate": [
+    86,
+    100
+   ],
+   "Wine Spectator": [
+    88,
+    100
+   ]
+  },
+  "Chasse Spleen|2011": {
+   "Jancis Robinson": [
+    14.5,
+    20
+   ],
+   "René Gabriel": [
+    16,
+    20
+   ],
+   "Wine Spectator": [
+    87,
+    100
+   ]
+  },
+  "Châteauneuf du Pape Beaucastel|2011": {
+   "Jancis Robinson": [
+    16.5,
+    20
+   ],
+   "Wine Advocate": [
+    94,
+    100
+   ],
+   "Wine Spectator": [
+    94,
+    100
+   ]
+  },
+  "Châteauneuf du Pape La Gardine|2011": {
+   "Vivino": [
+    4.2,
+    100
+   ]
+  },
+  "Châteauneuf du Pape Vieux Télégraphe|2011": {
+   "Wine Advocate": [
+    92,
+    100
+   ],
+   "Wine Spectator": [
+    93,
+    100
+   ]
+  },
+  "Clinet|2011": {
+   "Bettane+Desseauve": [
+    16.5,
+    20
+   ],
+   "James Suckling": [
+    92,
+    100
+   ],
+   "Jancis Robinson": [
+    17,
+    20
+   ],
+   "René Gabriel": [
+    17,
+    20
+   ],
+   "Wine Advocate": [
+    95,
+    100
+   ],
+   "Wine Spectator": [
+    93,
+    100
+   ]
+  },
+  "Clos Rougeard Les Poyeux|2011": {
+   "Wine Advocate": [
+    92,
+    100
+   ]
+  },
+  "Clos de l'Oratoire|2011": {
+   "Wine Advocate": [
+    90,
+    100
+   ],
+   "Wine Spectator": [
+    90,
+    100
+   ]
+  },
+  "Clos de l'olive   Couly Dutheil|2011": {
+   "Vivino": [
+    3.9,
+    100
+   ]
+  },
+  "Clos des Papes|2011": {
+   "Jeb Dunnuck": [
+    96,
+    100
+   ],
+   "Wine Advocate": [
+    96,
+    100
+   ]
+  },
+  "Coulée de Serrant|2011": {
+   "Vivino": [
+    4.3,
+    100
+   ]
+  },
+  "Côte-Rotie Jamet|2011": {
+   "Wine Advocate": [
+    95,
+    100
+   ]
+  },
+  "Côte-Rotie La Landonne|2011": {
+   "Jancis Robinson": [
+    17.5,
+    20
+   ],
+   "Vinous": [
+    93,
+    100
+   ],
+   "Wine Advocate": [
+    94,
+    100
+   ],
+   "Wine Spectator": [
+    93,
+    100
+   ]
+  },
+  "Dizi Terre Rouge|2011": {
+   "Vivino": [
+    4.2,
+    100
+   ]
+  },
+  "Doisy Daëne|2011": {
+   "James Suckling": [
+    92.5,
+    100
+   ],
+   "Jancis Robinson": [
+    17,
+    20
+   ],
+   "René Gabriel": [
+    19,
+    20
+   ],
+   "Wine Advocate": [
+    96,
+    100
+   ],
+   "Wine Spectator": [
+    95,
+    100
+   ]
+  },
+  "Giscours|2011": {
+   "James Suckling": [
+    92,
+    100
+   ],
+   "Jancis Robinson": [
+    16.5,
+    20
+   ],
+   "René Gabriel": [
+    18,
+    20
+   ],
+   "Vinous": [
+    89,
+    100
+   ],
+   "Wine Advocate": [
+    90,
+    100
+   ],
+   "Wine Spectator": [
+    91,
+    100
+   ]
+  },
+  "Guiraud|2011": {
+   "James Suckling": [
+    99,
+    100
+   ],
+   "Jancis Robinson": [
+    17.5,
+    20
+   ],
+   "René Gabriel": [
+    20,
+    20
+   ],
+   "Wine Advocate": [
+    92,
+    100
+   ],
+   "Wine Spectator": [
+    97,
+    100
+   ]
+  },
+  "L'Aurage|2011": {
+   "Jancis Robinson": [
+    16.5,
+    20
+   ]
+  },
+  "La Tour de Mons|2011": {
+   "James Suckling": [
+    92,
+    100
+   ],
+   "Jancis Robinson": [
+    15.5,
+    20
+   ],
+   "René Gabriel": [
+    16,
+    20
+   ],
+   "Wine Spectator": [
+    88,
+    100
+   ]
+  },
+  "La Tour à Pomerol|2011": {
+   "Bettane+Desseauve": [
+    16.5,
+    20
+   ],
+   "Wine Spectator": [
+    91,
+    100
+   ]
+  },
+  "Lafaurie Peyraguey|2011": {
+   "James Suckling": [
+    93,
+    100
+   ],
+   "Jancis Robinson": [
+    15.5,
+    20
+   ],
+   "René Gabriel": [
+    19,
+    20
+   ],
+   "Vinous": [
+    93,
+    100
+   ],
+   "Wine Advocate": [
+    93,
+    100
+   ],
+   "Wine Spectator": [
+    92,
+    100
+   ]
+  },
+  "Lynch Bages|2011": {
+   "Bettane+Desseauve": [
+    16.5,
+    20
+   ],
+   "James Suckling": [
+    93,
+    100
+   ],
+   "Jancis Robinson": [
+    16.5,
+    20
+   ],
+   "René Gabriel": [
+    18,
+    20
+   ],
+   "Wine Advocate": [
+    90,
+    100
+   ],
+   "Wine Spectator": [
+    92,
+    100
+   ]
+  },
+  "Léoville Barton|2011": {
+   "Bettane+Desseauve": [
+    17.5,
+    20
+   ],
+   "James Suckling": [
+    92,
+    100
+   ],
+   "Jancis Robinson": [
+    17,
+    20
+   ],
+   "René Gabriel": [
+    18,
+    20
+   ],
+   "Wine Advocate": [
+    88,
+    100
+   ],
+   "Wine Spectator": [
+    92,
+    100
+   ]
+  },
+  "Magdelaine|2011": {
+   "James Suckling": [
+    92,
+    100
+   ],
+   "Jancis Robinson": [
+    16,
+    20
+   ],
+   "René Gabriel": [
+    17,
+    20
+   ],
+   "Wine Advocate": [
+    88,
+    100
+   ],
+   "Wine Spectator": [
+    91,
+    100
+   ]
+  },
+  "Petrus|2011": {
+   "James Suckling": [
+    95,
+    100
+   ],
+   "Jancis Robinson": [
+    16.5,
+    20
+   ],
+   "René Gabriel": [
+    18,
+    20
+   ],
+   "Wine Advocate": [
+    95,
+    100
+   ],
+   "Wine Spectator": [
+    91,
+    100
+   ],
+   "Bettane+Desseauve": [
+    96,
+    100
+   ],
+   "Decanter": [
+    91,
+    100
+   ],
+   "RVF": [
+    18,
+    20
+   ],
+   "Le Point": [
+    17,
+    20
+   ],
+   "Vinous": [
+    99,
+    100
+   ],
+   "Jean-Marc Quarin": [
+    94,
+    100
+   ],
+   "Burghound": [
+    95,
+    100
+   ],
+   "Le Figaro": [
+    96,
+    100
+   ]
+  },
+  "Roc de Cambes   Mitjavile|2011": {
+   "Wine Advocate": [
+    92,
+    100
+   ],
+   "Tim Atkin": [
+    92,
+    100
+   ]
+  },
+  "Rouget|2011": {
+   "James Suckling": [
+    92,
+    100
+   ],
+   "Jancis Robinson": [
+    14.5,
+    20
+   ],
+   "René Gabriel": [
+    17,
+    20
+   ],
+   "Wine Advocate": [
+    89,
+    100
+   ],
+   "Wine Spectator": [
+    90,
+    100
+   ]
+  },
+  "Sigalas Rabaud|2011": {
+   "Decanter": [
+    91,
+    100
+   ]
+  },
+  "Terte Roteboeuf   Mitjavile|2011": {
+   "André Kunz": [
+    18,
+    20
+   ],
+   "Jancis Robinson": [
+    16,
+    20
+   ],
+   "Jane Anson": [
+    96,
+    100
+   ],
+   "Jeff Leve": [
+    92,
+    100
+   ],
+   "Le Figaro": [
+    93,
+    100
+   ],
+   "René Gabriel": [
+    18,
+    20
+   ],
+   "Vertdevin": [
+    96,
+    100
+   ],
+   "Weinwisser": [
+    18,
+    20
+   ]
+  },
+  "d'Armailhac|2011": {
+   "James Suckling": [
+    90,
+    100
+   ],
+   "Jancis Robinson": [
+    14.5,
+    20
+   ],
+   "René Gabriel": [
+    17,
+    20
+   ],
+   "Wine Advocate": [
+    87,
+    100
+   ],
+   "Wine Spectator": [
+    90,
+    100
+   ]
+  },
+  "Belair Monange|2012": {
+   "James Suckling": [
+    94,
+    100
+   ],
+   "Jancis Robinson": [
+    16,
+    20
+   ],
+   "René Gabriel": [
+    18,
+    20
+   ],
+   "Vinous": [
+    92,
+    100
+   ],
+   "Wine Advocate": [
+    95,
+    100
+   ],
+   "Wine Spectator": [
+    93,
+    100
+   ]
+  },
+  "Belle Vue|2012": {
+   "Bettane+Desseauve": [
+    15,
+    20
+   ],
+   "James Suckling": [
+    87.5,
+    100
+   ],
+   "Jancis Robinson": [
+    15.5,
+    20
+   ],
+   "René Gabriel": [
+    17,
+    20
+   ],
+   "Vinous": [
+    89,
+    100
+   ],
+   "Wine Spectator": [
+    88,
+    100
+   ]
+  },
+  "Canon|2012": {
+   "Bettane+Desseauve": [
+    17.5,
+    20
+   ],
+   "James Suckling": [
+    93,
+    100
+   ],
+   "Jancis Robinson": [
+    17,
+    20
+   ],
+   "René Gabriel": [
+    18,
+    20
+   ],
+   "Wine Advocate": [
+    94,
+    100
+   ],
+   "Wine Spectator": [
+    89.5,
+    100
+   ]
+  },
+  "Climens|2012": {
+   "Jancis Robinson": [
+    17,
+    20
+   ],
+   "Wine Advocate": [
+    91,
+    100
+   ],
+   "Wine Spectator": [
+    93,
+    100
+   ]
+  },
+  "Gazin|2012": {
+   "James Suckling": [
+    95,
+    100
+   ],
+   "Jancis Robinson": [
+    18,
+    20
+   ],
+   "René Gabriel": [
+    18,
+    20
+   ],
+   "Wine Advocate": [
+    95,
+    100
+   ],
+   "Wine Spectator": [
+    91,
+    100
+   ]
+  },
+  "Haut Marbuzet|2012": {
+   "James Suckling": [
+    90.5,
+    100
+   ],
+   "Jancis Robinson": [
+    16,
+    20
+   ],
+   "René Gabriel": [
+    17,
+    20
+   ],
+   "Wine Advocate": [
+    87,
+    100
+   ]
+  },
+  "Lafleur Pétrus|2012": {
+   "Decanter": [
+    93,
+    100
+   ],
+   "James Suckling": [
+    94,
+    100
+   ],
+   "Jancis Robinson": [
+    17.5,
+    20
+   ],
+   "Jane Anson": [
+    94,
+    100
+   ],
+   "Jeb Dunnuck": [
+    96,
+    100
+   ],
+   "Jeff Leve": [
+    94,
+    100
+   ],
+   "Vinous": [
+    96,
+    100
+   ],
+   "Wine Advocate": [
+    95,
+    100
+   ],
+   "Wine Spectator": [
+    94,
+    100
+   ]
+  },
+  "Petrus|2012": {
+   "James Suckling": [
+    98,
+    100
+   ],
+   "Jancis Robinson": [
+    18,
+    20
+   ],
+   "René Gabriel": [
+    19,
+    20
+   ],
+   "Wine Independent": [
+    98,
+    100
+   ],
+   "Vinous": [
+    94,
+    100
+   ],
+   "Wine Advocate": [
+    96,
+    100
+   ],
+   "Wine Spectator": [
+    96,
+    100
+   ],
+   "Decanter": [
+    95,
+    100
+   ],
+   "RVF": [
+    96,
+    100
+   ],
+   "Jean-Marc Quarin": [
+    95,
+    100
+   ],
+   "Le Figaro": [
+    97,
+    100
+   ]
+  },
+  "Rauzan Ségla|2012": {
+   "Andreas Larsson": [
+    92,
+    100
+   ],
+   "André Kunz": [
+    17,
+    20
+   ],
+   "Bettane+Desseauve": [
+    17,
+    20
+   ],
+   "Decanter": [
+    94,
+    100
+   ],
+   "James Suckling": [
+    93,
+    100
+   ],
+   "Jancis Robinson": [
+    17,
+    20
+   ],
+   "Jane Anson": [
+    94,
+    100
+   ],
+   "Jean-Marc Quarin": [
+    93,
+    100
+   ],
+   "Jeff Leve": [
+    93,
+    100
+   ],
+   "Le Figaro": [
+    94,
+    100
+   ],
+   "RVF": [
+    95,
+    100
+   ],
+   "René Gabriel": [
+    18,
+    20
+   ],
+   "Wine Independent": [
+    94,
+    100
+   ],
+   "Vinous": [
+    92,
+    100
+   ],
+   "Vinum": [
+    18,
+    20
+   ],
+   "Weinwisser": [
+    17.5,
+    20
+   ],
+   "Wine Advocate": [
+    94,
+    100
+   ],
+   "Wine Spectator": [
+    91,
+    100
+   ],
+   "Yves Beck": [
+    91,
+    100
+   ]
+  },
+  "Cailloux Blanc|2013": {
+   "Jancis Robinson": [
+    15.5,
+    20
+   ]
+  },
+  "Carbonnieux|2013": {
+   "James Suckling": [
+    92,
+    100
+   ],
+   "Jancis Robinson": [
+    16,
+    20
+   ],
+   "René Gabriel": [
+    16,
+    20
+   ],
+   "Vinous": [
+    90,
+    100
+   ],
+   "Wine Advocate": [
+    92,
+    100
+   ],
+   "Wine Spectator": [
+    92,
+    100
+   ]
+  },
+  "Fonroques|2013": {
+   "Decanter": [
+    83,
+    100
+   ]
+  },
+  "Meyney|2013": {
+   "Andreas Larsson": [
+    88,
+    100
+   ],
+   "André Kunz": [
+    17,
+    20
+   ],
+   "Bettane+Desseauve": [
+    16,
+    20
+   ],
+   "Decanter": [
+    88,
+    100
+   ],
+   "James Suckling": [
+    89,
+    100
+   ],
+   "Jancis Robinson": [
+    15,
+    20
+   ],
+   "Jean-Marc Quarin": [
+    88,
+    100
+   ],
+   "Jeff Leve": [
+    89,
+    100
+   ],
+   "Le Figaro": [
+    91,
+    100
+   ],
+   "René Gabriel": [
+    17,
+    20
+   ],
+   "Vinous": [
+    86.5,
+    100
+   ],
+   "Weinwisser": [
+    17,
+    20
+   ],
+   "Wine Advocate": [
+    88,
+    100
+   ],
+   "Wine Spectator": [
+    89.5,
+    100
+   ],
+   "Yves Beck": [
+    90,
+    100
+   ]
+  },
+  "Petrus|2013": {
+   "James Suckling": [
+    94,
+    100
+   ],
+   "Wine Advocate": [
+    91,
+    100
+   ],
+   "Wine Spectator": [
+    92,
+    100
+   ],
+   "Bettane+Desseauve": [
+    96,
+    100
+   ],
+   "Decanter": [
+    90,
+    100
+   ],
+   "Jancis Robinson": [
+    17,
+    20
+   ],
+   "RVF": [
+    18,
+    20
+   ],
+   "Vinous": [
+    90,
+    100
+   ],
+   "Jean-Marc Quarin": [
+    92,
+    100
+   ],
+   "Le Figaro": [
+    96,
+    100
+   ]
+  },
+  "Rouget|2013": {
+   "Andreas Larsson": [
+    90,
+    100
+   ],
+   "André Kunz": [
+    17,
+    20
+   ],
+   "Bettane+Desseauve": [
+    16,
+    20
+   ],
+   "Decanter": [
+    88,
+    100
+   ],
+   "James Suckling": [
+    90.5,
+    100
+   ],
+   "Jean-Marc Quarin": [
+    86,
+    100
+   ],
+   "Jeff Leve": [
+    88,
+    100
+   ],
+   "Le Figaro": [
+    92,
+    100
+   ],
+   "RVF": [
+    91,
+    100
+   ],
+   "René Gabriel": [
+    17,
+    20
+   ],
+   "Vinous": [
+    91,
+    100
+   ],
+   "Vinum": [
+    15,
+    20
+   ],
+   "Weinwisser": [
+    17,
+    20
+   ],
+   "Wine Advocate": [
+    87,
+    100
+   ]
+  },
+  "Sénéjac|2013": {
+   "Jancis Robinson": [
+    15,
+    20
+   ],
+   "René Gabriel": [
+    15,
+    20
+   ],
+   "Vinous": [
+    86,
+    100
+   ],
+   "Wine Advocate": [
+    87.5,
+    100
+   ]
+  },
+  "d'Armailhac|2013": {
+   "James Suckling": [
+    90,
+    100
+   ],
+   "Jancis Robinson": [
+    14.5,
+    20
+   ],
+   "René Gabriel": [
+    16,
+    20
+   ],
+   "Vinous": [
+    87.5,
+    100
+   ],
+   "Wine Advocate": [
+    86,
+    100
+   ],
+   "Wine Spectator": [
+    89.5,
+    100
+   ]
+  },
+  "Cailloux Blanc|2014": {
+   "Vinous": [
+    91,
+    100
+   ],
+   "Wine Advocate": [
+    83,
+    100
+   ],
+   "Wine Spectator": [
+    91,
+    100
+   ]
+  },
+  "Capbern|2014": {
+   "James Suckling": [
+    92,
+    100
+   ],
+   "Jancis Robinson": [
+    17.5,
+    20
+   ],
+   "René Gabriel": [
+    17,
+    20
+   ],
+   "Vinous": [
+    90,
+    100
+   ],
+   "Wine Advocate": [
+    90,
+    100
+   ],
+   "Wine Spectator": [
+    90,
+    100
+   ]
+  },
+  "Domaine A Clape Renaissance|2014": {
+   "Jancis Robinson": [
+    16.5,
+    20
+   ],
+   "Vinous": [
+    92,
+    100
+   ],
+   "Wine Advocate": [
+    91,
+    100
+   ],
+   "Wine Spectator": [
+    92,
+    100
+   ]
+  },
+  "Lynch Moussas|2014": {
+   "Decanter": [
+    89,
+    100
+   ],
+   "James Suckling": [
+    94,
+    100
+   ],
+   "Jancis Robinson": [
+    16.5,
+    20
+   ],
+   "René Gabriel": [
+    16,
+    20
+   ],
+   "Vinous": [
+    91,
+    100
+   ],
+   "Wine Advocate": [
+    91,
+    100
+   ],
+   "Wine Spectator": [
+    88,
+    100
+   ]
+  },
+  "Marquis de Calon Ségur|2014": {
+   "Decanter": [
+    88,
+    100
+   ],
+   "James Suckling": [
+    92,
+    100
+   ],
+   "Jancis Robinson": [
+    16,
+    20
+   ],
+   "Vinous": [
+    87,
+    100
+   ],
+   "Wine Advocate": [
+    87,
+    100
+   ],
+   "Wine Spectator": [
+    88,
+    100
+   ]
+  },
+  "Pavie Macquin|2014": {
+   "Decanter": [
+    91,
+    100
+   ],
+   "James Suckling": [
+    96,
+    100
+   ],
+   "Jancis Robinson": [
+    15,
+    20
+   ],
+   "René Gabriel": [
+    17,
+    20
+   ],
+   "Wine Independent": [
+    92,
+    100
+   ],
+   "Vinous": [
+    96,
+    100
+   ],
+   "Wine Advocate": [
+    91,
+    100
+   ],
+   "Wine Spectator": [
+    94,
+    100
+   ]
+  },
+  "Petrus|2014": {
+   "Decanter": [
+    95,
+    100
+   ],
+   "James Suckling": [
+    98,
+    100
+   ],
+   "Jancis Robinson": [
+    18,
+    20
+   ],
+   "René Gabriel": [
+    18,
+    20
+   ],
+   "Vinous": [
+    93,
+    100
+   ],
+   "Wine Advocate": [
+    93,
+    100
+   ],
+   "Wine Spectator": [
+    95,
+    100
+   ],
+   "Bettane+Desseauve": [
+    97,
+    100
+   ],
+   "RVF": [
+    96,
+    100
+   ],
+   "Jean-Marc Quarin": [
+    95,
+    100
+   ],
+   "Le Figaro": [
+    96,
+    100
+   ]
+  },
+  "Riesling Clos Windsbuhl|2014": {
+   "Decanter": [
+    94,
+    100
+   ]
+  },
+  "Sénéjac|2014": {
+   "James Suckling": [
+    90,
+    100
+   ],
+   "Jancis Robinson": [
+    15.5,
+    20
+   ],
+   "René Gabriel": [
+    16,
+    20
+   ],
+   "Vinous": [
+    87,
+    100
+   ],
+   "Wine Advocate": [
+    90,
+    100
+   ]
+  },
+  "Virginie de Valandraud|2014": {
+   "Bettane+Desseauve": [
+    92.5,
+    100
+   ],
+   "Decanter": [
+    90,
+    100
+   ],
+   "James Suckling": [
+    94,
+    100
+   ],
+   "Jancis Robinson": [
+    15.5,
+    20
+   ],
+   "Vinous": [
+    91,
+    100
+   ],
+   "Wine Advocate": [
+    91,
+    100
+   ]
+  },
+  "Beau-Séjour Bécot|2015": {
+   "Decanter": [
+    94,
+    100
+   ],
+   "James Suckling": [
+    95,
+    100
+   ],
+   "Wine Advocate": [
+    95,
+    100
+   ],
+   "Wine Enthusiast": [
+    96,
+    100
+   ],
+   "Wine Spectator": [
+    95,
+    100
+   ]
+  },
+  "Belle Vue|2015": {
+   "Decanter": [
+    90,
+    100
+   ],
+   "James Suckling": [
+    92,
+    100
+   ],
+   "Jancis Robinson": [
+    16.5,
+    20
+   ],
+   "René Gabriel": [
+    17,
+    20
+   ],
+   "Vinous": [
+    91,
+    100
+   ],
+   "Wine Advocate": [
+    85,
+    100
+   ],
+   "Wine Spectator": [
+    88,
+    100
+   ]
+  },
+  "Calon Ségur|2015": {
+   "André Kunz": [
+    18,
+    20
+   ],
+   "Decanter": [
+    95,
+    100
+   ],
+   "Falstaff": [
+    93,
+    100
+   ],
+   "James Suckling": [
+    95,
+    100
+   ],
+   "Jancis Robinson": [
+    15,
+    20
+   ],
+   "Jane Anson": [
+    95,
+    100
+   ],
+   "Jean-Marc Quarin": [
+    95,
+    100
+   ],
+   "Jeb Dunnuck": [
+    93,
+    100
+   ],
+   "Jeff Leve": [
+    94,
+    100
+   ],
+   "Le Figaro": [
+    95,
+    100
+   ],
+   "René Gabriel": [
+    18,
+    20
+   ],
+   "Wine Independent": [
+    89,
+    100
+   ],
+   "Vertdevin": [
+    95,
+    100
+   ],
+   "Vinous": [
+    93,
+    100
+   ],
+   "Vinum": [
+    19,
+    20
+   ],
+   "Weinwisser": [
+    18,
+    20
+   ],
+   "Wine Advocate": [
+    93,
+    100
+   ],
+   "Wine Spectator": [
+    93,
+    100
+   ]
+  },
+  "Clos Floridenne|2015": {
+   "Decanter": [
+    92,
+    100
+   ],
+   "Wine Advocate": [
+    92,
+    100
+   ],
+   "Wine Spectator": [
+    91,
+    100
+   ]
+  },
+  "Clos Fourtet|2015": {
+   "Andreas Larsson": [
+    96,
+    100
+   ],
+   "André Kunz": [
+    18,
+    20
+   ],
+   "Decanter": [
+    97,
+    100
+   ],
+   "Falstaff": [
+    94,
+    100
+   ],
+   "James Suckling": [
+    96,
+    100
+   ],
+   "Jancis Robinson": [
+    17,
+    20
+   ],
+   "Jane Anson": [
+    96,
+    100
+   ],
+   "Jean-Marc Quarin": [
+    96,
+    100
+   ],
+   "Jeb Dunnuck": [
+    98,
+    100
+   ],
+   "Jeff Leve": [
+    98,
+    100
+   ],
+   "Le Figaro": [
+    97,
+    100
+   ],
+   "RVF": [
+    98,
+    100
+   ],
+   "René Gabriel": [
+    18,
+    20
+   ],
+   "Wine Independent": [
+    94,
+    100
+   ],
+   "Vinous": [
+    97,
+    100
+   ],
+   "Vinum": [
+    17,
+    20
+   ],
+   "Weinwisser": [
+    18,
+    20
+   ],
+   "Wine Advocate": [
+    94,
+    100
+   ],
+   "Wine Enthusiast": [
+    96,
+    100
+   ],
+   "Wine Spectator": [
+    96,
+    100
+   ],
+   "Yves Beck": [
+    96,
+    100
+   ]
+  },
+  "Clos Marsalette|2015": {
+   "James Suckling": [
+    92,
+    100
+   ]
+  },
+  "Cornas|2015": {
+   "Jeb Dunnuck": [
+    100,
+    100
+   ],
+   "Wine Advocate": [
+    97,
+    100
+   ],
+   "Wine Spectator": [
+    98,
+    100
+   ]
+  },
+  "Dagueneau Blanc Fumé|2015": {
+   "Jancis Robinson": [
+    17.5,
+    20
+   ],
+   "Wine Spectator": [
+    93,
+    100
+   ]
+  },
+  "Dagueneau Pure Sang|2015": {
+   "Jancis Robinson": [
+    17.5,
+    20
+   ],
+   "Wine Spectator": [
+    95,
+    100
+   ]
+  },
+  "Dagueneau Silex|2015": {
+   "Jancis Robinson": [
+    17.5,
+    20
+   ]
+  },
+  "Domaine de l'A|2015": {
+   "James Suckling": [
+    92,
+    100
+   ],
+   "Jean-Marc Quarin": [
+    92,
+    100
+   ],
+   "Vinous": [
+    94,
+    100
+   ],
+   "Wine Spectator": [
+    92,
+    100
+   ]
+  },
+  "Duhart Milon|2015": {
+   "Decanter": [
+    90,
+    100
+   ],
+   "James Suckling": [
+    93,
+    100
+   ],
+   "Jancis Robinson": [
+    16,
+    20
+   ],
+   "René Gabriel": [
+    18,
+    20
+   ],
+   "Vinous": [
+    91,
+    100
+   ],
+   "Wine Advocate": [
+    90,
+    100
+   ],
+   "Wine Spectator": [
+    91,
+    100
+   ]
+  },
+  "Fourcas Hosten|2015": {
+   "Andreas Larsson": [
+    88,
+    100
+   ],
+   "André Kunz": [
+    16,
+    20
+   ],
+   "Decanter": [
+    89,
+    100
+   ],
+   "James Suckling": [
+    91,
+    100
+   ],
+   "Jancis Robinson": [
+    16.5,
+    20
+   ],
+   "Jean-Marc Quarin": [
+    86,
+    100
+   ],
+   "Jeb Dunnuck": [
+    88,
+    100
+   ],
+   "Jeff Leve": [
+    83,
+    100
+   ],
+   "Le Figaro": [
+    94,
+    100
+   ],
+   "RVF": [
+    93,
+    100
+   ],
+   "René Gabriel": [
+    17,
+    20
+   ],
+   "Vinous": [
+    86,
+    100
+   ],
+   "Weinwisser": [
+    17,
+    20
+   ],
+   "Wine Advocate": [
+    86,
+    100
+   ],
+   "Wine Enthusiast": [
+    92,
+    100
+   ]
+  },
+  "La conseillante|2015": {
+   "André Kunz": [
+    18,
+    20
+   ],
+   "Bettane+Desseauve": [
+    19,
+    20
+   ],
+   "Decanter": [
+    96,
+    100
+   ],
+   "Falstaff": [
+    95,
+    100
+   ],
+   "James Suckling": [
+    98,
+    100
+   ],
+   "Jancis Robinson": [
+    16,
+    20
+   ],
+   "Jane Anson": [
+    95,
+    100
+   ],
+   "Jean-Marc Quarin": [
+    94,
+    100
+   ],
+   "Jeb Dunnuck": [
+    96,
+    100
+   ],
+   "Jeff Leve": [
+    98,
+    100
+   ],
+   "Le Figaro": [
+    94,
+    100
+   ],
+   "RVF": [
+    95,
+    100
+   ],
+   "René Gabriel": [
+    18,
+    20
+   ],
+   "Wine Independent": [
+    96,
+    100
+   ],
+   "Vinous": [
+    97,
+    100
+   ],
+   "Vinum": [
+    19,
+    20
+   ],
+   "Weinwisser": [
+    18,
+    20
+   ],
+   "Wine Advocate": [
+    96,
+    100
+   ],
+   "Wine Enthusiast": [
+    95,
+    100
+   ],
+   "Wine Spectator": [
+    95,
+    100
+   ],
+   "Yves Beck": [
+    96,
+    100
+   ]
+  },
+  "La pointe|2015": {
+   "Decanter": [
+    92,
+    100
+   ],
+   "James Suckling": [
+    95,
+    100
+   ],
+   "Jancis Robinson": [
+    16.5,
+    20
+   ],
+   "René Gabriel": [
+    17,
+    20
+   ],
+   "Vinous": [
+    91,
+    100
+   ],
+   "Wine Advocate": [
+    92,
+    100
+   ],
+   "Wine Spectator": [
+    91,
+    100
+   ]
+  },
+  "Labégorce|2015": {
+   "Decanter": [
+    90,
+    100
+   ],
+   "James Suckling": [
+    94,
+    100
+   ],
+   "Jancis Robinson": [
+    16.5,
+    20
+   ],
+   "René Gabriel": [
+    18,
+    20
+   ],
+   "Vinous": [
+    92,
+    100
+   ],
+   "Wine Advocate": [
+    93,
+    100
+   ],
+   "Wine Spectator": [
+    88,
+    100
+   ]
+  },
+  "Lafon Rochet|2015": {
+   "Andreas Larsson": [
+    93,
+    100
+   ],
+   "André Kunz": [
+    17,
+    20
+   ],
+   "Decanter": [
+    91,
+    100
+   ],
+   "Falstaff": [
+    92,
+    100
+   ],
+   "James Suckling": [
+    93,
+    100
+   ],
+   "Jancis Robinson": [
+    16,
+    20
+   ],
+   "Jean-Marc Quarin": [
+    91,
+    100
+   ],
+   "Jeb Dunnuck": [
+    94,
+    100
+   ],
+   "Jeff Leve": [
+    91,
+    100
+   ],
+   "Le Figaro": [
+    93,
+    100
+   ],
+   "RVF": [
+    93,
+    100
+   ],
+   "René Gabriel": [
+    17,
+    20
+   ],
+   "Wine Independent": [
+    88,
+    100
+   ],
+   "Vinous": [
+    94,
+    100
+   ],
+   "Weinwisser": [
+    17,
+    20
+   ],
+   "Wine Advocate": [
+    91,
+    100
+   ],
+   "Wine Enthusiast": [
+    95,
+    100
+   ],
+   "Wine Spectator": [
+    89,
+    100
+   ],
+   "Yves Beck": [
+    95,
+    100
+   ]
+  },
+  "Latour Martillac|2015": {
+   "Decanter": [
+    92,
+    100
+   ],
+   "James Suckling": [
+    93,
+    100
+   ],
+   "Jancis Robinson": [
+    16.5,
+    20
+   ],
+   "René Gabriel": [
+    17,
+    20
+   ],
+   "Wine Independent": [
+    91,
+    100
+   ],
+   "Vinous": [
+    94,
+    100
+   ],
+   "Wine Advocate": [
+    93,
+    100
+   ],
+   "Wine Spectator": [
+    89,
+    100
+   ]
+  },
+  "Lynch Moussas|2015": {
+   "Andreas Larsson": [
+    88,
+    100
+   ],
+   "André Kunz": [
+    17,
+    20
+   ],
+   "Bettane+Desseauve": [
+    16,
+    20
+   ],
+   "Decanter": [
+    91,
+    100
+   ],
+   "Falstaff": [
+    92,
+    100
+   ],
+   "James Suckling": [
+    93,
+    100
+   ],
+   "Jancis Robinson": [
+    16.5,
+    20
+   ],
+   "Jean-Marc Quarin": [
+    92,
+    100
+   ],
+   "Jeb Dunnuck": [
+    93,
+    100
+   ],
+   "Jeff Leve": [
+    90,
+    100
+   ],
+   "RVF": [
+    92,
+    100
+   ],
+   "René Gabriel": [
+    17,
+    20
+   ],
+   "Wine Independent": [
+    83,
+    100
+   ],
+   "Vinous": [
+    89.5,
+    100
+   ],
+   "Vinum": [
+    17,
+    20
+   ],
+   "Weinwisser": [
+    17,
+    20
+   ],
+   "Wine Advocate": [
+    93,
+    100
+   ],
+   "Wine Enthusiast": [
+    94,
+    100
+   ],
+   "Wine Spectator": [
+    89,
+    100
+   ],
+   "Yves Beck": [
+    90,
+    100
+   ]
+  },
+  "Léoville Poyferré|2015": {
+   "André Kunz": [
+    18,
+    20
+   ],
+   "Bettane+Desseauve": [
+    19,
+    20
+   ],
+   "Decanter": [
+    96,
+    100
+   ],
+   "Falstaff": [
+    93,
+    100
+   ],
+   "James Suckling": [
+    96,
+    100
+   ],
+   "Jancis Robinson": [
+    16,
+    20
+   ],
+   "Jane Anson": [
+    95,
+    100
+   ],
+   "Jean-Marc Quarin": [
+    96,
+    100
+   ],
+   "Jeb Dunnuck": [
+    97,
+    100
+   ],
+   "Jeff Leve": [
+    97,
+    100
+   ],
+   "Le Figaro": [
+    94,
+    100
+   ],
+   "RVF": [
+    96,
+    100
+   ],
+   "René Gabriel": [
+    18,
+    20
+   ],
+   "Wine Independent": [
+    96,
+    100
+   ],
+   "Vinous": [
+    97,
+    100
+   ],
+   "Vinum": [
+    18,
+    20
+   ],
+   "Weinwisser": [
+    18,
+    20
+   ],
+   "Wine Advocate": [
+    94,
+    100
+   ],
+   "Wine Enthusiast": [
+    96,
+    100
+   ],
+   "Wine Spectator": [
+    95,
+    100
+   ]
+  },
+  "Marjosse|2015": {
+   "Vivino": [
+    3.7,
+    100
+   ]
+  },
+  "Monbousquet|2015": {
+   "Vinous": [
+    88,
+    100
+   ]
+  },
+  "Pavie Macquin|2015": {
+   "André Kunz": [
+    17,
+    20
+   ],
+   "Decanter": [
+    89,
+    100
+   ],
+   "Falstaff": [
+    94,
+    100
+   ],
+   "James Suckling": [
+    98,
+    100
+   ],
+   "Jancis Robinson": [
+    16,
+    20
+   ],
+   "Jane Anson": [
+    94,
+    100
+   ],
+   "Jeb Dunnuck": [
+    94,
+    100
+   ],
+   "Jeff Leve": [
+    97,
+    100
+   ],
+   "Le Figaro": [
+    96,
+    100
+   ],
+   "RVF": [
+    94,
+    100
+   ],
+   "René Gabriel": [
+    18,
+    20
+   ],
+   "Wine Independent": [
+    96,
+    100
+   ],
+   "Vinous": [
+    96,
+    100
+   ],
+   "Weinwisser": [
+    18,
+    20
+   ],
+   "Wine Advocate": [
+    94,
+    100
+   ],
+   "Wine Enthusiast": [
+    87,
+    100
+   ],
+   "Wine Spectator": [
+    96,
+    100
+   ],
+   "Yves Beck": [
+    94,
+    100
+   ]
+  },
+  "Petrus|2015": {
+   "André Kunz": [
+    20,
+    20
+   ],
+   "Decanter": [
+    100,
+    100
+   ],
+   "Falstaff": [
+    99,
+    100
+   ],
+   "James Suckling": [
+    100,
+    100
+   ],
+   "Jancis Robinson": [
+    16,
+    20
+   ],
+   "Jane Anson": [
+    98,
+    100
+   ],
+   "Jean-Marc Quarin": [
+    98,
+    100
+   ],
+   "Jeb Dunnuck": [
+    99,
+    100
+   ],
+   "Jeff Leve": [
+    100,
+    100
+   ],
+   "Le Figaro": [
+    99,
+    100
+   ],
+   "RVF": [
+    99,
+    100
+   ],
+   "René Gabriel": [
+    20,
+    20
+   ],
+   "Wine Independent": [
+    100,
+    100
+   ],
+   "Vinous": [
+    97,
+    100
+   ],
+   "Weinwisser": [
+    20,
+    20
+   ],
+   "Wine Advocate": [
+    100,
+    100
+   ],
+   "Wine Enthusiast": [
+    100,
+    100
+   ],
+   "Wine Spectator": [
+    96,
+    100
+   ],
+   "Yves Beck": [
+    100,
+    100
+   ]
+  },
+  "Pontet Canet|2015": {
+   "André Kunz": [
+    19,
+    20
+   ],
+   "Decanter": [
+    95,
+    100
+   ],
+   "Falstaff": [
+    96,
+    100
+   ],
+   "James Suckling": [
+    98,
+    100
+   ],
+   "Jancis Robinson": [
+    16.5,
+    20
+   ],
+   "Jane Anson": [
+    95,
+    100
+   ],
+   "Jean-Marc Quarin": [
+    94,
+    100
+   ],
+   "Jeff Leve": [
+    97,
+    100
+   ],
+   "Le Figaro": [
+    95,
+    100
+   ],
+   "RVF": [
+    99,
+    100
+   ],
+   "René Gabriel": [
+    18,
+    20
+   ],
+   "Terre de Vins": [
+    20,
+    20
+   ],
+   "Wine Independent": [
+    97,
+    100
+   ],
+   "Vertdevin": [
+    97,
+    100
+   ],
+   "Vinous": [
+    97,
+    100
+   ],
+   "Vinum": [
+    20,
+    20
+   ],
+   "Weinwisser": [
+    18,
+    20
+   ],
+   "Wine Advocate": [
+    97,
+    100
+   ],
+   "Wine Enthusiast": [
+    97,
+    100
+   ],
+   "Wine Spectator": [
+    94,
+    100
+   ],
+   "Yves Beck": [
+    97,
+    100
+   ]
+  },
+  "Reine Jeanne|2015": {
+   "Vivino": [
+    4.1,
+    100
+   ]
+  },
+  "Simone Palette|2015": {
+   "Vivino": [
+    4.2,
+    100
+   ]
+  },
+  "Suduiraut|2015": {
+   "Decanter": [
+    95,
+    100
+   ],
+   "James Suckling": [
+    95,
+    100
+   ],
+   "Jancis Robinson": [
+    18,
+    20
+   ],
+   "René Gabriel": [
+    20,
+    20
+   ],
+   "Vinous": [
+    96,
+    100
+   ],
+   "Wine Advocate": [
+    96,
+    100
+   ],
+   "Wine Spectator": [
+    95,
+    100
+   ]
+  },
+  "d'Aiguilhe|2015": {
+   "James Suckling": [
+    92,
+    100
+   ],
+   "Jancis Robinson": [
+    16.5,
+    20
+   ],
+   "Wine Advocate": [
+    91,
+    100
+   ],
+   "René Gabriel": [
+    17,
+    20
+   ],
+   "Vinous": [
+    90,
+    100
+   ],
+   "Wine Spectator": [
+    92,
+    100
+   ]
+  },
+  "Cantemerle|2016": {
+   "Bettane+Desseauve": [
+    94.5,
+    100
+   ]
+  },
+  "Capbern|2016": {
+   "Bettane+Desseauve": [
+    94,
+    100
+   ]
+  },
+  "Côte-Rotie Francois & Fils|2016": {
+   "Vivino": [
+    4.2,
+    100
+   ]
+  },
+  "Domaine de Chevalier|2016": {
+   "Bettane+Desseauve": [
+    97,
+    100
+   ]
+  },
+  "Domaine de l'A|2016": {
+   "Wine Spectator": [
+    93.5,
+    100
+   ]
+  },
+  "Esprit de Chevalier|2016": {
+   "Bettane+Desseauve": [
+    97,
+    100
+   ]
+  },
+  "Julien Cécillon Babylone|2016": {
+   "Vivino": [
+    4.2,
+    100
+   ]
+  },
+  "Le Pape|2016": {
+   "Bettane+Desseauve": [
+    94,
+    100
+   ]
+  },
+  "Les Hauts de Smith|2016": {
+   "Wine Spectator": [
+    91.5,
+    100
+   ]
+  },
+  "Petrus|2016": {
+   "Andreas Larsson": [
+    100,
+    100
+   ],
+   "André Kunz": [
+    19,
+    20
+   ],
+   "Decanter": [
+    99,
+    100
+   ],
+   "Falstaff": [
+    98,
+    100
+   ],
+   "James Suckling": [
+    100,
+    100
+   ],
+   "Jancis Robinson": [
+    18,
+    20
+   ],
+   "Jane Anson": [
+    99,
+    100
+   ],
+   "Jean-Marc Quarin": [
+    98,
+    100
+   ],
+   "Jeb Dunnuck": [
+    99,
+    100
+   ],
+   "Jeff Leve": [
+    100,
+    100
+   ],
+   "RVF": [
+    99,
+    100
+   ],
+   "René Gabriel": [
+    19,
+    20
+   ],
+   "Wine Independent": [
+    98,
+    100
+   ],
+   "Vinous": [
+    99,
+    100
+   ],
+   "Vinum": [
+    19,
+    20
+   ],
+   "Wine Advocate": [
+    100,
+    100
+   ],
+   "Wine Enthusiast": [
+    98,
+    100
+   ],
+   "Wine Spectator": [
+    96,
+    100
+   ],
+   "Yves Beck": [
+    99,
+    100
+   ]
+  },
+  "Riesling Clos Häuserer|2016": {
+   "Vinous": [
+    94,
+    100
+   ],
+   "Wine Enthusiast": [
+    95,
+    100
+   ]
+  },
+  "Tissot Chardonnay Clos de la tour de curon|2016": {
+   "Vivino": [
+    4.4,
+    100
+   ]
+  },
+  "Tissot Chardonnay En Barberon|2016": {
+   "Vivino": [
+    4.1,
+    100
+   ]
+  },
+  "Tissot Chardonnay Les Bruyères|2016": {
+   "Vivino": [
+    4.3,
+    100
+   ]
+  },
+  "Calon Ségur|2017": {
+   "James Suckling": [
+    95,
+    100
+   ],
+   "Jancis Robinson": [
+    17.5,
+    20
+   ],
+   "Vinous": [
+    91,
+    100
+   ],
+   "Wine Advocate": [
+    95,
+    100
+   ],
+   "Wine Spectator": [
+    93,
+    100
+   ]
+  },
+  "Canon|2017": {
+   "André Kunz": [
+    18,
+    20
+   ],
+   "Decanter": [
+    95,
+    100
+   ],
+   "Falstaff": [
+    91,
+    100
+   ],
+   "James Suckling": [
+    95,
+    100
+   ],
+   "Jancis Robinson": [
+    17.5,
+    20
+   ],
+   "Jane Anson": [
+    95,
+    100
+   ],
+   "Jeb Dunnuck": [
+    97,
+    100
+   ],
+   "Jeff Leve": [
+    95,
+    100
+   ],
+   "Le Figaro": [
+    96,
+    100
+   ],
+   "RVF": [
+    96,
+    100
+   ],
+   "René Gabriel": [
+    18,
+    20
+   ],
+   "Wine Independent": [
+    96,
+    100
+   ],
+   "Vinous": [
+    97,
+    100
+   ],
+   "Wine Advocate": [
+    96,
+    100
+   ],
+   "Wine Spectator": [
+    94,
+    100
+   ],
+   "Yves Beck": [
+    95,
+    100
+   ]
+  },
+  "Cote Brune|2017": {
+   "Decanter": [
+    100,
+    100
+   ],
+   "Jeb Dunnuck": [
+    98,
+    100
+   ],
+   "Vinous": [
+    97,
+    100
+   ],
+   "Wine Advocate": [
+    98,
+    100
+   ]
+  },
+  "Croix de Carbonnieux|2017": {
+   "Vivino": [
+    4,
+    100
+   ]
+  },
+  "Gruaud Larose|2017": {
+   "James Suckling": [
+    92.5,
+    100
+   ],
+   "Jancis Robinson": [
+    16.5,
+    20
+   ],
+   "Vinous": [
+    90.5,
+    100
+   ],
+   "Wine Advocate": [
+    93,
+    100
+   ],
+   "Wine Spectator": [
+    92,
+    100
+   ]
+  },
+  "Haut Batailley|2017": {
+   "James Suckling": [
+    94.5,
+    100
+   ],
+   "Jean-Marc Quarin": [
+    90,
+    100
+   ],
+   "Wine Spectator": [
+    90.5,
+    100
+   ]
+  },
+  "Hermitage La Maison Bleue|2017": {
+   "James Suckling": [
+    94,
+    100
+   ],
+   "Jancis Robinson": [
+    16,
+    20
+   ],
+   "Jeb Dunnuck": [
+    94,
+    100
+   ],
+   "Jeff Leve": [
+    92,
+    100
+   ],
+   "Vinous": [
+    94,
+    100
+   ],
+   "Wine Advocate": [
+    95,
+    100
+   ]
+  },
+  "Jacky Blot Taille aux Loups|2017": {
+   "Vivino": [
+    4.3,
+    100
+   ]
+  },
+  "Labégorce|2017": {
+   "James Suckling": [
+    92.5,
+    100
+   ],
+   "Jean-Marc Quarin": [
+    87,
+    100
+   ],
+   "Wine Enthusiast": [
+    90,
+    100
+   ],
+   "Wine Spectator": [
+    91.5,
+    100
+   ]
+  },
+  "Latour Martillac|2017": {
+   "Decanter": [
+    91,
+    100
+   ],
+   "James Suckling": [
+    91.5,
+    100
+   ],
+   "Jean-Marc Quarin": [
+    90,
+    100
+   ],
+   "Wine Enthusiast": [
+    93,
+    100
+   ],
+   "Wine Spectator": [
+    91.5,
+    100
+   ]
+  },
+  "Le Pape|2017": {
+   "Falstaff": [
+    89,
+    100
+   ]
+  },
+  "Les Carmes Haut Brion|2017": {
+   "André Kunz": [
+    19,
+    20
+   ],
+   "Bettane+Desseauve": [
+    18,
+    20
+   ],
+   "Decanter": [
+    96,
+    100
+   ],
+   "Falstaff": [
+    91,
+    100
+   ],
+   "James Suckling": [
+    94,
+    100
+   ],
+   "Jancis Robinson": [
+    17,
+    20
+   ],
+   "Jane Anson": [
+    95,
+    100
+   ],
+   "Jean-Marc Quarin": [
+    96,
+    100
+   ],
+   "Jeb Dunnuck": [
+    94,
+    100
+   ],
+   "Jeff Leve": [
+    95,
+    100
+   ],
+   "Le Figaro": [
+    95,
+    100
+   ],
+   "RVF": [
+    94,
+    100
+   ],
+   "René Gabriel": [
+    19,
+    20
+   ],
+   "Wine Independent": [
+    95,
+    100
+   ],
+   "Vinous": [
+    96,
+    100
+   ],
+   "Weinwisser": [
+    19,
+    20
+   ],
+   "Wine Advocate": [
+    93,
+    100
+   ],
+   "Wine Spectator": [
+    93,
+    100
+   ],
+   "Yves Beck": [
+    98,
+    100
+   ]
+  },
+  "Léoville Poyferré|2017": {
+   "Andreas Larsson": [
+    94,
+    100
+   ],
+   "André Kunz": [
+    18,
+    20
+   ],
+   "Decanter": [
+    96,
+    100
+   ],
+   "Falstaff": [
+    92,
+    100
+   ],
+   "James Suckling": [
+    95,
+    100
+   ],
+   "Jancis Robinson": [
+    17,
+    20
+   ],
+   "Jane Anson": [
+    94,
+    100
+   ],
+   "Jeb Dunnuck": [
+    95,
+    100
+   ],
+   "Jeff Leve": [
+    95,
+    100
+   ],
+   "Le Figaro": [
+    95,
+    100
+   ],
+   "RVF": [
+    97,
+    100
+   ],
+   "René Gabriel": [
+    18,
+    20
+   ],
+   "Wine Independent": [
+    95,
+    100
+   ],
+   "Vertdevin": [
+    95,
+    100
+   ],
+   "Vinous": [
+    97,
+    100
+   ],
+   "Vinum": [
+    18,
+    20
+   ],
+   "Weinwisser": [
+    18,
+    20
+   ],
+   "Wine Advocate": [
+    94,
+    100
+   ],
+   "Wine Enthusiast": [
+    95,
+    100
+   ],
+   "Wine Spectator": [
+    93,
+    100
+   ],
+   "Yves Beck": [
+    96,
+    100
+   ]
+  },
+  "Malartic Lagravière|2017": {
+   "James Suckling": [
+    94.5,
+    100
+   ],
+   "Jean-Marc Quarin": [
+    90,
+    100
+   ],
+   "Wine Enthusiast": [
+    95,
+    100
+   ],
+   "Wine Spectator": [
+    92.5,
+    100
+   ]
+  },
+  "Marquis de Calon Ségur|2017": {
+   "Decanter": [
+    90,
+    100
+   ],
+   "James Suckling": [
+    92,
+    100
+   ],
+   "Jancis Robinson": [
+    15.5,
+    20
+   ],
+   "Vinous": [
+    89,
+    100
+   ],
+   "Wine Advocate": [
+    89,
+    100
+   ],
+   "Wine Spectator": [
+    90,
+    100
+   ]
+  },
+  "Méo Camuzet|2017": {
+   "Burghound": [
+    90,
+    100
+   ]
+  },
+  "Méo Camuzet 1er cru Clos du Chapitre|2017": {
+   "Jancis Robinson": [
+    16.5,
+    20
+   ]
+  },
+  "Petit Figeac|2017": {
+   "Vinous": [
+    91,
+    100
+   ],
+   "Wine Spectator": [
+    91,
+    100
+   ]
+  },
+  "Petrus|2017": {
+   "André Kunz": [
+    19,
+    20
+   ],
+   "Decanter": [
+    97,
+    100
+   ],
+   "Falstaff": [
+    98,
+    100
+   ],
+   "James Suckling": [
+    98,
+    100
+   ],
+   "Jancis Robinson": [
+    17,
+    20
+   ],
+   "Jean-Marc Quarin": [
+    98,
+    100
+   ],
+   "Jeb Dunnuck": [
+    95,
+    100
+   ],
+   "Jeff Leve": [
+    99,
+    100
+   ],
+   "Le Figaro": [
+    98,
+    100
+   ],
+   "René Gabriel": [
+    19,
+    20
+   ],
+   "Vinous": [
+    95,
+    100
+   ],
+   "Vinum": [
+    18,
+    20
+   ],
+   "Wine Advocate": [
+    98,
+    100
+   ],
+   "Wine Enthusiast": [
+    96,
+    100
+   ],
+   "Wine Spectator": [
+    98,
+    100
+   ],
+   "Yves Beck": [
+    98,
+    100
+   ]
+  },
+  "Rauzan Ségla|2017": {
+   "André Kunz": [
+    18,
+    20
+   ],
+   "Bettane+Desseauve": [
+    11,
+    20
+   ],
+   "Decanter": [
+    94,
+    100
+   ],
+   "Falstaff": [
+    91,
+    100
+   ],
+   "James Suckling": [
+    94,
+    100
+   ],
+   "Jancis Robinson": [
+    17,
+    20
+   ],
+   "Jane Anson": [
+    94,
+    100
+   ],
+   "Jean-Marc Quarin": [
+    95,
+    100
+   ],
+   "Jeff Leve": [
+    95,
+    100
+   ],
+   "Le Figaro": [
+    94,
+    100
+   ],
+   "RVF": [
+    96,
+    100
+   ],
+   "René Gabriel": [
+    18,
+    20
+   ],
+   "Wine Independent": [
+    96,
+    100
+   ],
+   "Vinous": [
+    94,
+    100
+   ],
+   "Wine Advocate": [
+    94,
+    100
+   ],
+   "Wine Enthusiast": [
+    95,
+    100
+   ],
+   "Wine Spectator": [
+    94,
+    100
+   ]
+  },
+  "Ruchote Chambertin Grd Cru|2017": {
+   "Burghound": [
+    93,
+    100
+   ],
+   "Decanter": [
+    97,
+    100
+   ],
+   "Jancis Robinson": [
+    18,
+    20
+   ],
+   "Vinous": [
+    95,
+    100
+   ],
+   "Wine Advocate": [
+    93,
+    100
+   ]
+  },
+  "Tissot Arbois Savagnin En Amphore|2017": {
+   "Vivino": [
+    4,
+    100
+   ]
+  },
+  "Tissot Arbois Trousseau En Amphore|2017": {
+   "Vivino": [
+    4.1,
+    100
+   ]
+  },
+  "Tissot Arbois Trousseau Singulier|2017": {
+   "Vivino": [
+    4.1,
+    100
+   ]
+  },
+  "Tissot Chardonnay Rose|2017": {
+   "Vivino": [
+    4.1,
+    100
+   ]
+  },
+  "Tissot Chardonnay Sursis|2017": {
+   "Vivino": [
+    4.4,
+    100
+   ]
+  },
+  "Tissot Cote du Jura En Barberon|2017": {
+   "Vivino": [
+    4,
+    100
+   ]
+  },
+  "Berliquet|2018": {
+   "Decanter": [
+    93,
+    100
+   ],
+   "James Suckling": [
+    94,
+    100
+   ],
+   "Jeb Dunnuck": [
+    91,
+    100
+   ],
+   "Wine Advocate": [
+    93,
+    100
+   ],
+   "Wine Enthusiast": [
+    93,
+    100
+   ],
+   "Wine Spectator": [
+    92,
+    100
+   ]
+  },
+  "Canon|2018": {
+   "André Kunz": [
+    18,
+    20
+   ],
+   "Bettane+Desseauve": [
+    19,
+    20
+   ],
+   "Decanter": [
+    98,
+    100
+   ],
+   "Falstaff": [
+    97,
+    100
+   ],
+   "James Suckling": [
+    98,
+    100
+   ],
+   "Jancis Robinson": [
+    18,
+    20
+   ],
+   "Jane Anson": [
+    98,
+    100
+   ],
+   "Jeb Dunnuck": [
+    98,
+    100
+   ],
+   "Jeff Leve": [
+    99,
+    100
+   ],
+   "Le Figaro": [
+    98,
+    100
+   ],
+   "RVF": [
+    97,
+    100
+   ],
+   "René Gabriel": [
+    18,
+    20
+   ],
+   "Wine Independent": [
+    97,
+    100
+   ],
+   "Vinous": [
+    98,
+    100
+   ],
+   "Weinwisser": [
+    19,
+    20
+   ],
+   "Wine Advocate": [
+    97,
+    100
+   ],
+   "Wine Enthusiast": [
+    96,
+    100
+   ],
+   "Wine Spectator": [
+    95,
+    100
+   ],
+   "Yves Beck": [
+    96,
+    100
+   ]
+  },
+  "L'Aurage|2018": {
+   "Jancis Robinson": [
+    17,
+    20
+   ],
+   "Vinous": [
+    88,
+    100
+   ]
+  },
+  "Petit Figeac|2018": {
+   "James Suckling": [
+    94,
+    100
+   ],
+   "Vinous": [
+    92,
+    100
+   ],
+   "Wine Advocate": [
+    91,
+    100
+   ]
+  },
+  "Petrus|2018": {
+   "André Kunz": [
+    20,
+    20
+   ],
+   "Decanter": [
+    97,
+    100
+   ],
+   "Falstaff": [
+    97,
+    100
+   ],
+   "James Suckling": [
+    98,
+    100
+   ],
+   "Jancis Robinson": [
+    19,
+    20
+   ],
+   "Jane Anson": [
+    97,
+    100
+   ],
+   "Jean-Marc Quarin": [
+    99,
+    100
+   ],
+   "Jeff Leve": [
+    99,
+    100
+   ],
+   "René Gabriel": [
+    20,
+    20
+   ],
+   "Wine Independent": [
+    100,
+    100
+   ],
+   "Vinous": [
+    100,
+    100
+   ],
+   "Vinum": [
+    18,
+    20
+   ],
+   "Wine Advocate": [
+    100,
+    100
+   ],
+   "Wine Enthusiast": [
+    98,
+    100
+   ],
+   "Wine Spectator": [
+    96,
+    100
+   ],
+   "Yves Beck": [
+    100,
+    100
+   ],
+   "RVF": [
+    97,
+    100
+   ]
+  },
+  "Rauzan Ségla|2018": {
+   "Decanter": [
+    97,
+    100
+   ],
+   "James Suckling": [
+    99,
+    100
+   ],
+   "Jancis Robinson": [
+    18,
+    20
+   ],
+   "Wine Independent": [
+    97,
+    100
+   ],
+   "Vinous": [
+    97,
+    100
+   ],
+   "Wine Advocate": [
+    98,
+    100
+   ],
+   "Wine Spectator": [
+    96,
+    100
+   ]
+  },
+  "Sociando Mallet|2018": {
+   "André Kunz": [
+    18,
+    20
+   ],
+   "Decanter": [
+    94,
+    100
+   ],
+   "Falstaff": [
+    94,
+    100
+   ],
+   "James Suckling": [
+    95,
+    100
+   ],
+   "Jancis Robinson": [
+    17,
+    20
+   ],
+   "Jane Anson": [
+    92,
+    100
+   ],
+   "Jean-Marc Quarin": [
+    93,
+    100
+   ],
+   "Jeff Leve": [
+    93,
+    100
+   ],
+   "RVF": [
+    94,
+    100
+   ],
+   "René Gabriel": [
+    18,
+    20
+   ],
+   "Wine Independent": [
+    92,
+    100
+   ],
+   "Vinous": [
+    91.5,
+    100
+   ],
+   "Vinum": [
+    17,
+    20
+   ],
+   "Weinwisser": [
+    18,
+    20
+   ],
+   "Wine Advocate": [
+    86,
+    100
+   ],
+   "Wine Spectator": [
+    91.5,
+    100
+   ],
+   "Yves Beck": [
+    96,
+    100
+   ]
+  },
+  "Cantenac Brown|2019": {
+   "André Kunz": [
+    17,
+    20
+   ],
+   "Bettane+Desseauve": [
+    16,
+    20
+   ],
+   "Decanter": [
+    94,
+    100
+   ],
+   "Falstaff": [
+    95,
+    100
+   ],
+   "James Suckling": [
+    95,
+    100
+   ],
+   "Jancis Robinson": [
+    15.5,
+    20
+   ],
+   "Jane Anson": [
+    94,
+    100
+   ],
+   "Jean-Marc Quarin": [
+    94,
+    100
+   ],
+   "Jeb Dunnuck": [
+    93,
+    100
+   ],
+   "Jeff Leve": [
+    96,
+    100
+   ],
+   "Le Figaro": [
+    93,
+    100
+   ],
+   "RVF": [
+    95,
+    100
+   ],
+   "René Gabriel": [
+    17,
+    20
+   ],
+   "Wine Independent": [
+    94,
+    100
+   ],
+   "Vinous": [
+    94,
+    100
+   ],
+   "Vinum": [
+    17,
+    20
+   ],
+   "Weinwisser": [
+    18,
+    20
+   ],
+   "Wine Advocate": [
+    94,
+    100
+   ],
+   "Wine Enthusiast": [
+    96,
+    100
+   ],
+   "Wine Spectator": [
+    93,
+    100
+   ]
+  },
+  "Chasse Spleen|2019": {
+   "André Kunz": [
+    16,
+    20
+   ],
+   "Decanter": [
+    92,
+    100
+   ],
+   "Falstaff": [
+    92,
+    100
+   ],
+   "James Suckling": [
+    92,
+    100
+   ],
+   "Jancis Robinson": [
+    16,
+    20
+   ],
+   "Jean-Marc Quarin": [
+    86,
+    100
+   ],
+   "Jeb Dunnuck": [
+    88,
+    100
+   ],
+   "Jeff Leve": [
+    90,
+    100
+   ],
+   "Le Figaro": [
+    91,
+    100
+   ],
+   "René Gabriel": [
+    16,
+    20
+   ],
+   "Wine Independent": [
+    92,
+    100
+   ],
+   "Vinous": [
+    91,
+    100
+   ],
+   "Vinum": [
+    17,
+    20
+   ],
+   "Wine Advocate": [
+    92,
+    100
+   ]
+  },
+  "Clos Fourtet|2019": {
+   "Bettane+Desseauve": [
+    17,
+    20
+   ],
+   "Decanter": [
+    97,
+    100
+   ],
+   "Falstaff": [
+    94,
+    100
+   ],
+   "James Suckling": [
+    96,
+    100
+   ],
+   "Jancis Robinson": [
+    18,
+    20
+   ],
+   "Jane Anson": [
+    98,
+    100
+   ],
+   "Jean-Marc Quarin": [
+    94,
+    100
+   ],
+   "Jeff Leve": [
+    98,
+    100
+   ],
+   "Le Figaro": [
+    96,
+    100
+   ],
+   "RVF": [
+    98,
+    100
+   ],
+   "Wine Independent": [
+    97,
+    100
+   ],
+   "Vertdevin": [
+    95,
+    100
+   ],
+   "Vinous": [
+    97,
+    100
+   ],
+   "Wine Advocate": [
+    96,
+    100
+   ],
+   "Wine Enthusiast": [
+    95,
+    100
+   ],
+   "Wine Spectator": [
+    95,
+    100
+   ],
+   "Yves Beck": [
+    97,
+    100
+   ]
+  },
+  "Coutet|2019": {
+   "Andreas Larsson": [
+    95,
+    100
+   ],
+   "André Kunz": [
+    18,
+    20
+   ],
+   "Decanter": [
+    96,
+    100
+   ],
+   "Falstaff": [
+    96,
+    100
+   ],
+   "James Suckling": [
+    94,
+    100
+   ],
+   "Jancis Robinson": [
+    16,
+    20
+   ],
+   "Jane Anson": [
+    95,
+    100
+   ],
+   "Jean-Marc Quarin": [
+    93,
+    100
+   ],
+   "Jeff Leve": [
+    94,
+    100
+   ],
+   "Le Figaro": [
+    96,
+    100
+   ],
+   "RVF": [
+    99,
+    100
+   ],
+   "René Gabriel": [
+    18,
+    20
+   ],
+   "Wine Independent": [
+    95,
+    100
+   ],
+   "Vinous": [
+    90,
+    100
+   ],
+   "Vinum": [
+    17,
+    20
+   ],
+   "Weinwisser": [
+    18,
+    20
+   ],
+   "Wine Advocate": [
+    96,
+    100
+   ],
+   "Wine Spectator": [
+    92,
+    100
+   ],
+   "Yves Beck": [
+    97,
+    100
+   ]
+  },
+  "Domaine de Chevalier|2019": {
+   "Andreas Larsson": [
+    97,
+    100
+   ],
+   "André Kunz": [
+    18,
+    20
+   ],
+   "Decanter": [
+    97,
+    100
+   ],
+   "Falstaff": [
+    96,
+    100
+   ],
+   "James Suckling": [
+    97,
+    100
+   ],
+   "Jancis Robinson": [
+    16.5,
+    20
+   ],
+   "Jane Anson": [
+    95,
+    100
+   ],
+   "Jean-Marc Quarin": [
+    95,
+    100
+   ],
+   "Jeb Dunnuck": [
+    97,
+    100
+   ],
+   "Jeff Leve": [
+    97,
+    100
+   ],
+   "Le Figaro": [
+    96,
+    100
+   ],
+   "René Gabriel": [
+    18,
+    20
+   ],
+   "Wine Independent": [
+    96,
+    100
+   ],
+   "Vinous": [
+    97,
+    100
+   ],
+   "Weinwisser": [
+    19,
+    20
+   ],
+   "Wine Advocate": [
+    97,
+    100
+   ],
+   "Wine Enthusiast": [
+    96,
+    100
+   ],
+   "Wine Spectator": [
+    94,
+    100
+   ],
+   "Yves Beck": [
+    94,
+    100
+   ]
+  },
+  "Gloria|2019": {
+   "André Kunz": [
+    17,
+    20
+   ],
+   "Decanter": [
+    94,
+    100
+   ],
+   "Falstaff": [
+    93,
+    100
+   ],
+   "James Suckling": [
+    94,
+    100
+   ],
+   "Jancis Robinson": [
+    18,
+    20
+   ],
+   "Jane Anson": [
+    95,
+    100
+   ],
+   "Jean-Marc Quarin": [
+    92,
+    100
+   ],
+   "Jeb Dunnuck": [
+    95,
+    100
+   ],
+   "Jeff Leve": [
+    94,
+    100
+   ],
+   "Le Figaro": [
+    94,
+    100
+   ],
+   "RVF": [
+    94,
+    100
+   ],
+   "René Gabriel": [
+    17,
+    20
+   ],
+   "Wine Independent": [
+    93,
+    100
+   ],
+   "Vinous": [
+    91,
+    100
+   ],
+   "Vinum": [
+    17,
+    20
+   ],
+   "Weinwisser": [
+    17,
+    20
+   ],
+   "Wine Advocate": [
+    93,
+    100
+   ],
+   "Wine Spectator": [
+    94,
+    100
+   ]
+  },
+  "Haut Batailley|2019": {
+   "André Kunz": [
+    18,
+    20
+   ],
+   "Bettane+Desseauve": [
+    17,
+    20
+   ],
+   "Decanter": [
+    93,
+    100
+   ],
+   "Falstaff": [
+    96,
+    100
+   ],
+   "James Suckling": [
+    95,
+    100
+   ],
+   "Jancis Robinson": [
+    16.5,
+    20
+   ],
+   "Jane Anson": [
+    94,
+    100
+   ],
+   "Jean-Marc Quarin": [
+    91,
+    100
+   ],
+   "Jeb Dunnuck": [
+    95,
+    100
+   ],
+   "Jeff Leve": [
+    94,
+    100
+   ],
+   "Le Figaro": [
+    94,
+    100
+   ],
+   "Wine Independent": [
+    96,
+    100
+   ],
+   "Vinous": [
+    94,
+    100
+   ],
+   "Weinwisser": [
+    18,
+    20
+   ],
+   "Wine Advocate": [
+    93,
+    100
+   ],
+   "Wine Enthusiast": [
+    94,
+    100
+   ],
+   "Wine Spectator": [
+    93,
+    100
+   ]
+  },
+  "Haut Marbuzet|2019": {
+   "Bettane+Desseauve": [
+    17,
+    20
+   ],
+   "Decanter": [
+    93,
+    100
+   ],
+   "James Suckling": [
+    96,
+    100
+   ],
+   "Jancis Robinson": [
+    17,
+    20
+   ],
+   "Jane Anson": [
+    92,
+    100
+   ],
+   "Jean-Marc Quarin": [
+    92,
+    100
+   ],
+   "Jeff Leve": [
+    93,
+    100
+   ],
+   "Le Figaro": [
+    92,
+    100
+   ],
+   "RVF": [
+    95,
+    100
+   ],
+   "Wine Independent": [
+    92,
+    100
+   ],
+   "Vertdevin": [
+    93,
+    100
+   ],
+   "Vinous": [
+    94,
+    100
+   ],
+   "Wine Advocate": [
+    93,
+    100
+   ],
+   "Yves Beck": [
+    94,
+    100
+   ]
+  },
+  "L'Aurage|2019": {
+   "Decanter": [
+    93,
+    100
+   ],
+   "Jancis Robinson": [
+    16,
+    20
+   ],
+   "Jane Anson": [
+    94,
+    100
+   ],
+   "Jeff Leve": [
+    91,
+    100
+   ],
+   "Vertdevin": [
+    94,
+    100
+   ],
+   "Vinous": [
+    91,
+    100
+   ],
+   "Weinwisser": [
+    18,
+    20
+   ]
+  },
+  "Le Petit Ducru|2019": {
+   "Decanter": [
+    91,
+    100
+   ],
+   "James Suckling": [
+    94,
+    100
+   ],
+   "Wine Independent": [
+    90,
+    100
+   ],
+   "Vinous": [
+    92,
+    100
+   ],
+   "Wine Advocate": [
+    90,
+    100
+   ]
+  },
+  "Les ormes de pez|2019": {
+   "André Kunz": [
+    17,
+    20
+   ],
+   "Decanter": [
+    94,
+    100
+   ],
+   "James Suckling": [
+    93,
+    100
+   ],
+   "Jancis Robinson": [
+    16.5,
+    20
+   ],
+   "Jean-Marc Quarin": [
+    89,
+    100
+   ],
+   "Jeb Dunnuck": [
+    94,
+    100
+   ],
+   "Jeff Leve": [
+    93,
+    100
+   ],
+   "RVF": [
+    93,
+    100
+   ],
+   "René Gabriel": [
+    17,
+    20
+   ],
+   "Wine Independent": [
+    94,
+    100
+   ],
+   "Vertdevin": [
+    93,
+    100
+   ],
+   "Vinous": [
+    91,
+    100
+   ],
+   "Weinwisser": [
+    18,
+    20
+   ],
+   "Wine Advocate": [
+    90,
+    100
+   ],
+   "Wine Enthusiast": [
+    93,
+    100
+   ],
+   "Wine Spectator": [
+    92,
+    100
+   ]
+  },
+  "Lilian Ladouys|2019": {
+   "Andreas Larsson": [
+    90,
+    100
+   ],
+   "André Kunz": [
+    18,
+    20
+   ],
+   "Bettane+Desseauve": [
+    16,
+    20
+   ],
+   "Decanter": [
+    91,
+    100
+   ],
+   "Falstaff": [
+    90,
+    100
+   ],
+   "James Suckling": [
+    92,
+    100
+   ],
+   "Jancis Robinson": [
+    16,
+    20
+   ],
+   "Jean-Marc Quarin": [
+    90,
+    100
+   ],
+   "Jeb Dunnuck": [
+    91,
+    100
+   ],
+   "Jeff Leve": [
+    94,
+    100
+   ],
+   "Le Figaro": [
+    91,
+    100
+   ],
+   "RVF": [
+    92,
+    100
+   ],
+   "René Gabriel": [
+    18,
+    20
+   ],
+   "Terre de Vins": [
+    15,
+    20
+   ],
+   "Wine Independent": [
+    91,
+    100
+   ],
+   "Vinous": [
+    92,
+    100
+   ],
+   "Vinum": [
+    16,
+    20
+   ],
+   "Weinwisser": [
+    17,
+    20
+   ],
+   "Wine Advocate": [
+    90,
+    100
+   ],
+   "Wine Enthusiast": [
+    93,
+    100
+   ]
+  },
+  "Lynch Bages|2019": {
+   "Decanter": [
+    97,
+    100
+   ],
+   "James Suckling": [
+    97,
+    100
+   ],
+   "Jancis Robinson": [
+    18.5,
+    20
+   ],
+   "Wine Independent": [
+    97,
+    100
+   ],
+   "Vinous": [
+    99,
+    100
+   ],
+   "Wine Advocate": [
+    96,
+    100
+   ],
+   "Wine Spectator": [
+    96,
+    100
+   ]
+  },
+  "Maucaillou|2019": {
+   "André Kunz": [
+    16,
+    20
+   ],
+   "Decanter": [
+    92,
+    100
+   ],
+   "Falstaff": [
+    91,
+    100
+   ],
+   "James Suckling": [
+    90,
+    100
+   ],
+   "Jancis Robinson": [
+    16.5,
+    20
+   ],
+   "Jane Anson": [
+    91,
+    100
+   ],
+   "Jean-Marc Quarin": [
+    84,
+    100
+   ],
+   "Jeb Dunnuck": [
+    90,
+    100
+   ],
+   "Jeff Leve": [
+    87,
+    100
+   ],
+   "Le Figaro": [
+    89,
+    100
+   ],
+   "René Gabriel": [
+    16,
+    20
+   ],
+   "Wine Independent": [
+    89,
+    100
+   ],
+   "Vinous": [
+    90,
+    100
+   ],
+   "Weinwisser": [
+    17,
+    20
+   ],
+   "Wine Advocate": [
+    89,
+    100
+   ],
+   "Wine Enthusiast": [
+    91,
+    100
+   ],
+   "Yves Beck": [
+    90,
+    100
+   ]
+  },
+  "Mouton Rothschild|2019": {
+   "Andreas Larsson": [
+    99,
+    100
+   ],
+   "André Kunz": [
+    19,
+    20
+   ],
+   "Decanter": [
+    98,
+    100
+   ],
+   "Falstaff": [
+    100,
+    100
+   ],
+   "James Suckling": [
+    99,
+    100
+   ],
+   "Jancis Robinson": [
+    19,
+    20
+   ],
+   "Jane Anson": [
+    98,
+    100
+   ],
+   "Jean-Marc Quarin": [
+    97,
+    100
+   ],
+   "Jeb Dunnuck": [
+    98,
+    100
+   ],
+   "Jeff Leve": [
+    100,
+    100
+   ],
+   "Le Figaro": [
+    95,
+    100
+   ],
+   "RVF": [
+    99,
+    100
+   ],
+   "René Gabriel": [
+    19,
+    20
+   ],
+   "Wine Independent": [
+    100,
+    100
+   ],
+   "Vinous": [
+    99,
+    100
+   ],
+   "Weinwisser": [
+    20,
+    20
+   ],
+   "Wine Advocate": [
+    98,
+    100
+   ],
+   "Wine Enthusiast": [
+    98,
+    100
+   ],
+   "Wine Spectator": [
+    98,
+    100
+   ],
+   "Yves Beck": [
+    99,
+    100
+   ]
+  },
+  "Petit Village|2019": {
+   "Andreas Larsson": [
+    91,
+    100
+   ],
+   "André Kunz": [
+    18,
+    20
+   ],
+   "Bettane+Desseauve": [
+    17,
+    20
+   ],
+   "Decanter": [
+    95,
+    100
+   ],
+   "Falstaff": [
+    94,
+    100
+   ],
+   "James Suckling": [
+    96,
+    100
+   ],
+   "Jancis Robinson": [
+    15.5,
+    20
+   ],
+   "Jean-Marc Quarin": [
+    92,
+    100
+   ],
+   "Jeb Dunnuck": [
+    93,
+    100
+   ],
+   "Jeff Leve": [
+    93,
+    100
+   ],
+   "Le Figaro": [
+    93,
+    100
+   ],
+   "René Gabriel": [
+    18,
+    20
+   ],
+   "Wine Independent": [
+    94,
+    100
+   ],
+   "Vinous": [
+    93,
+    100
+   ],
+   "Weinwisser": [
+    18,
+    20
+   ],
+   "Wine Advocate": [
+    93,
+    100
+   ],
+   "Yves Beck": [
+    94,
+    100
+   ]
+  },
+  "Petrus|2019": {
+   "Bettane+Desseauve": [
+    19,
+    20
+   ],
+   "Decanter": [
+    98,
+    100
+   ],
+   "Jancis Robinson": [
+    17.5,
+    20
+   ],
+   "Jane Anson": [
+    98,
+    100
+   ],
+   "Jean-Marc Quarin": [
+    99,
+    100
+   ],
+   "Jeb Dunnuck": [
+    100,
+    100
+   ],
+   "Le Figaro": [
+    99,
+    100
+   ],
+   "Wine Independent": [
+    100,
+    100
+   ],
+   "Vinous": [
+    98,
+    100
+   ],
+   "Weinwisser": [
+    20,
+    20
+   ],
+   "Wine Advocate": [
+    96,
+    100
+   ],
+   "Wine Spectator": [
+    97,
+    100
+   ],
+   "Yves Beck": [
+    99,
+    100
+   ]
+  },
+  "Sociando Mallet|2019": {
+   "André Kunz": [
+    18,
+    20
+   ],
+   "Decanter": [
+    95,
+    100
+   ],
+   "James Suckling": [
+    95,
+    100
+   ],
+   "Jancis Robinson": [
+    15.5,
+    20
+   ],
+   "Jane Anson": [
+    95,
+    100
+   ],
+   "Jean-Marc Quarin": [
+    90,
+    100
+   ],
+   "Jeb Dunnuck": [
+    94,
+    100
+   ],
+   "René Gabriel": [
+    18,
+    20
+   ],
+   "Wine Independent": [
+    92,
+    100
+   ],
+   "Vinous": [
+    92,
+    100
+   ],
+   "Vinum": [
+    17,
+    20
+   ],
+   "Weinwisser": [
+    18,
+    20
+   ],
+   "Wine Advocate": [
+    93,
+    100
+   ],
+   "Wine Spectator": [
+    90,
+    100
+   ],
+   "Yves Beck": [
+    95,
+    100
+   ]
+  },
+  "d'Armailhac|2019": {
+   "Decanter": [
+    94,
+    100
+   ],
+   "James Suckling": [
+    94,
+    100
+   ],
+   "Jancis Robinson": [
+    16,
+    20
+   ],
+   "Wine Independent": [
+    94,
+    100
+   ],
+   "Vinous": [
+    91,
+    100
+   ],
+   "Wine Advocate": [
+    92,
+    100
+   ],
+   "Wine Spectator": [
+    94,
+    100
+   ]
+  },
+  "Branaire Ducru|2020": {
+   "Bettane+Desseauve": [
+    92,
+    100
+   ]
+  },
+  "Capbern|2020": {
+   "Bettane+Desseauve": [
+    93,
+    100
+   ]
+  },
+  "Cos Labory|2020": {
+   "Bettane+Desseauve": [
+    93.5,
+    100
+   ]
+  },
+  "Coutet|2020": {
+   "Bettane+Desseauve": [
+    91.5,
+    100
+   ]
+  },
+  "Doisy Daëne|2020": {
+   "Bettane+Desseauve": [
+    95.5,
+    100
+   ]
+  },
+  "L'Aurage|2020": {
+   "Bettane+Desseauve": [
+    89.5,
+    100
+   ]
+  },
+  "La Tour Blanche|2020": {
+   "Bettane+Desseauve": [
+    90,
+    100
+   ]
+  },
+  "Lilian Ladouys|2020": {
+   "Bettane+Desseauve": [
+    90.5,
+    100
+   ]
+  },
+  "Léoville Poyferré|2020": {
+   "Bettane+Desseauve": [
+    97,
+    100
+   ]
+  },
+  "Petrus|2020": {
+   "Bettane+Desseauve": [
+    98,
+    100
+   ],
+   "Wine Advocate": [
+    100,
+    100
+   ],
+   "Wine Spectator": [
+    96,
+    100
+   ],
+   "Decanter": [
+    100,
+    100
+   ],
+   "Jancis Robinson": [
+    18,
+    20
+   ],
+   "James Suckling": [
+    100,
+    100
+   ],
+   "Vinous": [
+    99,
+    100
+   ],
+   "Jean-Marc Quarin": [
+    98,
+    100
+   ],
+   "Le Figaro": [
+    99,
+    100
+   ]
+  },
+  "Pontet Canet|2020": {
+   "Bettane+Desseauve": [
+    97,
+    100
+   ]
+  },
+  "Charmail|2021": {
+   "Bettane+Desseauve": [
+    90.5,
+    100
+   ],
+   "Yves Beck": [
+    92,
+    100
+   ]
+  },
+  "Du Retout|2021": {
+   "Bettane+Desseauve": [
+    89.5,
+    100
+   ]
+  },
+  "Fonréaud|2021": {
+   "Bettane+Desseauve": [
+    89.5,
+    100
+   ]
+  },
+  "L'Aurage|2021": {
+   "Jancis Robinson": [
+    16,
+    20
+   ],
+   "Jeb Dunnuck": [
+    91,
+    100
+   ],
+   "Vinous": [
+    91,
+    100
+   ]
+  },
+  "La Dame de Bouard|2021": {
+   "Decanter": [
+    88,
+    100
+   ],
+   "James Suckling": [
+    89.5,
+    100
+   ],
+   "Jane Anson": [
+    87,
+    100
+   ],
+   "Jeb Dunnuck": [
+    86,
+    100
+   ],
+   "Jeff Leve": [
+    88,
+    100
+   ],
+   "Wine Independent": [
+    86,
+    100
+   ]
+  },
+  "Langoa Barton|2021": {
+   "Bettane+Desseauve": [
+    92.5,
+    100
+   ],
+   "Yves Beck": [
+    93.5,
+    100
+   ]
+  },
+  "Margaux|2021": {
+   "Bettane+Desseauve": [
+    96.5,
+    100
+   ],
+   "Yves Beck": [
+    99,
+    100
+   ]
+  },
+  "Montrose|2021": {
+   "Bettane+Desseauve": [
+    94.5,
+    100
+   ],
+   "Yves Beck": [
+    97,
+    100
+   ]
+  },
+  "Mouton Rothschild|2021": {
+   "Bettane+Desseauve": [
+    96,
+    100
+   ],
+   "Yves Beck": [
+    98,
+    100
+   ]
+  },
+  "Petrus|2021": {
+   "Bettane+Desseauve": [
+    96,
+    100
+   ],
+   "Wine Advocate": [
+    96,
+    100
+   ],
+   "Decanter": [
+    91,
+    100
+   ],
+   "Jancis Robinson": [
+    17,
+    20
+   ],
+   "James Suckling": [
+    97,
+    100
+   ],
+   "Vinous": [
+    94,
+    100
+   ],
+   "Jean-Marc Quarin": [
+    96,
+    100
+   ],
+   "Le Figaro": [
+    97,
+    100
+   ]
+  },
+  "Pontet Canet|2021": {
+   "Bettane+Desseauve": [
+    94,
+    100
+   ],
+   "Yves Beck": [
+    96,
+    100
+   ]
+  },
+  "Vieux Ch St André|2021": {
+   "Bettane+Desseauve": [
+    89.5,
+    100
+   ]
+  },
+  "Blason d'Issan|2022": {
+   "Chateauprimeur": [
+    93.5,
+    100
+   ]
+  },
+  "Cantemerle|2022": {
+   "Chateauprimeur": [
+    94,
+    100
+   ],
+   "James Suckling": [
+    93.5,
+    100
+   ],
+   "Wine Advocate": [
+    93,
+    100
+   ]
+  },
+  "Capbern|2022": {
+   "Chateauprimeur": [
+    93,
+    100
+   ]
+  },
+  "Clinet|2022": {
+   "Decanter": [
+    96,
+    100
+   ],
+   "Falstaff": [
+    97,
+    100
+   ],
+   "James Suckling": [
+    97,
+    100
+   ],
+   "Jancis Robinson": [
+    16.5,
+    20
+   ],
+   "Jane Anson": [
+    96,
+    100
+   ],
+   "Jean-Marc Quarin": [
+    96,
+    100
+   ],
+   "Jeb Dunnuck": [
+    98,
+    100
+   ],
+   "Jeff Leve": [
+    98,
+    100
+   ],
+   "Le Figaro": [
+    95,
+    100
+   ],
+   "Wine Independent": [
+    95,
+    100
+   ],
+   "Vinous": [
+    96,
+    100
+   ],
+   "Vinum": [
+    95,
+    100
+   ],
+   "Wine Advocate": [
+    94,
+    100
+   ],
+   "Wine Enthusiast": [
+    95,
+    100
+   ],
+   "Yves Beck": [
+    97,
+    100
+   ]
+  },
+  "Clos Fourtet|2022": {
+   "Chateauprimeur": [
+    97,
+    100
+   ]
+  },
+  "De Sales|2022": {
+   "Decanter": [
+    94,
+    100
+   ],
+   "Falstaff": [
+    94,
+    100
+   ],
+   "James Suckling": [
+    92,
+    100
+   ],
+   "Jane Anson": [
+    92,
+    100
+   ],
+   "Jeb Dunnuck": [
+    91,
+    100
+   ],
+   "Jeff Leve": [
+    91,
+    100
+   ],
+   "Le Figaro": [
+    93,
+    100
+   ],
+   "Wine Independent": [
+    91,
+    100
+   ],
+   "Vinous": [
+    85,
+    100
+   ],
+   "Vinum": [
+    94,
+    100
+   ],
+   "Wine Advocate": [
+    91,
+    100
+   ],
+   "Wine Enthusiast": [
+    92,
+    100
+   ],
+   "Wine Spectator": [
+    91,
+    100
+   ],
+   "Yves Beck": [
+    95,
+    100
+   ]
+  },
+  "Domaine de Chevalier|2022": {
+   "Chateauprimeur": [
+    94.5,
+    100
+   ],
+   "James Suckling": [
+    98.5,
+    100
+   ]
+  },
+  "Du Retout|2022": {
+   "Chateauprimeur": [
+    92,
+    100
+   ],
+   "James Suckling": [
+    90.5,
+    100
+   ],
+   "Wine Advocate": [
+    90,
+    100
+   ]
+  },
+  "Fourcas Dupré|2022": {
+   "Chateauprimeur": [
+    92.5,
+    100
+   ],
+   "James Suckling": [
+    92.5,
+    100
+   ],
+   "Wine Advocate": [
+    86.5,
+    100
+   ]
+  },
+  "Grand Corbin Despagne|2022": {
+   "Chateauprimeur": [
+    94,
+    100
+   ],
+   "James Suckling": [
+    93.5,
+    100
+   ],
+   "Wine Advocate": [
+    93,
+    100
+   ]
+  },
+  "Haut Batailley|2022": {
+   "Chateauprimeur": [
+    94.5,
+    100
+   ]
+  },
+  "L'Aurage|2022": {
+   "Decanter": [
+    89,
+    100
+   ],
+   "Jancis Robinson": [
+    16,
+    20
+   ],
+   "Jeb Dunnuck": [
+    94,
+    100
+   ],
+   "Jeff Leve": [
+    93,
+    100
+   ],
+   "Le Figaro": [
+    93,
+    100
+   ],
+   "Wine Independent": [
+    89,
+    100
+   ],
+   "Vertdevin": [
+    93,
+    100
+   ],
+   "Vinous": [
+    93,
+    100
+   ],
+   "Weinwisser": [
+    18,
+    20
+   ],
+   "Wine Advocate": [
+    91,
+    100
+   ]
+  },
+  "La Dame de Bouard|2022": {
+   "Chateauprimeur": [
+    92.5,
+    100
+   ]
+  },
+  "La Dauphine|2022": {
+   "Chateauprimeur": [
+    92.5,
+    100
+   ],
+   "James Suckling": [
+    92.5,
+    100
+   ],
+   "Wine Advocate": [
+    90,
+    100
+   ]
+  },
+  "Labégorce|2022": {
+   "Chateauprimeur": [
+    94.5,
+    100
+   ]
+  },
+  "Latour Martillac|2022": {
+   "Chateauprimeur": [
+    93,
+    100
+   ],
+   "James Suckling": [
+    95.5,
+    100
+   ],
+   "Vinous": [
+    92,
+    100
+   ],
+   "Wine Advocate": [
+    92,
+    100
+   ]
+  },
+  "Lespault Martillac|2022": {
+   "Chateauprimeur": [
+    94,
+    100
+   ]
+  },
+  "Lilian Ladouys|2022": {
+   "James Suckling": [
+    92.5,
+    100
+   ]
+  },
+  "Mazeyres|2022": {
+   "Chateauprimeur": [
+    93.5,
+    100
+   ],
+   "James Suckling": [
+    93.5,
+    100
+   ],
+   "Wine Advocate": [
+    91.5,
+    100
+   ]
+  },
+  "Olivier|2022": {
+   "Chateauprimeur": [
+    95,
+    100
+   ]
+  },
+  "Petit Ducru Beaucaillou|2022": {
+   "Chateauprimeur": [
+    92,
+    100
+   ],
+   "James Suckling": [
+    92.5,
+    100
+   ],
+   "Wine Advocate": [
+    91,
+    100
+   ]
+  },
+  "Petit Ducru de Ducru Beaucaillou|2022": {
+   "Chateauprimeur": [
+    92,
+    100
+   ],
+   "James Suckling": [
+    92.5,
+    100
+   ],
+   "Wine Advocate": [
+    91,
+    100
+   ]
+  },
+  "Petrus|2022": {
+   "James Suckling": [
+    100,
+    100
+   ],
+   "Jancis Robinson": [
+    18.5,
+    20
+   ],
+   "Wine Independent": [
+    98,
+    100
+   ],
+   "Vinous": [
+    97,
+    100
+   ],
+   "Wine Advocate": [
+    99,
+    100
+   ],
+   "Wine Spectator": [
+    97,
+    100
+   ],
+   "RVF": [
+    97,
+    100
+   ],
+   "Jean-Marc Quarin": [
+    100,
+    100
+   ],
+   "iDealwine": [
+    99,
+    100
+   ],
+   "Burghound": [
+    100,
+    100
+   ],
+   "Le Figaro": [
+    99,
+    100
+   ]
+  },
+  "Pontet Canet|2022": {
+   "James Suckling": [
+    99.5,
+    100
+   ]
+  },
+  "Poujeaux|2022": {
+   "Chateauprimeur": [
+    94,
+    100
+   ],
+   "James Suckling": [
+    94.5,
+    100
+   ]
+  },
+  "d'Aiguilhe|2022": {
+   "Chateauprimeur": [
+    93.5,
+    100
+   ],
+   "James Suckling": [
+    93.5,
+    100
+   ],
+   "Terre de Vins": [
+    94.5,
+    100
+   ]
+  },
+  "Baron de Brane|2023": {
+   "Chateauprimeur": [
+    94,
+    100
+   ],
+   "James Suckling": [
+    92.5,
+    100
+   ],
+   "Wine Advocate": [
+    90,
+    100
+   ]
+  },
+  "Brane Cantenac|2023": {
+   "James Suckling": [
+    95.5,
+    100
+   ],
+   "La Tulipe Rouge": [
+    98,
+    100
+   ],
+   "Wine Advocate": [
+    94,
+    100
+   ]
+  },
+  "Calon Ségur|2023": {
+   "Chateauprimeur": [
+    97,
+    100
+   ],
+   "La Tulipe Rouge": [
+    95,
+    100
+   ]
+  },
+  "Camensac|2023": {
+   "James Suckling": [
+    92.5,
+    100
+   ],
+   "La Tulipe Rouge": [
+    92,
+    100
+   ]
+  },
+  "Cantemerle|2023": {
+   "Chateauprimeur": [
+    93.5,
+    100
+   ],
+   "James Suckling": [
+    93.5,
+    100
+   ]
+  },
+  "Cos Labory|2023": {
+   "Chateauprimeur": [
+    94,
+    100
+   ],
+   "James Suckling": [
+    94.5,
+    100
+   ],
+   "La Tulipe Rouge": [
+    94,
+    100
+   ],
+   "Wine Advocate": [
+    91,
+    100
+   ]
+  },
+  "De Sales|2023": {
+   "Chateauprimeur": [
+    93,
+    100
+   ],
+   "James Suckling": [
+    93.5,
+    100
+   ],
+   "Wine Advocate": [
+    91,
+    100
+   ]
+  },
+  "Figeac|2023": {
+   "Chateauprimeur": [
+    99,
+    100
+   ]
+  },
+  "Gruaud Larose|2023": {
+   "Chateauprimeur": [
+    96,
+    100
+   ],
+   "La Tulipe Rouge": [
+    98,
+    100
+   ]
+  },
+  "La Croix du Casse|2023": {
+   "Chateauprimeur": [
+    93,
+    100
+   ],
+   "James Suckling": [
+    93.5,
+    100
+   ]
+  },
+  "Les Carmes Haut Brion|2023": {
+   "Chateauprimeur": [
+    99,
+    100
+   ]
+  },
+  "Petrus|2023": {
+   "Decanter": [
+    98,
+    100
+   ],
+   "Falstaff": [
+    98,
+    100
+   ],
+   "James Suckling": [
+    100,
+    100
+   ],
+   "Jancis Robinson": [
+    18,
+    20
+   ],
+   "Jane Anson": [
+    97,
+    100
+   ],
+   "Jean-Marc Quarin": [
+    98,
+    100
+   ],
+   "Jeb Dunnuck": [
+    99,
+    100
+   ],
+   "Jeff Leve": [
+    99,
+    100
+   ],
+   "Wine Independent": [
+    99,
+    100
+   ],
+   "Vinous": [
+    97,
+    100
+   ],
+   "Vinum": [
+    99,
+    100
+   ],
+   "Wine Advocate": [
+    98,
+    100
+   ],
+   "Wine Enthusiast": [
+    99,
+    100
+   ],
+   "Wine Spectator": [
+    96,
+    100
+   ],
+   "Yves Beck": [
+    100,
+    100
+   ],
+   "Le Figaro": [
+    98,
+    100
+   ]
+  },
+  "Pontet Canet|2023": {
+   "James Suckling": [
+    97.5,
+    100
+   ],
+   "La Tulipe Rouge": [
+    96,
+    100
+   ],
+   "Wine Advocate": [
+    97,
+    100
+   ]
+  },
+  "Batailley|2024": {
+   "Jane Anson": [
+    93,
+    100
+   ],
+   "Jeff Leve": [
+    93,
+    100
+   ],
+   "Vinous": [
+    92,
+    100
+   ]
+  },
+  "Beau-Séjour Bécot|2024": {
+   "Le Point": [
+    17,
+    20
+   ]
+  },
+  "Brane Cantenac|2024": {
+   "Le Point": [
+    17,
+    20
+   ],
+   "RVF": [
+    95,
+    100
+   ]
+  },
+  "Cambes|2024": {
+   "Jane Anson": [
+    89,
+    100
+   ],
+   "Jeb Dunnuck": [
+    91,
+    100
+   ],
+   "Wine Independent": [
+    91,
+    100
+   ],
+   "Vinous": [
+    92,
+    100
+   ]
+  },
+  "Cantemerle|2024": {
+   "La Tulipe Rouge": [
+    90,
+    100
+   ],
+   "Le Point": [
+    16,
+    20
+   ],
+   "RVF": [
+    94,
+    100
+   ]
+  },
+  "Cantenac Brown|2024": {
+   "La Tulipe Rouge": [
+    93,
+    100
+   ],
+   "Le Point": [
+    17.5,
+    20
+   ],
+   "RVF": [
+    95.5,
+    100
+   ]
+  },
+  "Capbern|2024": {
+   "La Tulipe Rouge": [
+    92,
+    100
+   ],
+   "RVF": [
+    94,
+    100
+   ]
+  },
+  "Gazin|2024": {
+   "Le Point": [
+    18,
+    20
+   ],
+   "RVF": [
+    94.5,
+    100
+   ]
+  },
+  "Grand-Puy-Lacoste|2024": {
+   "Le Point": [
+    17,
+    20
+   ],
+   "RVF": [
+    94,
+    100
+   ]
+  },
+  "Haut Marbuzet|2024": {
+   "Le Point": [
+    16,
+    20
+   ],
+   "RVF": [
+    94.5,
+    100
+   ]
+  },
+  "Larcis Ducasse|2024": {
+   "Le Point": [
+    17,
+    20
+   ],
+   "RVF": [
+    96.5,
+    100
+   ]
+  },
+  "Les Carmes Haut Brion|2024": {
+   "RVF": [
+    97.5,
+    100
+   ]
+  },
+  "Léoville Barton|2024": {
+   "La Tulipe Rouge": [
+    96,
+    100
+   ],
+   "Le Point": [
+    18,
+    20
+   ],
+   "RVF": [
+    95.5,
+    100
+   ]
+  },
+  "Petrus|2024": {
+   "Jane Anson": [
+    95,
+    100
+   ],
+   "Wine Independent": [
+    95,
+    100
+   ],
+   "Vinous": [
+    95,
+    100
+   ]
+  },
+  "Roc de Cambes|2024": {
+   "Jane Anson": [
+    90,
+    100
+   ],
+   "Vinous": [
+    92,
+    100
+   ]
+  },
+  "Brane Cantenac|2025": {
+   "Decanter": [
+    97,
+    100
+   ],
+   "James Suckling": [
+    96.5,
+    100
+   ],
+   "Jancis Robinson": [
+    17.5,
+    20
+   ],
+   "Jane Anson": [
+    97,
+    100
+   ],
+   "Jean-Marc Quarin": [
+    99,
+    100
+   ],
+   "Jeff Leve": [
+    99,
+    100
+   ],
+   "Vinous": [
+    96,
+    100
+   ],
+   "Vinum": [
+    98,
+    100
+   ],
+   "Wine Advocate": [
+    94.5,
+    100
+   ],
+   "Yves Beck": [
+    96,
+    100
+   ]
+  },
+  "Chasse Spleen|2025": {
+   "Decanter": [
+    92,
+    100
+   ],
+   "James Suckling": [
+    93.5,
+    100
+   ],
+   "Jancis Robinson": [
+    16.5,
+    20
+   ],
+   "Jane Anson": [
+    88,
+    100
+   ],
+   "Jeff Leve": [
+    90,
+    100
+   ],
+   "Vinous": [
+    91,
+    100
+   ],
+   "Vinum": [
+    91,
+    100
+   ],
+   "Yves Beck": [
+    92,
+    100
+   ]
+  },
+  "Coutet|2025": {
+   "Decanter": [
+    95,
+    100
+   ],
+   "James Suckling": [
+    94.5,
+    100
+   ],
+   "Jane Anson": [
+    93,
+    100
+   ],
+   "Jean-Marc Quarin": [
+    96,
+    100
+   ],
+   "Vinous": [
+    95,
+    100
+   ],
+   "Vinum": [
+    97,
+    100
+   ],
+   "Yves Beck": [
+    97,
+    100
+   ]
+  },
+  "Gruaud Larose|2025": {
+   "Decanter": [
+    96,
+    100
+   ],
+   "Jancis Robinson": [
+    17,
+    20
+   ],
+   "Jane Anson": [
+    95,
+    100
+   ],
+   "Jean-Marc Quarin": [
+    97,
+    100
+   ],
+   "Vinous": [
+    96,
+    100
+   ],
+   "Vinum": [
+    96,
+    100
+   ],
+   "Wine Advocate": [
+    95,
+    100
+   ],
+   "Yves Beck": [
+    96,
+    100
+   ]
+  },
+  "La Lagune|2025": {
+   "Decanter": [
+    94,
+    100
+   ],
+   "James Suckling": [
+    93.5,
+    100
+   ],
+   "Jancis Robinson": [
+    16.5,
+    20
+   ],
+   "Jane Anson": [
+    94,
+    100
+   ],
+   "Jean-Marc Quarin": [
+    95,
+    100
+   ],
+   "Jeff Leve": [
+    94,
+    100
+   ],
+   "Vinous": [
+    94,
+    100
+   ],
+   "Vinum": [
+    92,
+    100
+   ],
+   "Wine Advocate": [
+    92,
+    100
+   ],
+   "Yves Beck": [
+    94,
+    100
+   ]
+  },
+  "Les Carmes Haut Brion|2025": {
+   "Decanter": [
+    97,
+    100
+   ],
+   "James Suckling": [
+    99.5,
+    100
+   ],
+   "Jancis Robinson": [
+    17.5,
+    20
+   ],
+   "Jane Anson": [
+    96,
+    100
+   ],
+   "Jean-Marc Quarin": [
+    99,
+    100
+   ],
+   "Jeff Leve": [
+    99,
+    100
+   ],
+   "Vinous": [
+    97,
+    100
+   ],
+   "Vinum": [
+    99,
+    100
+   ],
+   "Wine Advocate": [
+    96.5,
+    100
+   ],
+   "Yves Beck": [
+    100,
+    100
+   ]
+  }
+ },
+ "millesimes": {
+  "Petrus|2007": [
+   14,
+   20
+  ],
+  "Petrus|2008": [
+   15,
+   20
+  ],
+  "Petrus|2009": [
+   18,
+   20
+  ],
+  "Petrus|2010": [
+   19,
+   20
+  ],
+  "Petrus|2011": [
+   16,
+   20
+  ],
+  "Petrus|2012": [
+   15,
+   20
+  ],
+  "Petrus|2013": [
+   14,
+   20
+  ],
+  "Petrus|2014": [
+   16,
+   20
+  ],
+  "Petrus|2015": [
+   18,
+   20
+  ],
+  "Petrus|2016": [
+   18,
+   20
+  ],
+  "Petrus|2017": [
+   16,
+   20
+  ],
+  "Petrus|2018": [
+   17,
+   20
+  ],
+  "Petrus|2019": [
+   17,
+   20
+  ],
+  "Petrus|2020": [
+   17,
+   20
+  ],
+  "Petrus|2021": [
+   16,
+   20
+  ],
+  "Petrus|2022": [
+   19,
+   20
+  ],
+  "Petrus|2023": [
+   16,
+   20
+  ]
+ }
 }
